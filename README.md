@@ -31,12 +31,12 @@ python -m http.server 8766
 
 ## 글꼴 부분 파일 다시 만들기
 
-본문 글꼴은 이 페이지에 쓰인 한글만 담은 `assets/fonts/pretendard-page-subset.woff2`(약 146KB)를 먼저 쓰고,
+본문 글꼴은 사이트 모든 쪽(index.html 들)에 쓰인 한글만 담은 `assets/fonts/pretendard-page-subset.woff2`(약 204KB)를 먼저 쓰고,
 없는 글자는 Pretendard 동적 부분 파일(`pretendardvariable-dynamic-subset.css`)로 넘어갑니다.
 문구를 많이 바꿨다면 다시 만들기(fonttools 필요, `pretendard@1.3.9` npm 패키지의 `dist/web/variable/woff2/PretendardVariable.woff2` 원본):
 
 ```bash
-cat index.html assets/app.js | python -c "import sys;t=sys.stdin.read();print(''.join(sorted({c for c in t if 0xAC00<=ord(c)<=0xD7A3})),end='')" > hangul.txt
+cat $(find . -name index.html -not -path "./docs/*") assets/app.js | python -c "import sys;t=sys.stdin.read();print(''.join(sorted({c for c in t if 0xAC00<=ord(c)<=0xD7A3})),end='')" > hangul.txt
 pyftsubset PretendardVariable.woff2 --text-file=hangul.txt \
   --unicodes="U+0020-007E,U+00A0-00FF,U+2010-2027,U+2030-205E,U+2190-21FF,U+2212,U+3000-303F" \
   --layout-features='*' --flavor=woff2 --output-file=assets/fonts/pretendard-page-subset.woff2
