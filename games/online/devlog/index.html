@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개발 일지 — 하루에 챕터 하나, 실서버 점검, &#x27;서 있기 금지&#x27; 원칙 · 하루 온라인 · haru-hub</title>
+<meta name="description" content="하루 온라인을 4주 만에 시즌 셋까지 키운 방법: 만드는 쪽과 점검하는 쪽을 나눈 판 흐름, 단계별 점검, 봇으로 잰 레이드 숫자, 퀘스트의 &#x27;서 있기 금지&#x27;와 쓰러짐 벌을 정할 때 고른 기준을 적었습니다.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1416">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/games/online/devlog/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://haru-hub.com/games/online/devlog/">
+<meta property="og:title" content="개발 일지 — 하루에 챕터 하나, 실서버 점검, &#x27;서 있기 금지&#x27; 원칙 · 하루 온라인 · haru-hub">
+<meta property="og:description" content="하루 온라인을 4주 만에 시즌 셋까지 키운 방법: 만드는 쪽과 점검하는 쪽을 나눈 판 흐름, 단계별 점검, 봇으로 잰 레이드 숫자, 퀘스트의 &#x27;서 있기 금지&#x27;와 쓰러짐 벌을 정할 때 고른 기준을 적었습니다.">
+<meta property="og:image" content="https://haru-hub.com/assets/games/og-online.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261207b" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261207b">
+<link rel="stylesheet" href="/assets/style.css?v=20261207b">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임", "item": "https://haru-hub.com/games/"}, {"@type": "ListItem", "position": 2, "name": "하루 온라인", "item": "https://haru-hub.com/games/online/"}, {"@type": "ListItem", "position": 3, "name": "개발 일지", "item": "https://haru-hub.com/games/online/devlog/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="bar scrolled">
+  <div class="wrap bar-in">
+    <a class="logo" href="/">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/" aria-current="true">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">haru-hub</a><span aria-hidden="true">›</span><a href="/games/">게임</a><span aria-hidden="true">›</span><a href="/games/online/">하루 온라인</a><span aria-hidden="true">›</span><span aria-current="page">개발 일지</span></nav>
+    <h1 class="page-title">개발 일지</h1>
+    <p class="lede">하루 온라인은 개인이 만드는 게임입니다. 2026년 10월 22일 첫 판부터 4주 만에 판 번호가 0.1에서 3.5.6까지 올랐습니다. 무엇을 먼저 만들고 어떻게 확인했는지, 숫자를 어떻게 정했는지를 남겨 둡니다.</p>
+    <article class="doc">
+    <section class="blk" aria-labelledby="pace-t">
+      <h2 id="pace-t">하루에 챕터 하나</h2>
+      <div class="prose">
+        <p>첫날 목표는 아주 작았습니다. 폰으로 들어가면 다른 사람이 보이고, 같이 걷고, 말이 오가는 것. 이것이 실서버에서 된다는 걸 확인한 뒤에는 '같이 할 일'을 먼저 만들었습니다. 사냥터 하나와 몹 둘, 같이 때리면 경험치를 나누는 규칙이 다음이었고, 친구와 4인 파티가 그다음이었습니다. 혼자 하는 재미보다 '같이 있는 이유'를 먼저 세우는 것이 MMO의 바닥이라고 봤기 때문입니다.</p>
+        <p>챕터는 처음부터 '데이터를 더하면 늘어나는' 구조로 짰습니다. 가방·장착·퀘스트 엔진은 챕터를 모르고, 챕터 하나는 한 파일에 지도·몹·장비·마을 사람·퀘스트를 모아 둡니다. 덕분에 챕터 1이 단단해진 뒤로는 하루에 챕터 하나 꼴로 늘릴 수 있었습니다. 새 기능이 들어갈 때마다 '그동안의 숫자가 바뀌지 않았는지'를 시험이 확인합니다. 예를 들어 몹 레벨표를 고칠 때는 이미 있던 몹 스물여섯 종의 체력·경험치가 한 끗도 달라지지 않았는지 시험으로 견줬습니다.</p>
+      </div>
+
+    </section>
+    <section class="blk" aria-labelledby="check-t">
+      <h2 id="check-t">만드는 쪽과 점검하는 쪽</h2>
+      <div class="prose">
+        <p>판은 만드는 쪽과 점검하는 쪽이 나눠 맡습니다. 만드는 쪽이 판을 올리면 점검하는 쪽이 실서버와 실제 폰 화면에서 직접 해 보고, 찾은 것을 상·중·하로 나눠 돌려줍니다. 점검의 깊이도 판마다 다릅니다. 글자 몇 개를 고친 판은 단위 시험과 바뀐 줄 읽기로 끝내고, 저장이나 골드처럼 잘못되면 되돌리기 어려운 곳을 건드린 판은 실제 화면까지, 시즌을 여는 판은 실서버와 실기기까지 봅니다.</p>
+        <p>이렇게 나눈 덕분에 큰 사고를 몇 번 일찍 막았습니다. 상점에서 물건을 공짜로 얻는 구멍과, 저장이 옛 값으로 되돌아가는 문제는 실서버 점검에서 '상'으로 올라와 다음 판으로 곧바로 고쳤습니다. 레이드 숫자는 사람이 몇 판 해 보는 것만으로는 맞추기 어려워서, 직업과 장비를 바꿔 가며 봇이 싸우는 표를 만들어 인원별 시간과 쓰러짐 횟수를 견줘 정했습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="한 판이 실서버에 오르기까지" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">한 판이 실서버에 오르기까지</caption><thead><tr><th scope="col">단계</th><th scope="col">하는 일</th></tr></thead><tbody><tr><th scope="row">설계</th><td>기능마다 짧은 설계 문서 — 숫자는 '시작값'으로 적고, 정할 것은 끝에 따로 모음</td></tr><tr><th scope="row">만들기</th><td>미리보기 갈래에서 코드 · 그림 연결 · 자동 시험</td></tr><tr><th scope="row">점검</th><td>바뀐 크기에 맞춰 단계를 정함 — 단위 시험만 / 실제 화면 / 실서버 · 실기기</td></tr><tr><th scope="row">고치기</th><td>점검 결과를 상 · 중 · 하로 나눠, 상 · 중은 올리기 전에 반드시</td></tr><tr><th scope="row">올리기</th><td>실서버에 올리고 응답으로 판 번호 확인 · 그 뒤 실서버에서 한 번 더 점검</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="rule-t">
+      <h2 id="rule-t">지킨 원칙 몇 가지</h2>
+      <div class="prose">
+        <p>첫째, '서 있기 금지'. 퀘스트에 'N초 동안 그 자리에 서 있기'를 쓰지 않습니다. 무엇을 지키거나 고치는 일도 20~40초 동안 손으로 하는 한 가지로 바꾸고, 위험한 것은 0.5초 이상 미리 보여 주며, 혼자보다 같이 하면 쉽게 만듭니다. 구름다리에 판자를 놓거나 바람개비를 손으로 돌리는 퀘스트가 이 원칙에서 나왔습니다.</p>
+        <p>둘째, 벌은 가볍게, 되찾을 길은 확실하게. 쓰러짐 벌은 한동안 아예 없었고, 넣을 때도 다음 레벨 필요치의 10%만 잃고 3분 안에 4분의 3을 되찾을 수 있게 했습니다. 처음 배우는 Lv10까지, 패턴을 배우는 보스전, 남이 끌고 온 몹, 끊긴 연결은 벌에서 뺐고, 왜 잃었는지·안 잃었는지를 화면에 한 줄로 보여 줍니다.</p>
+        <p>셋째, 판단은 서버가 합니다. 공격이 닿았는지, 퀘스트를 끝냈는지, 강화가 성공했는지는 모두 서버가 정하고 화면은 보여 주기만 합니다. 화면이 레벨을 속여 보내도 파티 칸에는 서버가 아는 레벨이 보입니다. 넷째, 글은 쉬운 우리말로 씁니다. 메뉴와 안내에 어려운 한자어나 줄임말 대신 '가방', '말 걸기', '일으키기' 같은 말을 씁니다.</p>
+      </div>
+
+    </section>
+    <section class="blk" aria-labelledby="next-t">
+      <h2 id="next-t">앞으로</h2>
+      <div class="prose">
+        <p>3.5.6은 정비 판이었고, 지금은 실서버를 지켜보며 플레이어가 알려 준 불편을 모으는 중입니다. 새 판이 오르면 <a href="/games/online/updates/">업데이트 소식</a>과 게임 소개 페이지의 '최근 업데이트'를 같이 고칩니다. 이 공략 묶음의 숫자도 판이 바뀌면 게임 코드에서 다시 옮겨 맞춥니다.</p>
+      </div>
+
+    </section>
+    </article>
+    <nav class="pnav" aria-label="이전 · 다음 쪽"><a class="prev" href="/games/online/updates/" rel="prev"><span class="meta">← 이전</span><b>업데이트 소식</b></a><a class="next" href="/games/online/"><span class="meta">처음으로 →</span><b>하루 온라인 소개</b></a></nav>
+    <section class="blk" aria-labelledby="more-t">
+      <h2 id="more-t">하루 온라인 공략 · 도감 · 소식</h2>
+      <ul class="dlist"><li><a href="/games/online/guide/"><b>처음 하는 법</b><span>들어가기 · 걷기 · 평타 3타 · 낮과 밤 · 첫 퀘스트 넷</span></a></li><li><a href="/games/online/jobs/"><b>직업 다섯 · 갈래</b><span>1차 Lv5 · 2차 갈래 10 · 3차 궁극 · 스킬 단계 · 스킬책</span></a></li><li><a href="/games/online/world/"><b>지역 · 사냥터</b><span>일곱 지역 51곳 · 지도 레벨 · 마을 사이 빠른 길</span></a></li><li><a href="/games/online/monsters/"><b>몬스터 · 보스 도감</b><span>보통 몹 능력치 · 이름난 몹 · 보스 · 길들일 수 있는 몹</span></a></li><li><a href="/games/online/quests/"><b>퀘스트 · 부탁</b><span>챕터 · 첫 챕터 8개 · 서브 · 매일 부탁판 · 해 보기</span></a></li><li><a href="/games/online/party/"><b>파티 · 레이드</b><span>4인 파티 · 경험치 나눔 · 일으키기 · 레이드 셋 · 어려움</span></a></li><li><a href="/games/online/life/"><b>제작 · 생활</b><span>대장간 강화 확률 · 솥 요리 · 텃밭 · 채집 · 낚시 · 거래소</span></a></li><li><a href="/games/online/growth/"><b>성장</b><span>레벨별 경험치 · 체력·공격 · 칭호 · 쓰러짐 · 스킬 포인트</span></a></li><li><a href="/games/online/updates/"><b>업데이트 소식</b><span>10월 22일 첫 판부터 11월 17일 3.5.6까지</span></a></li><li><a href="/games/online/devlog/" aria-current="page"><b>개발 일지</b><span>하루에 챕터 하나 · 실서버 점검 · '서 있기 금지' 원칙</span></a></li></ul>
+      <div class="cta"><a class="btn" href="https://online.haru-hub.com/" target="_blank" rel="noopener">하루 온라인 바로 하기 ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/defense/">하루 디펜스</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+    </nav>
+    <p>haru-hub · 개인이 만들고 운영하는 게임과 서비스 모음 · <a href="/">첫 화면</a></p>
+    <p class="meta">마지막 갱신 2026.12.08 · 숫자는 하루 온라인 3.5.6 판의 게임 코드에서 옮겼습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>성장 — 레벨별 경험치, 기본 공격·체력, 칭호, 쓰러짐과 별빛 방울 · 하루 온라인 · haru-hub</title>
+<meta name="description" content="하루 온라인 레벨 1~65의 경험치 식과 레벨별 필요치, 레벨마다 오르는 기본 공격·체력, 레벨 칭호와 2레벨마다 오는 이정표, 쓰러졌을 때 잃는 경험치와 별빛 방울로 되찾는 법, 최고 레벨의 새벽 별 막대를 정리했습니다.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1416">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/games/online/growth/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://haru-hub.com/games/online/growth/">
+<meta property="og:title" content="성장 — 레벨별 경험치, 기본 공격·체력, 칭호, 쓰러짐과 별빛 방울 · 하루 온라인 · haru-hub">
+<meta property="og:description" content="하루 온라인 레벨 1~65의 경험치 식과 레벨별 필요치, 레벨마다 오르는 기본 공격·체력, 레벨 칭호와 2레벨마다 오는 이정표, 쓰러졌을 때 잃는 경험치와 별빛 방울로 되찾는 법, 최고 레벨의 새벽 별 막대를 정리했습니다.">
+<meta property="og:image" content="https://haru-hub.com/assets/games/og-online.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261207b" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261207b">
+<link rel="stylesheet" href="/assets/style.css?v=20261207b">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임", "item": "https://haru-hub.com/games/"}, {"@type": "ListItem", "position": 2, "name": "하루 온라인", "item": "https://haru-hub.com/games/online/"}, {"@type": "ListItem", "position": 3, "name": "성장", "item": "https://haru-hub.com/games/online/growth/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="bar scrolled">
+  <div class="wrap bar-in">
+    <a class="logo" href="/">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/" aria-current="true">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">haru-hub</a><span aria-hidden="true">›</span><a href="/games/">게임</a><span aria-hidden="true">›</span><a href="/games/online/">하루 온라인</a><span aria-hidden="true">›</span><span aria-current="page">성장</span></nav>
+    <h1 class="page-title">성장</h1>
+    <p class="lede">하루 온라인의 최고 레벨은 65입니다. 시즌 1이 45, 시즌 2가 55, 시즌 3이 65까지 열었습니다. 레벨이 오를수록 필요한 경험치가 가파르게 늘지만, 챕터 퀘스트와 매일 부탁이 그 사이를 메우도록 맞춰져 있습니다.</p>
+    <article class="doc">
+    <section class="blk" aria-labelledby="exp-t">
+      <h2 id="exp-t">레벨과 경험치</h2>
+      <div class="prose">
+        <p>다음 레벨까지 필요한 경험치는 10 × 레벨의 2.2제곱입니다. Lv1에서 2가 되는 데는 10이면 되지만, Lv20에서 21이 되려면 7,282, Lv44에서 45가 되려면 41,266이 필요합니다. 처음 몇 레벨은 몇 분이면 오르고, Lv20을 넘으면 하루에 몇 레벨씩 오르는 정도로 느려집니다. 이 식은 실서버에서 첫 보스를 만나는 레벨, 파티로 하루 동안 오르는 레벨을 재어 보고 두 번 고친 결과입니다.</p>
+        <p>캐릭터의 기본 공격은 4에서 시작해 레벨마다 2씩, 기본 체력은 30에서 시작해 레벨마다 8씩 오릅니다. 여기에 직업 배수와 장비, 배부름이 더해집니다. 몹의 공격은 레벨마다 1.5씩만 오르기 때문에, 같은 레벨이라도 장비를 맞추고 강화를 하면 눈에 띄게 편해집니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="레벨별 경험치(다음 레벨까지 = 10 × 레벨^2.2, 반올림)" tabindex="0" style="--minw:620px"><table class="tbl"><caption class="sr">레벨별 경험치(다음 레벨까지 = 10 × 레벨^2.2, 반올림)</caption><thead><tr><th scope="col">레벨</th><th scope="col">다음 레벨까지</th><th scope="col">Lv1부터 모은 합(다음 레벨이 될 때)</th><th scope="col">기본 공격</th><th scope="col">기본 체력</th></tr></thead><tbody><tr><th scope="row">Lv1</th><td>10</td><td>10</td><td>4</td><td>30</td></tr><tr><th scope="row">Lv2</th><td>46</td><td>56</td><td>6</td><td>38</td></tr><tr><th scope="row">Lv3</th><td>112</td><td>168</td><td>8</td><td>46</td></tr><tr><th scope="row">Lv4</th><td>211</td><td>379</td><td>10</td><td>54</td></tr><tr><th scope="row">Lv5</th><td>345</td><td>724</td><td>12</td><td>62</td></tr><tr><th scope="row">Lv8</th><td>970</td><td>2,932</td><td>18</td><td>86</td></tr><tr><th scope="row">Lv10</th><td>1,585</td><td>5,774</td><td>22</td><td>102</td></tr><tr><th scope="row">Lv15</th><td>3,867</td><td>20,109</td><td>32</td><td>142</td></tr><tr><th scope="row">Lv20</th><td>7,282</td><td>49,222</td><td>42</td><td>182</td></tr><tr><th scope="row">Lv25</th><td>11,898</td><td>98,988</td><td>52</td><td>222</td></tr><tr><th scope="row">Lv30</th><td>17,769</td><td>175,579</td><td>62</td><td>262</td></tr><tr><th scope="row">Lv35</th><td>24,943</td><td>285,416</td><td>72</td><td>302</td></tr><tr><th scope="row">Lv40</th><td>33,460</td><td>435,139</td><td>82</td><td>342</td></tr><tr><th scope="row">Lv44</th><td>41,266</td><td>588,216</td><td>90</td><td>374</td></tr><tr><th scope="row">Lv45</th><td>43,358</td><td>631,574</td><td>92</td><td>382</td></tr><tr><th scope="row">Lv50</th><td>54,668</td><td>881,723</td><td>102</td><td>422</td></tr><tr><th scope="row">Lv55</th><td>67,421</td><td>1,192,740</td><td>112</td><td>462</td></tr><tr><th scope="row">Lv60</th><td>81,646</td><td>1,571,927</td><td>122</td><td>502</td></tr><tr><th scope="row">Lv64</th><td>94,101</td><td>1,929,347</td><td>130</td><td>534</td></tr></tbody></table></div>
+      <p class="note">'기본 공격 · 체력'은 직업 · 장비 · 배부름을 곱하거나 더하기 전의 값입니다.</p>
+    </section>
+    <section class="blk" aria-labelledby="title-t">
+      <h2 id="title-t">칭호와 이정표</h2>
+      <div class="prose">
+        <p>Lv10부터 10레벨마다(시즌 2·3 구간은 5레벨마다) 레벨 칭호가 생깁니다. 칭호는 이름 위에 달 수 있고, 챕터를 끝내면 받는 '샘을 깨운' 같은 챕터 칭호와 숨은 칭호도 따로 있습니다. 그 사이를 메우는 것이 이정표입니다. Lv4부터 2레벨마다 '첫 번째 이정표', '두 번째 이정표'처럼 소식 띠가 뜨고 그 레벨에 맞는 물약이나 간식을 조금 받습니다. 골드가 아니라 물건이고, 파는 값으로 치면 30골드 안팎이라 돈벌이 길이 되지는 않습니다. 이정표는 다음 칭호까지 멀게 느껴지는 구간에 '지금 잘 가고 있다'는 작은 신호를 주려고 넣었습니다. Lv10 전에는 풀즙, Lv20 전에는 진한 풀즙과 마나 물약, 그 뒤로는 간식과 마나 물약이 나옵니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="레벨 칭호" tabindex="0" style="--minw:360px"><table class="tbl"><caption class="sr">레벨 칭호</caption><thead><tr><th scope="col">레벨</th><th scope="col">칭호</th></tr></thead><tbody><tr><th scope="row">Lv10</th><td>하루 길 새싹</td></tr><tr><th scope="row">Lv20</th><td>꽃길 나그네</td></tr><tr><th scope="row">Lv30</th><td>별빛 모험가</td></tr><tr><th scope="row">Lv40</th><td>달빛 수호자</td></tr><tr><th scope="row">Lv50</th><td>바다를 건넌</td></tr><tr><th scope="row">Lv55</th><td>이름을 불러 준</td></tr><tr><th scope="row">Lv60</th><td>구름을 걷는</td></tr><tr><th scope="row">Lv65</th><td>첫 새벽을 본</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="sp-t">
+      <h2 id="sp-t">스킬 포인트와 마나</h2>
+      <div class="prose">
+        <p>스킬 포인트는 첫 직업을 고른 Lv5에 1, 그 뒤 레벨마다 1씩 들어옵니다. Lv65면 61포인트입니다. 스킬 하나를 5단까지 올리는 데 4포인트가 들고, 패시브도 같은 주머니에서 씁니다. 그래서 모든 스킬을 끝까지 올릴 수는 없고, 칸에 끼운 스킬 위주로 올리게 됩니다. 마나는 직업마다 Lv5 시작값과 레벨당 오르는 양이 다르며, 마법사·정령사는 Lv5에 65에서 시작해 레벨마다 4씩 늘어납니다.</p>
+        <p>Lv30까지는 길잡이 비석에서 하루 세 번 스킬을 공짜로 되돌릴 수 있으니, 갈래를 고르기 전에 여러 조합을 시험해 보세요. 자세한 것은 <a href="/games/online/jobs/">직업 다섯 · 갈래</a>에 있습니다.</p>
+      </div>
+
+    </section>
+    <section class="blk" aria-labelledby="death-t">
+      <h2 id="death-t">쓰러졌을 때 — 잃는 것과 되찾는 것</h2>
+      <div class="prose">
+        <p>Lv11부터는 쓰러지면 경험치를 조금 잃습니다. 잃는 양은 지금 레벨에서 다음 레벨까지 필요한 경험치의 10%이고, 가진 경험치보다 많이 잃지는 않습니다. 레벨이 내려가는 일은 없고, 골드와 물건도 잃지 않습니다. 대신 쓰러진 자리에 '별빛 방울'이 남습니다. 3분 안에 그 자리 1.5칸 안으로 돌아가 방울을 주우면 잃은 것의 4분의 3을 되찾습니다. 방울이 남아 있는 동안 또 쓰러져도 더 잃지 않고, 방울 시간만 다시 3분이 됩니다.</p>
+        <p>잃지 않는 경우도 여럿입니다. 아래 표처럼 패턴을 배우는 싸움이나 남이 끌고 온 몹에게 당한 것은 내 잘못으로 치지 않습니다. 화면에 왜 잃었는지, 또는 왜 잃지 않았는지가 한 줄로 나옵니다.</p>
+        <p>최고 레벨에서는 경험치가 더 쌓이지 않고 '새벽 별 막대'로 갑니다. 막대가 20,000이 차면 새벽 별 주머니 하나가 생기고(하루 5개까지), 열면 새벽 조각과 스킬북 조각, 25% 확률로 꾸미기 조각이 나옵니다. 최고 레벨에서 쓰러지면 경험치 대신 막대에서 2,500을 잃고, 별빛 방울로 똑같이 4분의 3을 되찾습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="쓰러졌을 때 경험치를 잃지 않는 경우" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">쓰러졌을 때 경험치를 잃지 않는 경우</caption><thead><tr><th scope="col">경우</th><th scope="col">까닭</th></tr></thead><tbody><tr><th scope="row">Lv10 이하</th><td>처음 배우는 동안은 잃지 않음</td></tr><tr><th scope="row">손님</th><td>저장이 없음</td></tr><tr><th scope="row">레이드 · 전직 시험</th><td>판의 일부라서</td></tr><tr><th scope="row">이름난 몹 · 패턴 보스에게</th><td>패턴을 배우는 싸움이라서</td></tr><tr><th scope="row">동료가 일으켜 줌</th><td>일으키기 · 물방울 약손 · 도우미</td></tr><tr><th scope="row">10초 넘게 손을 안 댐</th><td>끊긴 것으로 봄</td></tr><tr><th scope="row">남이 끌고 온 몹에게</th><td>다른 사람을 쫓던 몹, 또는 그만둔 지 10초 안의 몹</td></tr><tr><th scope="row">별빛 방울이 남아 있는 동안</th><td>연달아 쓰러져도 한 번 몫만</td></tr></tbody></table></div>
+    </section>
+    </article>
+    <nav class="pnav" aria-label="이전 · 다음 쪽"><a class="prev" href="/games/online/life/" rel="prev"><span class="meta">← 이전</span><b>제작 · 생활</b></a><a class="next" href="/games/online/updates/" rel="next"><span class="meta">다음 →</span><b>업데이트 소식</b></a></nav>
+    <section class="blk" aria-labelledby="more-t">
+      <h2 id="more-t">하루 온라인 공략 · 도감 · 소식</h2>
+      <ul class="dlist"><li><a href="/games/online/guide/"><b>처음 하는 법</b><span>들어가기 · 걷기 · 평타 3타 · 낮과 밤 · 첫 퀘스트 넷</span></a></li><li><a href="/games/online/jobs/"><b>직업 다섯 · 갈래</b><span>1차 Lv5 · 2차 갈래 10 · 3차 궁극 · 스킬 단계 · 스킬책</span></a></li><li><a href="/games/online/world/"><b>지역 · 사냥터</b><span>일곱 지역 51곳 · 지도 레벨 · 마을 사이 빠른 길</span></a></li><li><a href="/games/online/monsters/"><b>몬스터 · 보스 도감</b><span>보통 몹 능력치 · 이름난 몹 · 보스 · 길들일 수 있는 몹</span></a></li><li><a href="/games/online/quests/"><b>퀘스트 · 부탁</b><span>챕터 · 첫 챕터 8개 · 서브 · 매일 부탁판 · 해 보기</span></a></li><li><a href="/games/online/party/"><b>파티 · 레이드</b><span>4인 파티 · 경험치 나눔 · 일으키기 · 레이드 셋 · 어려움</span></a></li><li><a href="/games/online/life/"><b>제작 · 생활</b><span>대장간 강화 확률 · 솥 요리 · 텃밭 · 채집 · 낚시 · 거래소</span></a></li><li><a href="/games/online/growth/" aria-current="page"><b>성장</b><span>레벨별 경험치 · 체력·공격 · 칭호 · 쓰러짐 · 스킬 포인트</span></a></li><li><a href="/games/online/updates/"><b>업데이트 소식</b><span>10월 22일 첫 판부터 11월 17일 3.5.6까지</span></a></li><li><a href="/games/online/devlog/"><b>개발 일지</b><span>하루에 챕터 하나 · 실서버 점검 · '서 있기 금지' 원칙</span></a></li></ul>
+      <div class="cta"><a class="btn" href="https://online.haru-hub.com/" target="_blank" rel="noopener">하루 온라인 바로 하기 ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/defense/">하루 디펜스</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+    </nav>
+    <p>haru-hub · 개인이 만들고 운영하는 게임과 서비스 모음 · <a href="/">첫 화면</a></p>
+    <p class="meta">마지막 갱신 2026.12.08 · 숫자는 하루 온라인 3.5.6 판의 게임 코드에서 옮겼습니다.</p>
+  </div>
+</footer>
+</body>
+</html>
