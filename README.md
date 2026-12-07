@@ -31,7 +31,7 @@ python -m http.server 8766
 
 ## 글꼴 부분 파일 다시 만들기
 
-본문 글꼴은 사이트 모든 쪽(index.html 들)에 쓰인 한글만 담은 `assets/fonts/pretendard-page-subset.woff2`(약 204KB)를 먼저 쓰고,
+본문 글꼴은 사이트 모든 쪽(index.html 들)에 쓰인 한글만 담은 `assets/fonts/pretendard-page-subset.woff2`(약 222KB)를 먼저 쓰고,
 없는 글자는 Pretendard 동적 부분 파일(`pretendardvariable-dynamic-subset.css`)로 넘어갑니다.
 문구를 많이 바꿨다면 다시 만들기(fonttools 필요, `pretendard@1.3.9` npm 패키지의 `dist/web/variable/woff2/PretendardVariable.woff2` 원본):
 

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개발 일지 — 봇으로 추천 전투력 맞추기, 기록으로 초반 다듬기 · 하루 던전 · haru-hub</title>
+<meta name="description" content="하루 던전을 만들며 내린 결정 네 가지. 추천 전투력을 봇 수만 판으로 맞춘 방법과 고친 오차, 첫 플레이 기록을 보고 1~15스테이지를 다듬은 일, 자동 전투가 헤매던 원인, 내 일격이 되돌아와 쓰러지던 가시 반사 버그.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1416">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/games/dungeon/devlog/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://haru-hub.com/games/dungeon/devlog/">
+<meta property="og:title" content="개발 일지 — 봇으로 추천 전투력 맞추기, 기록으로 초반 다듬기 · 하루 던전 · haru-hub">
+<meta property="og:description" content="하루 던전을 만들며 내린 결정 네 가지. 추천 전투력을 봇 수만 판으로 맞춘 방법과 고친 오차, 첫 플레이 기록을 보고 1~15스테이지를 다듬은 일, 자동 전투가 헤매던 원인, 내 일격이 되돌아와 쓰러지던 가시 반사 버그.">
+<meta property="og:image" content="https://haru-hub.com/assets/games/og-dungeon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
+<link rel="stylesheet" href="/assets/style.css?v=20261210a">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임", "item": "https://haru-hub.com/games/"}, {"@type": "ListItem", "position": 2, "name": "하루 던전", "item": "https://haru-hub.com/games/dungeon/"}, {"@type": "ListItem", "position": 3, "name": "개발 일지", "item": "https://haru-hub.com/games/dungeon/devlog/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="bar scrolled">
+  <div class="wrap bar-in">
+    <a class="logo" href="/">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/" aria-current="true">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">haru-hub</a><span aria-hidden="true">›</span><a href="/games/">게임</a><span aria-hidden="true">›</span><a href="/games/dungeon/">하루 던전</a><span aria-hidden="true">›</span><span aria-current="page">개발 일지</span></nav>
+    <h1 class="page-title">개발 일지</h1>
+    <p class="lede">하루 던전은 혼자 만드는 게임이라 수백 스테이지를 사람이 다 해 보며 맞출 수가 없습니다. 그래서 숫자는 대부분 봇으로 재고, 실제 플레이 기록으로 확인했습니다. 그 과정에서 내린 결정과 틀렸던 곳, 고친 방법을 적습니다.</p>
+    <article class="doc">
+    <section class="blk" aria-labelledby="cp-t">
+      <h2 id="cp-t">1. 추천 전투력을 봇으로 맞추기</h2>
+      <div class="prose">
+        <p>사냥 게임에서 가장 답답한 순간은 '내가 약한 건지, 뭘 잘못 고른 건지' 모를 때입니다. 그래서 처음부터 신호를 두 개로 나눴습니다. 하나는 추천 전투력과 판정(여유 · 컨트롤 승부 · 부족)이고, 다른 하나는 구역 힌트와 보스 공략입니다. 전투력 숫자에는 보스 카운터(가시 반사, 결계, 원거리 여부)를 일부러 넣지 않았습니다. 숫자가 다 알려 주면 공략을 읽을 이유가 없어지기 때문입니다.</p>
+        <p>추천 전투력은 봇으로 잽니다. 다섯 직업 가운데 셋을 고르는 열 가지 조합을 각각 사다리처럼 키워 가며 스테이지마다 수십 판을 돌리고, 전투력과 승패를 모아 '열 판에 예닐곱 판 이기는 지점'을 찾습니다. 처음에는 조합 가운데 가장 약한 쪽에 맞췄는데, 직업이 다섯으로 늘자 너무 낙관적이 되어 열 조합의 가운데 값으로 바꿨습니다.</p>
+        <p>10월 20일에 다시 재 보니 바퀴가 뒤로 갈수록 추천이 틀려 있었습니다. 4~6번째 바퀴는 추천대로 싸우면 열 판에 세 판도 못 이겼습니다. 원인은 두 가지였습니다. 옛 측정값을 한 번 깎아야 할 것을 두 번 깎았고, 표 너머를 늘려 잡는 지수가 바퀴마다 14%쯤 과했습니다. 그 보정을 걷어 내고 135스테이지까지 3만여 판을 다시 돌려 표를 만들었습니다. 이어서 봇이 환생까지 하며 올라가는 높은 사다리로 360스테이지, 다음 날 420스테이지까지 실제 측정값으로 채웠습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="추천 전투력으로 싸웠을 때 실제 승률(바퀴별, 추천 ×0.95~1.15)" tabindex="0" style="--minw:560px"><table class="tbl"><caption class="sr">추천 전투력으로 싸웠을 때 실제 승률(바퀴별, 추천 ×0.95~1.15)</caption><thead><tr><th scope="col">바퀴</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th></tr></thead><tbody><tr><th scope="row">고치기 전</th><td>91%</td><td>79%</td><td>65%</td><td>28%</td><td>27%</td><td>31%</td><td>52%</td><td>45%</td><td>70%</td></tr><tr><th scope="row">고친 뒤</th><td>62%</td><td>69%</td><td>68%</td><td>72%</td><td>70%</td><td>70%</td><td>57%</td><td>58%</td><td>70%</td></tr></tbody></table></div>
+      <p class="note">한계도 있습니다. 직업 피해를 잰 측정이 '안 다치는' 조건이라 근접 직업이 실제보다 유리하게 잡혔고, 추천표는 궁극기를 쓰지 않는 봇으로 맞췄기 때문에 자동 궁극기를 쓰면 추천보다 6~32% 여유가 생깁니다.</p>
+    </section>
+    <section class="blk" aria-labelledby="early-t">
+      <h2 id="early-t">2. 첫 플레이 기록으로 초반 다듬기</h2>
+      <div class="prose">
+        <p>봇은 지치지 않습니다. 사람은 다릅니다. 처음 해 보는 분의 기록을 보니 한 판이 80~155초나 걸렸고, 15스테이지 보스에서 네 번을 연달아 졌습니다. 봇에게는 문제없던 길이가 사람에게는 '언제 끝나나' 싶은 길이였던 것입니다.</p>
+        <p>그래서 1~14스테이지 지도를 52×40칸에서 39×30칸 근처로 줄이고, 방 수를 7개에서 4~6개로 줄였습니다. 몬스터가 절반쯤 줄어든 만큼 경험치를 1.6배, 장비·골드·강화석·보석이 떨어질 확률을 1.8배로 올려 성장 속도는 지켰습니다. 5·10·15스테이지 보스 체력도 낮췄습니다. 탑·레이드·아레나에는 이 도움이 걸리지 않게 했습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="처음 15스테이지 다듬기 전후" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">처음 15스테이지 다듬기 전후</caption><thead><tr><th scope="col"></th><th scope="col">다듬기 전</th><th scope="col">다듬은 뒤</th></tr></thead><tbody><tr><th scope="row">한 판 걸리는 시간(첫 플레이 기록)</th><td>80 ~ 155초</td><td>대부분 30 ~ 70초(새 파티 3번)</td></tr><tr><th scope="row">1 → 16스테이지 합</th><td>38 ~ 54분</td><td>21 ~ 26분</td></tr><tr><th scope="row">15스테이지 보스</th><td>네 번 연속 패</td><td>실패 합 2번(사냥 조금 하면 넘음)</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="bot-t">
+      <h2 id="bot-t">3. 자동 전투가 헤매던 이유</h2>
+      <div class="prose">
+        <p>'아이템을 따라가다 못 먹는다', '길 찾다 얼어 있다', '스킬은 안 쓰고 평타만 친다'는 말을 듣고, 다섯 직업 조합 넷으로 스테이지 네 곳을 세 판씩, 모두 48판을 돌려 기록했습니다.</p>
+        <p>헤맴의 원인은 판단이 너무 자주 바뀌는 데 있었습니다. 목표까지 직선이 뚫렸는지를 0.2칸마다 다시 보니, 직선으로 갔다가 찾은 길로 갔다가를 반복하며 제자리걸음을 했습니다. 찾은 길이 있고 목표가 그대로면 끝까지 그 길로 가게 바꾸자 판당 2.8번이던 헤맴이 0.04번이 됐습니다.</p>
+        <p>평타만 치던 것은 적이 적을 때 스킬을 아끼던 규칙 탓이었습니다. 마나가 절반 넘게 있으면 한 마리에게도 피해 스킬을 쓰게 했습니다. 남은 13%는 방어 버프·순간이동·이미 불러 둔 소환처럼 일부러 아끼는 몫입니다. 줍기는 10칸 제한을 없애 지도 전체에서 가까운 순으로, 못 가는 곳은 바로 건너뛰게 했습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="자동 전투 점검(직업 조합 4 × 스테이지 4곳 × 3판 = 48판)" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">자동 전투 점검(직업 조합 4 × 스테이지 4곳 × 3판 = 48판)</caption><thead><tr><th scope="col"></th><th scope="col">고치기 전</th><th scope="col">고친 뒤</th></tr></thead><tbody><tr><th scope="row">깬 판 · 평균 시간</th><td>34판 · 117초</td><td>37판 · 98초</td></tr><tr><th scope="row">판 끝에 남은 떨어진 것</th><td>5%</td><td>2%</td></tr><tr><th scope="row">스킬을 쓸 수 있는데 평타만 친 시간</th><td>26%</td><td>13%</td></tr><tr><th scope="row">3초 걷는데 제자리(헤맴)</th><td>판당 2.8번</td><td>판당 0.04번</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="thorn-t">
+      <h2 id="thorn-t">4. 내 일격이 되돌아와 쓰러지던 버그</h2>
+      <div class="prose">
+        <p>41스테이지에서 닌자가 교대해 들어오자마자 쓰러지는 기록이 있었습니다. 처음엔 '교대하면 죽는다'로 보였지만, 기록을 따라가 보니 범인은 가시 정예였습니다. 가시는 '준 피해 × 비율'을 되돌리는데, 전투력이 커지자 내 한 방이 그대로 돌아왔습니다. 되돌아온 피해가 245,855, 닌자 체력은 2,589였습니다.</p>
+        <p>되돌리는 양에 상한을 걸어 한 번에 내 최대 체력의 일정 비율까지만 돌아오게 했습니다. 정예 가시는 8%, 탑 가시는 12%, 보스의 가시 갑옷은 20%입니다. 가시는 여전히 아프지만, 강해질수록 더 쉽게 죽는 이상한 일은 없어졌습니다.</p>
+        <p>비슷한 일이 45스테이지에서도 있었습니다. 공격 장비만 단계마다 두 배로 커지고 체력은 그만큼 크지 않아, 보스 한 방이 세 사람을 차례로 눕혔습니다. 방어구에 단계마다 1.6배씩 커지는 '단계 체력'을 붙여 맞췄습니다. 숫자 하나를 고칠 때마다 봇으로 같은 구간을 다시 돌려, 고친 곳 말고 다른 곳이 무너지지 않았는지 확인합니다.</p>
+      </div>
+      <p class="tip">바뀐 것을 날짜별로 보려면 <a href="/games/dungeon/updates/">업데이트 소식</a>을 보세요.</p>
+    </section>
+    </article>
+    <nav class="pnav" aria-label="이전 · 다음 쪽"><a class="prev" href="/games/dungeon/updates/" rel="prev"><span class="meta">← 이전</span><b>업데이트 소식</b></a><a class="next" href="/games/dungeon/"><span class="meta">처음으로 →</span><b>하루 던전 소개</b></a></nav>
+    <section class="blk" aria-labelledby="more-t">
+      <h2 id="more-t">하루 던전 공략 · 도감 · 소식</h2>
+      <ul class="dlist"><li><a href="/games/dungeon/guide/"><b>처음 하는 법</b><span>파티 고르기 · 도전과 사냥터 · 별과 보상 · 1~15스테이지</span></a></li><li><a href="/games/dungeon/classes/"><b>직업 다섯 · 교대</b><span>능력치 · 무기 19종 · 교대 시너지 11 · 조합 보너스 10 · 궁극기</span></a></li><li><a href="/games/dungeon/skills/"><b>스킬 · 전직</b><span>갈래 15 · 스킬 랭크 · 변형 · 전직 2~5차 · 숙련</span></a></li><li><a href="/games/dungeon/gear/"><b>장비 · 강화 · 합성 · 뽑기</b><span>등급 7 · 장비 단계 · 강화 확률 · 천장 · 유물 각인</span></a></li><li><a href="/games/dungeon/monsters/"><b>몬스터 · 보스 도감</b><span>첫 무리 9종 능력치 · 보스 공략 · 풍경 24곳 우두머리</span></a></li><li><a href="/games/dungeon/stages/"><b>지역 · 원정 공략</b><span>구역과 바퀴 · 약점 속성 24곳 · 원정 지도 · 원정 보물 27</span></a></li><li><a href="/games/dungeon/content/"><b>탑 · 레이드 · 아레나 · 낚시</b><span>시너지 탑 · 재화 탑 · 레이드 · 아레나 · 월드 보스 · 낚시터 8곳</span></a></li><li><a href="/games/dungeon/growth/"><b>성장 · 환생</b><span>캐릭터별 레벨 · 오프라인 보상 · 영혼석 · 환생 나무 16칸</span></a></li><li><a href="/games/dungeon/updates/"><b>업데이트 소식</b><span>10월 8일 첫 판부터 10월 22일까지</span></a></li><li><a href="/games/dungeon/devlog/" aria-current="page"><b>개발 일지</b><span>봇으로 추천 전투력 맞추기 · 첫 플레이 기록으로 초반 다듬기</span></a></li></ul>
+      <div class="cta"><a class="btn" href="https://games.haru-hub.com/arpg/" target="_blank" rel="noopener">하루 던전 바로 하기 ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/dungeon/">하루 던전</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+    </nav>
+    <p>haru-hub · 개인이 만들고 운영하는 게임과 서비스 모음 · <a href="/">첫 화면</a></p>
+    <p class="meta">마지막 갱신 2026.12.10 · 숫자는 하루 던전 v187 판의 게임 코드에서 옮겼습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

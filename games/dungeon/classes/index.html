@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>직업 다섯 · 교대 — 능력치, 무기, 교대 시너지, 궁극기 · 하루 던전 · haru-hub</title>
+<meta name="description" content="하루 던전의 다섯 직업(전사·닌자·마법사·권사·정령사)의 기본 능력치와 마나 차는 방식, 직업 기믹, 무기 19종의 특성, 교대할 때 쓰는 등장 기술, 교대 시너지 11가지, 조합 보너스 10가지, 궁극기를 정리했습니다.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1416">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/games/dungeon/classes/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://haru-hub.com/games/dungeon/classes/">
+<meta property="og:title" content="직업 다섯 · 교대 — 능력치, 무기, 교대 시너지, 궁극기 · 하루 던전 · haru-hub">
+<meta property="og:description" content="하루 던전의 다섯 직업(전사·닌자·마법사·권사·정령사)의 기본 능력치와 마나 차는 방식, 직업 기믹, 무기 19종의 특성, 교대할 때 쓰는 등장 기술, 교대 시너지 11가지, 조합 보너스 10가지, 궁극기를 정리했습니다.">
+<meta property="og:image" content="https://haru-hub.com/assets/games/og-dungeon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
+<link rel="stylesheet" href="/assets/style.css?v=20261210a">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임", "item": "https://haru-hub.com/games/"}, {"@type": "ListItem", "position": 2, "name": "하루 던전", "item": "https://haru-hub.com/games/dungeon/"}, {"@type": "ListItem", "position": 3, "name": "직업 다섯 · 교대", "item": "https://haru-hub.com/games/dungeon/classes/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="bar scrolled">
+  <div class="wrap bar-in">
+    <a class="logo" href="/">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/" aria-current="true">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">haru-hub</a><span aria-hidden="true">›</span><a href="/games/">게임</a><span aria-hidden="true">›</span><a href="/games/dungeon/">하루 던전</a><span aria-hidden="true">›</span><span aria-current="page">직업 다섯 · 교대</span></nav>
+    <h1 class="page-title">직업 다섯 · 교대</h1>
+    <p class="lede">하루 던전의 싸움은 세 사람이 번갈아 나서는 교대가 중심입니다. 직업마다 잘하는 일, 쓸 수 있는 무기, 교대해 들어오며 쓰는 기술, 앞사람이 걸어 둔 상태를 이어받아 터뜨리는 시너지를 한곳에 모았습니다.</p>
+    <article class="doc">
+    <section class="blk" aria-labelledby="five-t">
+      <h2 id="five-t">다섯 직업</h2>
+      <div class="prose">
+        <p><b>전사</b>는 튼튼한 근접입니다. 체력과 방어가 가장 높고, 대검·도끼·망치·창처럼 무거운 무기로 한 번에 묵직하게 칩니다. <b>닌자</b>는 빠른 근접과 표창으로 치명타를 노립니다. 기본 체력은 낮지만 최대 체력 ×1.6과 회피 +15를 따로 받아, 보스에게 한 방에 눕지 않게 맞춰 두었습니다.</p>
+        <p><b>마법사</b>는 멀리서 화염·냉기·비전 마법으로 넓게 때립니다. 체력이 가장 낮은 대신 마나통이 크고 저절로 빨리 찹니다. <b>권사</b>는 곤과 맨손으로 빠르게 몰아치는 근접으로, 스킬로 기를 모아 기본 공격으로 터뜨립니다. <b>정령사</b>는 정령을 불러 함께 싸우는 원거리로, 바닥에 까는 장판과 소환수가 강점입니다.</p>
+        <p>직업 사이의 힘 차이는 봇으로 잰 피해량을 보고 맞췄습니다. 같은 레벨, 같은 희귀 장비 한 벌로 혼자 싸우게 했을 때 보스에게 주는 피해가 가장 센 직업과 가장 약한 직업 사이에 3.12배가 났던 것을 직업마다 보정을 곱해 1.11배까지 줄였습니다. 스킬 구성은 그대로 두고 크기만 맞췄기 때문에, 정령사는 넓게, 닌자는 한 놈을 빠르게 잡는 개성은 남아 있습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="직업별 기본 능력치" tabindex="0" style="--minw:640px"><table class="tbl"><caption class="sr">직업별 기본 능력치</caption><thead><tr><th scope="col">직업</th><th scope="col">체력(기본 / 레벨당)</th><th scope="col">마나(기본 / 레벨당)</th><th scope="col">이동</th><th scope="col">치명타</th><th scope="col">방어구 계열</th></tr></thead><tbody><tr><th scope="row">전사</th><td>95 / +17</td><td>40 / +4</td><td>4.0</td><td>5%</td><td>판금</td></tr><tr><th scope="row">닌자</th><td>75 / +13 (최대 체력 ×1.6, 회피 +15)</td><td>40 / +4</td><td>4.5</td><td>10%</td><td>가죽</td></tr><tr><th scope="row">마법사</th><td>62 / +10</td><td>70 / +7</td><td>4.0</td><td>5%</td><td>천</td></tr><tr><th scope="row">권사</th><td>85 / +15</td><td>45 / +4</td><td>4.3</td><td>7%</td><td>가죽</td></tr><tr><th scope="row">정령사</th><td>68 / +11</td><td>65 / +6</td><td>4.0</td><td>5%</td><td>천</td></tr></tbody></table></div>
+      <p class="note">체력 '레벨당'은 레벨이 하나 오를 때 더해지는 값입니다. 실제 체력은 여기에 장비·스킬·전직 보너스가 붙어 훨씬 커집니다.</p>
+    </section>
+    <section class="blk" aria-labelledby="mech-t">
+      <h2 id="mech-t">마나와 직업 기믹</h2>
+      <div class="prose">
+        <p>마나가 차는 방식이 직업마다 다릅니다. 전사는 때리고 맞을수록, 닌자는 치명타가 날수록 마나가 차서 몸으로 부딪쳐야 스킬을 씁니다. 마법사와 정령사는 가만히 있어도 잘 찹니다. 직업 기믹은 전투 화면의 작은 띠로 보입니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="직업마다 다른 마나 · 기믹" tabindex="0" style="--minw:620px"><table class="tbl"><caption class="sr">직업마다 다른 마나 · 기믹</caption><thead><tr><th scope="col">직업</th><th scope="col">마나가 차는 방식</th><th scope="col">기믹</th></tr></thead><tbody><tr><th scope="row">전사</th><td>기본 공격이 맞으면 5%, 맞을 때마다 3%</td><td><b>분노</b> — 기본 공격 +4, 맞으면 +7. 100이 되면 다음 스킬 피해 ×1.5</td></tr><tr><th scope="row">닌자</th><td>치명타마다 4%, 기본 공격이 맞으면 3%</td><td><b>연계</b> — 다른 스킬을 4초 안에 이어 쓰면 쌓임(최대 5). 한 겹마다 스킬 피해 +8%. 같은 스킬을 연달아 쓰면 끊김</td></tr><tr><th scope="row">마법사</th><td>마나통이 크고 저절로 빨리 참</td><td><b>과부하</b> — 스킬 5번째마다 마나 없이 피해 ×1.6</td></tr><tr><th scope="row">권사</th><td>기본 공격이 맞으면 6%</td><td><b>기</b> — 스킬마다 1, 5가 되면 다음 기본 공격이 둘레 2.6칸 260% 기 폭발</td></tr><tr><th scope="row">정령사</th><td>기본 공격이 맞으면 3%, 저절로도 참</td><td><b>교감</b> — 스킬 4번째마다 정령 하나가 공짜로(6초)</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="weapon-t">
+      <h2 id="weapon-t">무기 19종</h2>
+      <div class="prose">
+        <p>무기는 직업마다 쓸 수 있는 계열이 정해져 있고, 계열마다 특성이 하나씩 붙습니다. 피해는 1레벨 기준이고, 장비 단계·등급·강화가 오를수록 커집니다. 갑옷·투구·신발은 판금(전사)·가죽(닌자·권사)·천(마법사·정령사)으로 나뉘지만, 방어도는 계열과 상관없이 같고 누가 낄 수 있는지만 다릅니다. 반지와 부적은 누구나 낍니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="무기 19종(1레벨 기준)" tabindex="0" style="--minw:600px"><table class="tbl"><caption class="sr">무기 19종(1레벨 기준)</caption><thead><tr><th scope="col">무기</th><th scope="col">직업</th><th scope="col">피해</th><th scope="col">초당 공격</th><th scope="col">특성</th></tr></thead><tbody><tr><th scope="row">장검</th><td>전사</td><td>5~9</td><td>1.15</td><td>균형 — 피해 +5%</td></tr><tr><th scope="row">기사검</th><td>전사</td><td>6~10</td><td>1.05</td><td>균형 — 피해 +5%</td></tr><tr><th scope="row">대검</th><td>전사</td><td>10~17</td><td>0.8</td><td>휘두르기 — 옆 적도 50% 피해</td></tr><tr><th scope="row">전투 도끼</th><td>전사</td><td>8~14</td><td>0.95</td><td>출혈 — 3초 동안 초당 공격력 15%</td></tr><tr><th scope="row">망치</th><td>전사</td><td>11~18</td><td>0.75</td><td>기절 — 15% 확률 1초</td></tr><tr><th scope="row">몽둥이</th><td>전사 · 권사</td><td>5~9</td><td>1.1</td><td>밀쳐내기</td></tr><tr><th scope="row">창</th><td>전사</td><td>7~12</td><td>0.95</td><td>관통 — 뒤 적도 50%, 사거리 +0.45</td></tr><tr><th scope="row">닌자도</th><td>닌자</td><td>5~9</td><td>1.35</td><td>날렵함 — 이동 속도 +8%</td></tr><tr><th scope="row">태도</th><td>닌자</td><td>6~11</td><td>1.2</td><td>일섬 — 치명타 피해 +50%</td></tr><tr><th scope="row">세검</th><td>닌자</td><td>4~8</td><td>1.45</td><td>정밀 — 치명타 확률 +8%</td></tr><tr><th scope="row">사이</th><td>닌자</td><td>3~6</td><td>1.85</td><td>연타 — 매우 빠름</td></tr><tr><th scope="row">채찍</th><td>닌자</td><td>5~10</td><td>1.1</td><td>휘감기 — 2초 둔화, 사거리 +0.7</td></tr><tr><th scope="row">마법 지팡이</th><td>마법사</td><td>5~9</td><td>1.1</td><td>마법구 — 멀리 쏘는 기본 공격</td></tr><tr><th scope="row">나무 지팡이</th><td>마법사</td><td>7~12</td><td>0.9</td><td>마법구</td></tr><tr><th scope="row">마법서</th><td>마법사 · 정령사</td><td>4~8</td><td>1.2</td><td>지식 — 마법구 + 스킬 재사용 −10%</td></tr><tr><th scope="row">곤</th><td>권사</td><td>5~9</td><td>1.4</td><td>연타 — 빠르고 길게</td></tr><tr><th scope="row">월아산</th><td>권사</td><td>8~13</td><td>1.0</td><td>밀쳐내기</td></tr><tr><th scope="row">뼈 토템</th><td>정령사</td><td>5~9</td><td>1.15</td><td>정령구 — 멀리 쏘는 기본 공격</td></tr><tr><th scope="row">삼지 토템</th><td>정령사</td><td>7~12</td><td>0.95</td><td>정령구</td></tr></tbody></table></div>
+      <p class="tip">빠른 무기(사이·세검·곤)는 한 대 피해가 작아도 맞힐 때 붙는 효과(중독·출혈·마나 차기)를 자주 굴립니다. 닌자와 권사처럼 맞혀서 마나를 채우는 직업과 잘 맞습니다.</p>
+    </section>
+    <section class="blk" aria-labelledby="tag-t">
+      <h2 id="tag-t">교대와 등장 기술</h2>
+      <div class="prose">
+        <p>전투에는 한 사람만 나서고, 나머지 둘은 뒤에서 쉬며 초당 최대 체력·마나의 3%씩 회복합니다. 교대 단추(PC는 Tab)를 누르면 다음 사람이 들어오고, 교대는 4초에 한 번 쓸 수 있습니다. 싸우던 사람이 쓰러지면 다음 사람이 저절로 나서고, 셋 다 쓰러지면 그 판은 집니다.</p>
+        <p>들어오는 사람은 곧바로 등장 기술을 씁니다. 그래서 교대는 체력이 낮을 때 빼는 용도만이 아니라, 몰려든 적 사이에 기절이나 둔화를 깔고 들어가는 공격 수단이기도 합니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="교대해 들어올 때 쓰는 등장 기술" tabindex="0" style="--minw:440px"><table class="tbl"><caption class="sr">교대해 들어올 때 쓰는 등장 기술</caption><thead><tr><th scope="col">직업</th><th scope="col">이름</th><th scope="col">효과</th></tr></thead><tbody><tr><th scope="row">전사</th><td>내려찍기</td><td>둘레 2칸 120% 피해 + 1초 기절</td></tr><tr><th scope="row">닌자</th><td>등장 표창</td><td>사방으로 표창 8개(각 60%)</td></tr><tr><th scope="row">마법사</th><td>등장 서리</td><td>둘레 2.5칸 80% 피해 + 둔화</td></tr><tr><th scope="row">권사</th><td>등장 연환각</td><td>둘레 2칸 90% 피해 2연타</td></tr><tr><th scope="row">정령사</th><td>등장 정령</td><td>정령 하나를 5초 동안 부름</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="syn-t">
+      <h2 id="syn-t">교대 시너지와 조합 보너스</h2>
+      <div class="prose">
+        <p>앞사람이 적에게 걸어 둔 상태를 들어온 사람이 교대 후 5초 안에 치면 교대 시너지가 터집니다. 예를 들어 마법사가 얼린 적을 전사가 치면 피해가 두 배입니다. 자동 사냥도 이 시너지를 노려 교대합니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="교대 시너지 11가지" tabindex="0" style="--minw:560px"><table class="tbl"><caption class="sr">교대 시너지 11가지</caption><thead><tr><th scope="col">이름</th><th scope="col">앞사람 → 들어온 사람</th><th scope="col">조건</th><th scope="col">효과</th></tr></thead><tbody><tr><th scope="row">얼음 깨기</th><td>마법사 → 전사</td><td>언 적</td><td>피해 ×2</td></tr><tr><th scope="row">서늘한 칼끝</th><td>마법사 → 닌자</td><td>둔화된 적</td><td>확정 치명타</td></tr><tr><th scope="row">독 연소</th><td>닌자 → 마법사</td><td>중독된 적</td><td>독을 한꺼번에 터뜨림(×1.5)</td></tr><tr><th scope="row">표적</th><td>닌자 → 전사</td><td>중독된 적</td><td>피해 ×1.4</td></tr><tr><th scope="row">벌어진 상처</th><td>전사 → 닌자</td><td>출혈 중인 적</td><td>피해 ×1.6</td></tr><tr><th scope="row">무방비</th><td>전사 → 마법사</td><td>기절한 적</td><td>피해 ×1.8</td></tr><tr><th scope="row">기 폭파</th><td>권사 → 마법사</td><td>기절한 적</td><td>피해 ×1.6</td></tr><tr><th scope="row">흔들린 사냥감</th><td>권사 → 정령사</td><td>기절한 적</td><td>피해 ×1.5</td></tr><tr><th scope="row">정령 불씨</th><td>정령사 → 전사</td><td>불타는 적</td><td>피해 ×1.5</td></tr><tr><th scope="row">바람 가르기</th><td>정령사 → 권사</td><td>둔화된 적</td><td>확정 치명타</td></tr><tr><th scope="row">점혈</th><td>닌자 → 권사</td><td>중독된 적</td><td>피해 ×1.5</td></tr></tbody></table></div>
+      <div class="prose" style="margin-top:16px">
+        <p>조합 보너스는 출전 셋 가운데 두 직업이 함께 있으면 늘 붙는 지속 효과입니다. 셋을 고르면 두 사람씩 짝이 세 번 생기므로 보너스가 여럿 붙을 수 있습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="조합 보너스 10가지(출전에 둘이 함께 있으면 늘)" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">조합 보너스 10가지(출전에 둘이 함께 있으면 늘)</caption><thead><tr><th scope="col">조합</th><th scope="col">이름</th><th scope="col">보너스</th></tr></thead><tbody><tr><th scope="row">전사 + 닌자</th><td>칼과 그림자</td><td>치명타 +5%, 공격 속도 +6%</td></tr><tr><th scope="row">전사 + 마법사</th><td>방패와 지팡이</td><td>체력 +10%, 재사용 −6%</td></tr><tr><th scope="row">닌자 + 마법사</th><td>독과 불꽃</td><td>피해 +8%, 중독·연소 +5</td></tr><tr><th scope="row">전사 + 권사</th><td>강철과 주먹</td><td>체력 +6%, 공격 속도 +6%</td></tr><tr><th scope="row">전사 + 정령사</th><td>방패와 정령</td><td>방어도 +10%, 소환수 피해 +10%</td></tr><tr><th scope="row">닌자 + 권사</th><td>그림자 무술</td><td>치명타 +4%, 회피 +3%</td></tr><tr><th scope="row">닌자 + 정령사</th><td>독과 바람</td><td>중독 +5, 이동 +6%, 피해 +4%</td></tr><tr><th scope="row">마법사 + 권사</th><td>기와 마력</td><td>재사용 −6%, 마나 회복 +15%</td></tr><tr><th scope="row">마법사 + 정령사</th><td>원소의 합</td><td>범위 +8%, 장판 피해 +8%</td></tr><tr><th scope="row">권사 + 정령사</th><td>수련과 교감</td><td>체력 +6%, 소환수 피해 +8%, 피해 +4%</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="ult-t">
+      <h2 id="ult-t">궁극기</h2>
+      <div class="prose">
+        <p>직업마다 궁극기가 하나 있고, 전투 화면 가운데 띠의 '궁' 자리에 있습니다. 게이지는 판마다 0부터 시작해 기본 공격이 맞을 때, 스킬을 쓸 때, 맞을 때 조금씩 찹니다. 가득 차면 누릅니다. 자동 사냥 중에는 게이지가 차고 적이 가까우면 알아서 쓰고, 설정의 '궁극기 자동'을 끄면 직접 누를 수 있습니다. 위력은 보스 한 판 피해의 10~20%가 되도록 맞췄습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="궁극기" tabindex="0" style="--minw:480px"><table class="tbl"><caption class="sr">궁극기</caption><thead><tr><th scope="col">직업</th><th scope="col">이름</th><th scope="col">효과</th></tr></thead><tbody><tr><th scope="row">전사</th><td>대지 가르기</td><td>가까운 적 둘레 3.5칸을 내리찍어 큰 피해 + 1.2초 기절</td></tr><tr><th scope="row">닌자</th><td>그림자 천살</td><td>가까운 적 둘레 3칸을 4번 벰</td></tr><tr><th scope="row">마법사</th><td>별 폭발</td><td>가리킨 곳 4칸에 별이 터짐</td></tr><tr><th scope="row">권사</th><td>천지 장풍</td><td>가리킨 쪽 11칸 굵은 장풍 3연타</td></tr><tr><th scope="row">정령사</th><td>정령 폭풍</td><td>가리킨 곳 4칸을 바람 정령이 휩쓸고 둔화</td></tr></tbody></table></div>
+      <p class="tip">스킬 갈래와 전직은 <a href="/games/dungeon/skills/">스킬 · 전직</a>에서 이어서 볼 수 있습니다.</p>
+    </section>
+    </article>
+    <nav class="pnav" aria-label="이전 · 다음 쪽"><a class="prev" href="/games/dungeon/guide/" rel="prev"><span class="meta">← 이전</span><b>처음 하는 법</b></a><a class="next" href="/games/dungeon/skills/" rel="next"><span class="meta">다음 →</span><b>스킬 · 전직</b></a></nav>
+    <section class="blk" aria-labelledby="more-t">
+      <h2 id="more-t">하루 던전 공략 · 도감 · 소식</h2>
+      <ul class="dlist"><li><a href="/games/dungeon/guide/"><b>처음 하는 법</b><span>파티 고르기 · 도전과 사냥터 · 별과 보상 · 1~15스테이지</span></a></li><li><a href="/games/dungeon/classes/" aria-current="page"><b>직업 다섯 · 교대</b><span>능력치 · 무기 19종 · 교대 시너지 11 · 조합 보너스 10 · 궁극기</span></a></li><li><a href="/games/dungeon/skills/"><b>스킬 · 전직</b><span>갈래 15 · 스킬 랭크 · 변형 · 전직 2~5차 · 숙련</span></a></li><li><a href="/games/dungeon/gear/"><b>장비 · 강화 · 합성 · 뽑기</b><span>등급 7 · 장비 단계 · 강화 확률 · 천장 · 유물 각인</span></a></li><li><a href="/games/dungeon/monsters/"><b>몬스터 · 보스 도감</b><span>첫 무리 9종 능력치 · 보스 공략 · 풍경 24곳 우두머리</span></a></li><li><a href="/games/dungeon/stages/"><b>지역 · 원정 공략</b><span>구역과 바퀴 · 약점 속성 24곳 · 원정 지도 · 원정 보물 27</span></a></li><li><a href="/games/dungeon/content/"><b>탑 · 레이드 · 아레나 · 낚시</b><span>시너지 탑 · 재화 탑 · 레이드 · 아레나 · 월드 보스 · 낚시터 8곳</span></a></li><li><a href="/games/dungeon/growth/"><b>성장 · 환생</b><span>캐릭터별 레벨 · 오프라인 보상 · 영혼석 · 환생 나무 16칸</span></a></li><li><a href="/games/dungeon/updates/"><b>업데이트 소식</b><span>10월 8일 첫 판부터 10월 22일까지</span></a></li><li><a href="/games/dungeon/devlog/"><b>개발 일지</b><span>봇으로 추천 전투력 맞추기 · 첫 플레이 기록으로 초반 다듬기</span></a></li></ul>
+      <div class="cta"><a class="btn" href="https://games.haru-hub.com/arpg/" target="_blank" rel="noopener">하루 던전 바로 하기 ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/dungeon/">하루 던전</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+    </nav>
+    <p>haru-hub · 개인이 만들고 운영하는 게임과 서비스 모음 · <a href="/">첫 화면</a></p>
+    <p class="meta">마지막 갱신 2026.12.10 · 숫자는 하루 던전 v187 판의 게임 코드에서 옮겼습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

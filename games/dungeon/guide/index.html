@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>처음 하는 법 — 파티 고르기부터 15스테이지 보스까지 · 하루 던전 · haru-hub</title>
+<meta name="description" content="하루 던전을 처음 하는 분을 위한 안내. 출전 셋 고르기, 도전과 사냥터의 차이, 스테이지와 구역 구조, 첫 클리어·별·재획 보상, 초반 1~15스테이지에서 알아 둘 것을 게임 코드의 숫자로 정리했습니다.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1416">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/games/dungeon/guide/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://haru-hub.com/games/dungeon/guide/">
+<meta property="og:title" content="처음 하는 법 — 파티 고르기부터 15스테이지 보스까지 · 하루 던전 · haru-hub">
+<meta property="og:description" content="하루 던전을 처음 하는 분을 위한 안내. 출전 셋 고르기, 도전과 사냥터의 차이, 스테이지와 구역 구조, 첫 클리어·별·재획 보상, 초반 1~15스테이지에서 알아 둘 것을 게임 코드의 숫자로 정리했습니다.">
+<meta property="og:image" content="https://haru-hub.com/assets/games/og-dungeon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
+<link rel="stylesheet" href="/assets/style.css?v=20261210a">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임", "item": "https://haru-hub.com/games/"}, {"@type": "ListItem", "position": 2, "name": "하루 던전", "item": "https://haru-hub.com/games/dungeon/"}, {"@type": "ListItem", "position": 3, "name": "처음 하는 법", "item": "https://haru-hub.com/games/dungeon/guide/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="bar scrolled">
+  <div class="wrap bar-in">
+    <a class="logo" href="/">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/" aria-current="true">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">haru-hub</a><span aria-hidden="true">›</span><a href="/games/">게임</a><span aria-hidden="true">›</span><a href="/games/dungeon/">하루 던전</a><span aria-hidden="true">›</span><span aria-current="page">처음 하는 법</span></nav>
+    <h1 class="page-title">처음 하는 법</h1>
+    <p class="lede">하루 던전을 처음 여는 분을 위한 안내입니다. 누구를 먼저 내보낼지, '도전'과 '사냥터'가 어떻게 다른지, 판이 끝나면 무엇을 받는지, 처음 15스테이지에서 막히지 않으려면 무엇을 하면 되는지 정리했습니다. 숫자는 모두 게임 코드에 들어 있는 값입니다.</p>
+    <article class="doc">
+    <section class="blk" aria-labelledby="party-t">
+      <h2 id="party-t">출전 셋 고르기</h2>
+      <div class="prose">
+        <p>첫 화면에는 전사·닌자·마법사·권사·정령사 다섯 직업 카드가 있습니다. 이 가운데 셋을 누르면 누른 순서대로 1번·2번·3번 출전이 됩니다. 다섯 명 모두 내 캐릭터로 남지만 싸움에 나가는 것은 이 셋이고, 장비를 낄 수 있는 것도 셋뿐입니다.</p>
+        <p>처음이라면 전사 → 닌자 → 마법사로 시작해도 충분합니다. 전사는 튼튼해서 앞에 서기 좋고, 닌자는 빠르게 치명타를 내고, 마법사는 멀리서 넓게 때립니다. 세 사람이 서로 다른 일을 하니 막히는 곳이 적습니다. 카드를 누르면 직업 설명이 먼저 나오니 읽고 골라도 됩니다.</p>
+        <p>출전 셋은 10스테이지를 깨기 전까지는 공짜로 바꿀 수 있습니다. 그 뒤로는 보석 300(환생한 뒤엔 영혼석 5로도)이 들고, 환생할 때 다시 공짜로 고릅니다. 출전하지 않은 직업도 사냥 경험치의 30%를 받아 조금씩 자랍니다.</p>
+      </div>
+      <figure class="fig">
+        <img src="/assets/games/dungeon-1.webp" width="540" height="1170" loading="lazy" decoding="async" alt="하루 던전 첫 화면. 다섯 직업 카드 중 셋이 1번 2번 3번으로 골라져 있다.">
+        <figcaption>파티 고르기 화면. 누른 순서가 곧 출전 순서입니다.</figcaption>
+      </figure>
+    </section>
+    <section class="blk" aria-labelledby="hunt-t">
+      <h2 id="hunt-t">도전과 사냥터</h2>
+      <div class="prose">
+        <p>하루 던전은 켜 두면 계속 싸우는 게임입니다. 전투에는 두 가지 상태가 있습니다.</p>
+      </div>
+      <ul class="dash">
+        <li><b>도전 N</b> — 아직 못 깬 다음 스테이지에 들어갑니다. 깨면 그다음 스테이지로 계속 도전하고, 지면 사냥터로 돌아갑니다.</li>
+        <li><b>사냥터</b> — 이미 깬 스테이지를 계속 돌며 경험치·골드·장비를 모읍니다. 따로 정하지 않으면 실제로 깬 가장 높은 스테이지를 따라갑니다. 사냥터에서 지면 한 칸 아래로 내려가고, 세 판 내리 깨면 한 칸 올라갑니다.</li>
+        <li><b>자동 도전</b> — 사냥하는 동안 8판마다 한 번, 파티 전투력이 다음 스테이지 추천 전투력의 95%를 넘으면 저절로 다시 도전합니다.</li>
+        <li><b>여기서 사냥</b> — 열린 스테이지 아무 데나 골라 사냥터로 고정할 수 있습니다. 로비의 '고정 풀기'로 다시 최고 스테이지를 따라가게 합니다.</li>
+      </ul>
+      <div class="prose" style="margin-top:16px">
+        <p>그래서 막혔다고 손으로 같은 판을 계속 다시 할 필요가 없습니다. 지면 사냥터에서 알아서 힘을 키우다가, 힘이 되면 다시 도전합니다. 할 일은 그사이 쌓인 장비를 끼고 스킬 포인트를 쓰는 것입니다.</p>
+        <p>직접 조작하면 보상이 조금 더 붙습니다. 자동을 끄고 직접 하면 경험치·골드 ×1.3, 이동과 기본 공격만 자동으로 두고 스킬을 직접 쓰는 '세미오토'는 ×1.15입니다. 세미오토는 자동 단추를 길게 누르거나 오른쪽 클릭으로 켭니다.</p>
+      </div>
+    </section>
+    <section class="blk" aria-labelledby="stage-t">
+      <h2 id="stage-t">스테이지는 이렇게 짜여 있어요</h2>
+      <div class="prose">
+        <p>스테이지는 1부터 끝없이 이어집니다. 한 판은 지도 한 장이고, 몬스터 무리를 모두 잡으면 끝납니다. 보스 판은 보스를 쓰러뜨리면 끝납니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="스테이지 짜임" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">스테이지 짜임</caption><thead><tr><th scope="col">무엇</th><th scope="col">값</th><th scope="col">알아 둘 것</th></tr></thead><tbody><tr><th scope="row">구역</th><td>5스테이지마다 바뀜</td><td>초록 숲 → 메아리 동굴 → 잊힌 폐허 순서로 돌아요</td></tr><tr><th scope="row">보스</th><td>5의 배수 스테이지</td><td>5·10·15 … 마다 보스 한 마리가 지도 끝에서 기다려요</td></tr><tr><th scope="row">바퀴</th><td>15스테이지 = 한 바퀴</td><td>16스테이지부터 같은 세 구역이 더 센 무리와 다른 풍경으로 다시 나와요</td></tr><tr><th scope="row">장</th><td>25스테이지 = 한 장</td><td>원정 지도는 장 단위로 다음 목표를 보여 줘요</td></tr><tr><th scope="row">몬스터 레벨</th><td>1 + (스테이지 − 1) × 0.9</td><td>떨어지는 장비의 기준 레벨도 이 값이에요</td></tr></tbody></table></div>
+      <p class="tip">구역마다 잘 맞는 싸움법이 다릅니다. 숲은 근접 몬스터가 떼로 오니 넓게 때리는 스킬이, 동굴은 멀리서 쏘는 해골이 있어 원거리가, 폐허는 단단한 거인과 가시 정예가 섞여 묶는 기술이 좋습니다. 자세한 내용은 <a href="/games/dungeon/stages/">지역 · 원정 공략</a>에 있습니다.</p>
+    </section>
+    <section class="blk" aria-labelledby="reward-t">
+      <h2 id="reward-t">보상과 별</h2>
+<div class="tbl-wrap" role="region" aria-label="판이 끝나면 받는 것" tabindex="0" style="--minw:560px"><table class="tbl"><caption class="sr">판이 끝나면 받는 것</caption><thead><tr><th scope="col">무엇</th><th scope="col">얼마</th><th scope="col">조건</th></tr></thead><tbody><tr><th scope="row">첫 클리어 보석</th><td>50 (보스 판 150)</td><td>그 스테이지를 처음 깼을 때 한 번</td></tr><tr><th scope="row">첫 클리어 골드</th><td>60 + 스테이지 × 30</td><td>10스테이지면 360</td></tr><tr><th scope="row">첫 클리어 장비</th><td>보스 판 레어 · 3의 배수 판 매직</td><td>확정으로 하나</td></tr><tr><th scope="row">별</th><td>별마다 보석 20</td><td>쓰러진 사람 없이 · 시간 안에 · 전부 처치, 별마다 처음 한 번</td></tr><tr><th scope="row">다시 깰 때(재획)</th><td>보석 5 + (스테이지 ÷ 5의 몫) × 2 · 골드 20 + 스테이지 × 10 · 강화석 1 + 스테이지 ÷ 4의 몫</td><td>깰 때마다</td></tr></tbody></table></div>
+      <div class="prose" style="margin-top:16px">
+        <p>별 세 개는 따로 셉니다. 쓰러진 사람 없이 깨면 하나, 시간 안에 깨면 하나, 판의 몬스터를 모두 잡으면 하나입니다. 시간 기준은 보스 판 240초, 보통 판은 180초에 스테이지마다 4초씩 늘어 최대 300초입니다. 별 보석은 별마다 처음 한 번만 나오니, 처음엔 깨는 데 집중하고 나중에 사냥터로 돌며 별을 채워도 됩니다.</p>
+        <p>이미 깬 스테이지를 다시 깨면 재획 보상이 나옵니다. 보석·골드·강화석이 조금씩이지만 자동으로 계속 쌓이므로, 뽑기와 강화의 바탕이 됩니다.</p>
+      </div>
+    </section>
+    <section class="blk" aria-labelledby="early-t">
+      <h2 id="early-t">처음 15스테이지</h2>
+      <div class="prose">
+        <p>처음 하는 사람의 첫 플레이 기록에서 한 판이 80~155초나 걸리고 15스테이지 보스에서 네 번 연속 졌습니다. 그래서 처음 15스테이지에는 아래 도움이 붙어 있습니다. 지도가 작고 몬스터가 적은 대신, 줄어든 만큼 경험치와 장비를 더 줍니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="처음 15스테이지에만 붙는 도움" tabindex="0" style="--minw:420px"><table class="tbl"><caption class="sr">처음 15스테이지에만 붙는 도움</caption><thead><tr><th scope="col">무엇</th><th scope="col">값</th></tr></thead><tbody><tr><th scope="row">지도 크기</th><td>보통 판보다 작게(1스테이지 39×30칸에서 조금씩 커짐)</td></tr><tr><th scope="row">몬스터 체력</th><td>× 0.7 (14스테이지까지)</td></tr><tr><th scope="row">경험치</th><td>× 1.6</td></tr><tr><th scope="row">장비가 떨어질 확률</th><td>× 1.8</td></tr><tr><th scope="row">5 · 10스테이지 보스 체력</th><td>× 0.36</td></tr><tr><th scope="row">15스테이지 보스 체력</th><td>× 0.5</td></tr></tbody></table></div>
+      <div class="prose" style="margin-top:16px">
+        <p>3스테이지를 깨면 시너지 탑이 열리고, 2스테이지를 깨면 상점에 마나 물약과 경험 물약이 들어옵니다. 레벨 20이 되면 그 캐릭터의 2차 전직 갈래를 고르라는 안내 카드가 뜹니다. 갈래는 나중에 바꿀 수 있으니 '추천대로'를 눌러도 괜찮습니다.</p>
+      </div>
+    </section>
+    <section class="blk" aria-labelledby="stuck-t">
+      <h2 id="stuck-t">처음에 자주 막히는 곳</h2>
+      <ul class="dash">
+        <li><b>15스테이지 보스</b> — 잊힌 폐허 앞의 첫 큰 벽입니다. 사냥터에서 몇 판 더 돌며 레벨과 장비를 올리면 넘습니다. 로비의 추천 전투력 옆 판정이 '부족'이면 힘을 더 키울 때, '컨트롤 승부'면 빌드를 맞출 때입니다.</li>
+        <li><b>가방이 참</b> — 가방은 60칸에서 시작합니다. 장비 화면의 '자동 장착'으로 좋은 것을 끼고, '일괄 판매'로 지난 단계 장비를 정리하세요. 주울 때 자동 판매도 켤 수 있습니다.</li>
+        <li><b>스킬 포인트가 쌓임</b> — 레벨마다 포인트가 생깁니다. 스킬 화면의 추천 빌드를 '이 빌드로 찍기' 하면 나머지는 레벨업 때 알아서 찍힙니다.</li>
+        <li><b>물약이 모자람</b> — 한 판에 쓸 수 있는 체력 물약은 5번, 마나 물약은 3번입니다. 들고 다니는 것은 99개까지라 상점에서 미리 채워 두면 됩니다.</li>
+      </ul>
+      <p class="tip">직업마다 무엇을 잘하는지는 <a href="/games/dungeon/classes/">직업 다섯 · 교대</a>, 장비를 고르는 법은 <a href="/games/dungeon/gear/">장비 · 강화 · 합성 · 뽑기</a>에 정리해 두었습니다.</p>
+    </section>
+    </article>
+    <nav class="pnav" aria-label="이전 · 다음 쪽"><a class="prev" href="/games/dungeon/"><span class="meta">← 처음</span><b>하루 던전 소개</b></a><a class="next" href="/games/dungeon/classes/" rel="next"><span class="meta">다음 →</span><b>직업 다섯 · 교대</b></a></nav>
+    <section class="blk" aria-labelledby="more-t">
+      <h2 id="more-t">하루 던전 공략 · 도감 · 소식</h2>
+      <ul class="dlist"><li><a href="/games/dungeon/guide/" aria-current="page"><b>처음 하는 법</b><span>파티 고르기 · 도전과 사냥터 · 별과 보상 · 1~15스테이지</span></a></li><li><a href="/games/dungeon/classes/"><b>직업 다섯 · 교대</b><span>능력치 · 무기 19종 · 교대 시너지 11 · 조합 보너스 10 · 궁극기</span></a></li><li><a href="/games/dungeon/skills/"><b>스킬 · 전직</b><span>갈래 15 · 스킬 랭크 · 변형 · 전직 2~5차 · 숙련</span></a></li><li><a href="/games/dungeon/gear/"><b>장비 · 강화 · 합성 · 뽑기</b><span>등급 7 · 장비 단계 · 강화 확률 · 천장 · 유물 각인</span></a></li><li><a href="/games/dungeon/monsters/"><b>몬스터 · 보스 도감</b><span>첫 무리 9종 능력치 · 보스 공략 · 풍경 24곳 우두머리</span></a></li><li><a href="/games/dungeon/stages/"><b>지역 · 원정 공략</b><span>구역과 바퀴 · 약점 속성 24곳 · 원정 지도 · 원정 보물 27</span></a></li><li><a href="/games/dungeon/content/"><b>탑 · 레이드 · 아레나 · 낚시</b><span>시너지 탑 · 재화 탑 · 레이드 · 아레나 · 월드 보스 · 낚시터 8곳</span></a></li><li><a href="/games/dungeon/growth/"><b>성장 · 환생</b><span>캐릭터별 레벨 · 오프라인 보상 · 영혼석 · 환생 나무 16칸</span></a></li><li><a href="/games/dungeon/updates/"><b>업데이트 소식</b><span>10월 8일 첫 판부터 10월 22일까지</span></a></li><li><a href="/games/dungeon/devlog/"><b>개발 일지</b><span>봇으로 추천 전투력 맞추기 · 첫 플레이 기록으로 초반 다듬기</span></a></li></ul>
+      <div class="cta"><a class="btn" href="https://games.haru-hub.com/arpg/" target="_blank" rel="noopener">하루 던전 바로 하기 ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/dungeon/">하루 던전</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+    </nav>
+    <p>haru-hub · 개인이 만들고 운영하는 게임과 서비스 모음 · <a href="/">첫 화면</a></p>
+    <p class="meta">마지막 갱신 2026.12.10 · 숫자는 하루 던전 v187 판의 게임 코드에서 옮겼습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>탑 · 레이드 · 아레나 · 월드 보스 · 낚시 — 스테이지 밖 콘텐츠 · 하루 던전 · haru-hub</title>
+<meta name="description" content="하루 던전의 스테이지 밖 콘텐츠를 정리했습니다. 두 명으로 오르는 시너지 탑의 층 특성 넷, 하루 세 번 보상을 주는 재화 탑 넷, 주마다 바뀌는 레이드와 월드 보스, 하루 열 번의 아레나, 낚시터 여덟 곳과 물고기 40종, 조개 상점 요리까지 게임 코드의 숫자로 담았습니다.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1416">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/games/dungeon/content/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://haru-hub.com/games/dungeon/content/">
+<meta property="og:title" content="탑 · 레이드 · 아레나 · 월드 보스 · 낚시 — 스테이지 밖 콘텐츠 · 하루 던전 · haru-hub">
+<meta property="og:description" content="하루 던전의 스테이지 밖 콘텐츠를 정리했습니다. 두 명으로 오르는 시너지 탑의 층 특성 넷, 하루 세 번 보상을 주는 재화 탑 넷, 주마다 바뀌는 레이드와 월드 보스, 하루 열 번의 아레나, 낚시터 여덟 곳과 물고기 40종, 조개 상점 요리까지 게임 코드의 숫자로 담았습니다.">
+<meta property="og:image" content="https://haru-hub.com/assets/games/og-dungeon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
+<link rel="stylesheet" href="/assets/style.css?v=20261210a">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임", "item": "https://haru-hub.com/games/"}, {"@type": "ListItem", "position": 2, "name": "하루 던전", "item": "https://haru-hub.com/games/dungeon/"}, {"@type": "ListItem", "position": 3, "name": "탑 · 레이드 · 아레나 · 낚시", "item": "https://haru-hub.com/games/dungeon/content/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="bar scrolled">
+  <div class="wrap bar-in">
+    <a class="logo" href="/">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/" aria-current="true">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="현재 위치"><a href="/">haru-hub</a><span aria-hidden="true">›</span><a href="/games/">게임</a><span aria-hidden="true">›</span><a href="/games/dungeon/">하루 던전</a><span aria-hidden="true">›</span><span aria-current="page">탑 · 레이드 · 아레나 · 낚시</span></nav>
+    <h1 class="page-title">탑 · 레이드 · 아레나 · 낚시</h1>
+    <p class="lede">사냥이 기본이지만 하루 던전에는 스테이지 밖에도 할 거리가 있습니다. 아래 탭 '콘텐츠'에서 여는 탑·레이드·아레나·월드 보스·낚시를 하나씩 정리했습니다. 자동 사냥은 이 화면들을 여는 동안에도 뒤에서 계속 돕니다.</p>
+    <article class="doc">
+    <section class="blk" aria-labelledby="syn-t">
+      <h2 id="syn-t">시너지 탑 — 두 명으로 오르기</h2>
+      <div class="prose">
+        <p>3스테이지를 깨면 열립니다. 출전 셋 가운데 둘만 골라 오르는 탑이고, 층 f의 세기는 스테이지 f+2와 같은 기준입니다. 두 명뿐이라 몬스터 체력은 ×0.65, 피해는 ×0.85로 약하게 맞췄습니다. 탑 동안만 출전을 둘로 바꾸고, 끝나면 원래 셋으로 돌아갑니다.</p>
+        <p>층마다 특성이 가시 → 단단함 → 빠름 → 떼거리 순서로 돌아가며 모든 몬스터에 붙습니다. 특성마다 맞는 두 명이 달라서, 층을 오를 때마다 편성을 바꿔 보는 것이 이 탑의 재미입니다. 봇으로 두 명 순서를 모두 돌려 본 결과, 가시 층은 마법사 → 전사가 43%로 가장 높았고 전사 + 닌자처럼 근접 둘은 15~17%에 그쳤습니다. 탑 화면은 내 출전 셋 안에서 가장 좋은 두 명을 추천합니다.</p>
+        <p>처음 깬 층마다 보석 20 + 층 × 5(5층마다 100 더)와 골드 60 + 층 × 40을 줍니다. 출전 셋 전투력이 그 층 추천의 3배를 넘으면 '소탕'으로 그 층까지의 처음 깬 보상을 한 번에 받습니다. 처음 보상이라 반복해서 받지는 못합니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="시너지 탑 층 특성(층마다 차례로 돌아감)" tabindex="0" style="--minw:520px"><table class="tbl"><caption class="sr">시너지 탑 층 특성(층마다 차례로 돌아감)</caption><thead><tr><th scope="col">특성</th><th scope="col">효과(모든 몬스터에 붙음)</th><th scope="col">봇이 찾은 좋은 두 명</th></tr></thead><tbody><tr><th scope="row">가시</th><td>근접으로 치면 피해 30% 되돌림</td><td>원거리를 앞에 — 마법사 → 전사가 가장 높았음</td></tr><tr><th scope="row">단단함</th><td>받는 피해 −35%</td><td>화력 · 연타 — 전사 → 닌자</td></tr><tr><th scope="row">빠름</th><td>이동 ×1.8</td><td>둔화 · 기절로 묶기</td></tr><tr><th scope="row">떼거리</th><td>몬스터가 2배로 몰려옴</td><td>광역</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="res-t">
+      <h2 id="res-t">재화 탑 — 하루 세 번</h2>
+      <div class="prose">
+        <p>탑 화면의 '재화 탑' 탭에는 황금·보석·수련·보물 탑이 있습니다. 세 명 모두 출전하고, 층 f는 역시 스테이지 f+2 기준입니다. 탑마다 하루 세 번 보상을 받을 수 있고, 깼을 때만 횟수가 줄어듭니다. 날짜가 바뀌면 다시 세 번입니다. 깬 층까지는 골라서 다시 할 수 있어서, 하루 세 번을 가장 높은 층에 쓰면 됩니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="재화 탑 넷(탑마다 하루 3번 보상)" tabindex="0" style="--minw:480px"><table class="tbl"><caption class="sr">재화 탑 넷(탑마다 하루 3번 보상)</caption><thead><tr><th scope="col">탑</th><th scope="col">보상</th><th scope="col">알아 둘 것</th></tr></thead><tbody><tr><th scope="row">황금 탑</th><td>같은 스테이지 재획 골드 × 30</td><td>몬스터가 2배로 나와 골드가 많이 떨어짐</td></tr><tr><th scope="row">보석 탑</th><td>같은 스테이지 재획 보석 × 15 + 10</td><td></td></tr><tr><th scope="row">수련 탑</th><td>지금 레벨 필요 경험치의 35%</td><td></td></tr><tr><th scope="row">보물 탑</th><td>그 단계 레어 이상 장비 2개</td><td>높은 층은 유니크가 섞임</td></tr></tbody></table></div>
+    </section>
+    <section class="blk" aria-labelledby="raid-t">
+      <h2 id="raid-t">레이드 · 월드 보스 · 아레나</h2>
+      <div class="prose">
+        <p><b>레이드</b>는 혼자 거대 보스와 150초를 싸워 준 피해로 점수를 받는 콘텐츠입니다. 보스는 한국 시간 월요일마다 바뀌고, 체력이 25% 줄 때마다 분열 → 가시 갑옷 → 결계 → 광폭화로 기술이 바뀝니다. 체력은 내 진행에 맞춘 보스의 3배입니다. 처치하면 다음부터 한 단계 위(체력 ×1.7씩, 보상 ×(1 + 0.35 × 단계))에 도전합니다.</p>
+        <p><b>월드 보스</b>는 모두가 함께 깎는 주간 보스입니다. 각자 자기 진행에 맞춘 보스(체력 ×4.5)와 120초를 싸우고, 준 피해 비율 × 10점을 공동 체력에서 깎습니다. 공동 체력은 그 주 참가자 한 명마다 60점씩 늘어나서, 사람이 많든 적든 공평하게 맞춰집니다. 처치되면 참가한 모두가 보상을 받습니다. 하루 계정으로 로그인해야 참여할 수 있습니다.</p>
+        <p><b>아레나</b>는 상대 파티가 AI로 한 명씩 교대하며 나오고, 120초 안에 셋을 모두 쓰러뜨리면 이깁니다. 상대는 클라우드에 저장한 다른 모험가이거나, 내 파티를 다른 전직 갈래로 바꾼 연습 상대(약함·보통·강함)입니다. 서로 한두 초 만에 끝나지 않도록 아레나 안에서는 체력을 늘리고 한 대 피해를 최대 체력의 6%로 맞췄습니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="레이드 · 월드 보스 · 아레나 한눈에" tabindex="0" style="--minw:640px"><table class="tbl"><caption class="sr">레이드 · 월드 보스 · 아레나 한눈에</caption><thead><tr><th scope="col"></th><th scope="col">레이드</th><th scope="col">월드 보스</th><th scope="col">아레나</th></tr></thead><tbody><tr><th scope="row">상대</th><td>주마다 바뀌는 거대 보스(12종 순환)</td><td>주마다 바뀌는 보스(8종 순환)</td><td>다른 모험가 파티 또는 연습 상대 셋</td></tr><tr><th scope="row">시간</th><td>150초</td><td>120초</td><td>120초</td></tr><tr><th scope="row">하루 횟수</th><td>3번</td><td>3번</td><td>10번</td></tr><tr><th scope="row">점수</th><td>단계 + 준 피해(%)</td><td>준 피해 비율 × 10점을 공동 체력에서 깎음</td><td>엘로 점수(1,000에서 시작, K 24)</td></tr><tr><th scope="row">보상</th><td>준 피해만큼 보석·강화석·골드, 처치하면 유물</td><td>처치되면 참가자 모두 보석 300 · 강화석 60 · 골드, 기여 1~3위 유물</td><td>점수 · 순위</td></tr></tbody></table></div>
+      <p class="note">높은 구간의 직업 · 갈래 보정은 레이드 · 월드 보스 · 아레나에는 걸지 않습니다. 같은 주 점수에 보정 전과 후가 섞이지 않게 하려는 것입니다.</p>
+    </section>
+    <section class="blk" aria-labelledby="fish-t">
+      <h2 id="fish-t">낚시</h2>
+      <div class="prose">
+        <p>사냥만 하다 지칠 때 하는 손맛 놀이입니다. 누르고 있다가 떼면 던지고(멀리 던질수록 귀한 고기), 찌가 들어가며 '!'가 뜰 때 챕니다. 가짜 입질에 채면 고기가 달아납니다. 걸리면 누르고 있는 동안 줄이 감기는데, 긴장 막대를 초록 칸에 두고 고기가 몸부림칠 때는 손을 떼야 합니다. 너무 당기면 줄이 끊기고, 너무 늘어지면 빠져나갑니다.</p>
+        <p>폰에서는 흔들어서도 낚습니다. 앞으로 휘두르면 던지기, 확 들면 채기, 몸 쪽으로 젖히면 감기입니다. 아이폰은 단추를 눌러 동작 센서를 허락해야 합니다. 낚시 중에도 사냥터 자동 사냥은 뒤에서 계속됩니다.</p>
+        <p>잡으면 조개(낚시 화폐)와 골드를 받고, 처음 잡은 종은 보석을 줍니다. 물고기는 낚시터마다 다섯 종, 모두 40종이고, 3% 확률로 물속 보물상자가 걸립니다. 물고기 도감이 5종부터 40종까지 5종마다 채워질 때 사냥 골드와 경험치가 영구로 오릅니다(다 채우면 골드 +43%, 경험치 +38%).</p>
+        <p>낚싯대·미끼·찌는 조개와 골드로 각각 20강까지 올립니다. 낚싯대는 줄 당김을 줄이고 감기를 빠르게, 미끼는 귀한 고기를 잦게, 찌는 채는 시간을 늘립니다. 폭포부터는 낚싯대 강화 단계도 조건입니다.</p>
+      </div>
+<div class="tbl-wrap" role="region" aria-label="낚시터 여덟 곳" tabindex="0" style="--minw:640px"><table class="tbl"><caption class="sr">낚시터 여덟 곳</caption><thead><tr><th scope="col">낚시터</th><th scope="col">열리는 때</th><th scope="col">설명</th><th scope="col">대표 물고기</th></tr></thead><tbody><tr><th scope="row">연못</th><td>처음부터</td><td>잔잔한 물 — 처음 손맛 보기</td><td>붕어 · 금붕어 · 잉어 · 황금 잉어</td></tr><tr><th scope="row">강</th><td>30스테이지</td><td>물살이 셈 — 힘센 물고기</td><td>송어 · 메기 · 쏘가리 · 강의 주인</td></tr><tr><th scope="row">바다</th><td>80스테이지</td><td>큰 고기·오징어·문어</td><td>고등어 · 참치 · 고래상어</td></tr><tr><th scope="row">심연</th><td>150스테이지</td><td>빛이 닿지 않는 곳 — 전설과 신화</td><td>아귀 · 용궁 잉어 · 용왕</td></tr><tr><th scope="row">폭포</th><td>200스테이지 + 낚싯대 5강</td><td>거센 물살</td><td>연어 · 철갑상어 · 등용 잉어</td></tr><tr><th scope="row">얼음 호수</th><td>260스테이지 + 낚싯대 10강</td><td>얼음 구멍 낚시</td><td>빙어 · 바다표범 · 빙하의 군주</td></tr><tr><th scope="row">용암 호수</th><td>320스테이지 + 낚싯대 15강</td><td>불 속에 사는 것들</td><td>불씨 물고기 · 불도마뱀 · 불사조 물고기</td></tr><tr><th scope="row">하늘 연못</th><td>400스테이지 + 낚싯대 20강</td><td>구름 위</td><td>구름 물고기 · 하늘 고래 · 천상의 용</td></tr></tbody></table></div><div class="tbl-wrap" role="region" aria-label="조개 상점 요리(10판 동안)" tabindex="0" style="--minw:380px"><table class="tbl"><caption class="sr">조개 상점 요리(10판 동안)</caption><thead><tr><th scope="col">요리</th><th scope="col">조개</th><th scope="col">효과</th></tr></thead><tbody><tr><th scope="row">초밥</th><td>40</td><td>경험치 +30%</td></tr><tr><th scope="row">꼬치구이</th><td>60</td><td>피해 +15%</td></tr><tr><th scope="row">해물 라멘</th><td>60</td><td>받는 피해 −15%</td></tr><tr><th scope="row">주먹밥</th><td>80</td><td>공격·이동 속도 +15%</td></tr><tr><th scope="row">포춘쿠키</th><td>80</td><td>장비가 더 자주·좋게</td></tr></tbody></table></div>
+      <p class="tip">조개는 강화석(조개 30 → 20개)이나 보석(조개 50 → 100개)으로도 바꿀 수 있습니다. 성장과 환생은 <a href="/games/dungeon/growth/">성장 · 환생</a>에 이어집니다.</p>
+    </section>
+    </article>
+    <nav class="pnav" aria-label="이전 · 다음 쪽"><a class="prev" href="/games/dungeon/stages/" rel="prev"><span class="meta">← 이전</span><b>지역 · 원정 공략</b></a><a class="next" href="/games/dungeon/growth/" rel="next"><span class="meta">다음 →</span><b>성장 · 환생</b></a></nav>
+    <section class="blk" aria-labelledby="more-t">
+      <h2 id="more-t">하루 던전 공략 · 도감 · 소식</h2>
+      <ul class="dlist"><li><a href="/games/dungeon/guide/"><b>처음 하는 법</b><span>파티 고르기 · 도전과 사냥터 · 별과 보상 · 1~15스테이지</span></a></li><li><a href="/games/dungeon/classes/"><b>직업 다섯 · 교대</b><span>능력치 · 무기 19종 · 교대 시너지 11 · 조합 보너스 10 · 궁극기</span></a></li><li><a href="/games/dungeon/skills/"><b>스킬 · 전직</b><span>갈래 15 · 스킬 랭크 · 변형 · 전직 2~5차 · 숙련</span></a></li><li><a href="/games/dungeon/gear/"><b>장비 · 강화 · 합성 · 뽑기</b><span>등급 7 · 장비 단계 · 강화 확률 · 천장 · 유물 각인</span></a></li><li><a href="/games/dungeon/monsters/"><b>몬스터 · 보스 도감</b><span>첫 무리 9종 능력치 · 보스 공략 · 풍경 24곳 우두머리</span></a></li><li><a href="/games/dungeon/stages/"><b>지역 · 원정 공략</b><span>구역과 바퀴 · 약점 속성 24곳 · 원정 지도 · 원정 보물 27</span></a></li><li><a href="/games/dungeon/content/" aria-current="page"><b>탑 · 레이드 · 아레나 · 낚시</b><span>시너지 탑 · 재화 탑 · 레이드 · 아레나 · 월드 보스 · 낚시터 8곳</span></a></li><li><a href="/games/dungeon/growth/"><b>성장 · 환생</b><span>캐릭터별 레벨 · 오프라인 보상 · 영혼석 · 환생 나무 16칸</span></a></li><li><a href="/games/dungeon/updates/"><b>업데이트 소식</b><span>10월 8일 첫 판부터 10월 22일까지</span></a></li><li><a href="/games/dungeon/devlog/"><b>개발 일지</b><span>봇으로 추천 전투력 맞추기 · 첫 플레이 기록으로 초반 다듬기</span></a></li></ul>
+      <div class="cta"><a class="btn" href="https://games.haru-hub.com/arpg/" target="_blank" rel="noopener">하루 던전 바로 하기 ↗</a></div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav class="foot-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/dungeon/">하루 던전</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+    </nav>
+    <p>haru-hub · 개인이 만들고 운영하는 게임과 서비스 모음 · <a href="/">첫 화면</a></p>
+    <p class="meta">마지막 갱신 2026.12.10 · 숫자는 하루 던전 v187 판의 게임 코드에서 옮겼습니다.</p>
+  </div>
+</footer>
+</body>
+</html>

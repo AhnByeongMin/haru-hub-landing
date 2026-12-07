@@ -432,6 +432,10 @@ blockquote { margin-top: 8px; padding: 12px 16px; border-left: 2px solid var(--c
 .pnav .next { grid-column: 2; text-align: right; }
 .pnav b { font-weight: 700; font-size: .9375rem; }
 .doc > .blk:first-child { margin-top: 48px; }
+/* 하루 던전 공략 쪽(2026-12) — 글 사이 게임 화면 한 장 */
+.fig { margin-top: 20px; max-width: 220px; }
+.fig img { width: 100%; height: auto; aspect-ratio: 540 / 1170; border-radius: 16px; border: 1px solid var(--line-strong); background: var(--surface-2); }
+.fig figcaption { margin-top: 8px; font-size: .8125rem; line-height: 1.55; color: var(--ink-2); }
 
 /* 움직임 줄이기: 모든 연출 생략 */
 @media (prefers-reduced-motion: reduce) {
