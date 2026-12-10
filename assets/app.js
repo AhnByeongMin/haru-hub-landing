@@ -8,9 +8,11 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 도착한 S-id 를 한 줄 추가하면 assets/device/<id>.mp4 + <id>.webp 로 바뀌고 출처 칩도 바뀝니다.
 // 예) s5: ['실기기 녹화 · iPhone 15 Pro Max'],  s9: ['맥북 사파리 녹화', 'laptop']
 const CAPTURED = {
-  s1: ['시험 서버 · 4인 파티 화면 녹화'],
-  s3: ['모바일 화면 녹화 · 크롬'],
-  s4: ['모바일 화면 녹화 · 크롬 · 내부 주소 가림'],
+  s1: ['화면 녹화 · 아이폰 크기 · 손님 캐릭터'],
+  s2: ['화면 녹화 · 아이폰 크기', 'iphone'],
+  s3: ['화면 녹화 · 아이폰 크기'],
+  s4: ['화면 녹화 · 아이폰 크기 · 내부 정보 가림'],
+  s5: ['화면 녹화 · 아이폰 크기 · 시험 계정'],
 };
 for (const [id, [chip, frame]] of Object.entries(CAPTURED)) {
   const f = $(`[data-slot="${id}"]`); if (!f) continue;
@@ -18,7 +20,7 @@ for (const [id, [chip, frame]] of Object.entries(CAPTURED)) {
   const dev = $('.dev', f), scr = $('.screen', f);
   if (frame) dev.className = 'dev dev-' + frame;
   scr.className = 'screen';
-  scr.innerHTML = `<video data-src="assets/device/${id}.mp4" data-poster="assets/device/${id}.webp" muted playsinline loop preload="none" aria-label="${chip}"></video><button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>`;
+  scr.innerHTML = `<video data-src="assets/device/${id}.mp4?v=20261210" data-poster="assets/device/${id}.webp?v=20261210" muted playsinline loop preload="none" aria-label="${chip}"></video><button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>`;
   $('.cap-row', f).innerHTML = `<span class="chip src">${chip}</span><button class="vbtn" type="button" aria-pressed="false">정지</button>`;
 }
 

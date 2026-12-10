@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
 <link rel="stylesheet" href="assets/style.css?v=20261210a">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<script src="assets/app.js?v=20261210a" defer></script>
+<script src="assets/app.js?v=20261210b" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -71,7 +71,7 @@
       <figcaption class="meta map-title">집 안 서버 · 지금</figcaption>
       <svg class="map" id="map" viewBox="0 0 480 440" role="img" aria-labelledby="map-t map-d">
         <title id="map-t">집 안 서버 지도</title>
-        <desc id="map-d">집 안 서버 지도. Cloudflare에서 대문 두 곳(EQR6 위 LXC 하나, T8 N100)을 거쳐 Proxmox 본체 EQR6로 이어집니다. EQR6 위에 LXC 11개가 돕니다. 게임 소스 저장소, 게임 서버, 메일 서버가 새로 들어왔습니다. T8 N100은 CRM 대기 DB와 백업, 메일 예비를 맡습니다. 맥북은 받아쓰기와 로컬 AI, GPU PC는 필요할 때만 켜는 받아쓰기 예비입니다.</desc>
+        <desc id="map-d">집 안 서버 지도. Cloudflare에서 대문 두 곳(EQR6 위 LXC 하나, T8 N100)을 거쳐 Proxmox 본체 EQR6로 이어집니다. EQR6 위에 LXC 11개가 돕니다. 게임 소스 저장소, 게임 서버, 메일 서버가 새로 들어왔습니다. T8 N100은 CRM 대기 DB와 백업, 메일 예비를 맡습니다. 맥북은 로컬 AI 비상 경로, GPU PC는 필요할 때만 켜는 그림 생성용입니다.</desc>
         <g class="boxes">
           <rect class="depth" x="102" y="18" width="288" height="56" rx="10"/>
           <rect class="b2" x="96" y="12" width="288" height="56" rx="10"/>
@@ -110,8 +110,8 @@
           <text x="38" y="351">게임 소스 저장소</text><text x="178" y="351">게임 서버</text>
           <text x="38" y="395">메일 서버</text>
           <text x="344" y="143">T8 N100</text><text x="344" y="166">CRM DB 대기</text><text x="344" y="186">백업 보관</text><text x="344" y="206">메일 예비</text>
-          <text x="344" y="271">맥북</text><text x="344" y="296">받아쓰기</text><text x="344" y="316">로컬 AI</text>
-          <text x="344" y="373">GPU PC</text><text x="344" y="395">필요할 때 켬</text><text x="344" y="413">받아쓰기 예비</text>
+          <text x="344" y="271">맥북</text><text x="344" y="296">로컬 AI</text><text x="344" y="316">비상 경로</text>
+          <text x="344" y="373">GPU PC</text><text x="344" y="395">필요할 때 켬</text><text x="344" y="413">그림 생성</text>
         </g>
         <g class="lbl lbl-narrow" aria-hidden="true">
           <text x="110" y="36">Cloudflare</text>
@@ -125,8 +125,8 @@
           <text x="38" y="352">게임 소스</text><text x="178" y="352">게임 서버</text>
           <text x="38" y="396">메일</text>
           <text x="344" y="146">T8 N100</text><text x="344" y="168">DB 대기</text><text x="344" y="189">백업</text><text x="344" y="210">메일 예비</text>
-          <text x="344" y="274">맥북</text><text x="344" y="298">받아쓰기</text><text x="344" y="320">로컬 AI</text>
-          <text x="344" y="376">GPU PC</text><text x="344" y="398">켤 때만</text><text x="344" y="416">예비</text>
+          <text x="344" y="274">맥북</text><text x="344" y="298">로컬 AI</text><text x="344" y="320">비상</text>
+          <text x="344" y="376">GPU PC</text><text x="344" y="398">켤 때만</text><text x="344" y="416">그림</text>
         </g>
       </svg>
       <p class="small map-note">등불 하나가 공개 주소 하나입니다. 바깥 감시기가 1분마다 확인한 결과로 켜집니다.</p>
@@ -142,7 +142,7 @@
     <p class="sub">설치 없이 폰이나 PC 브라우저로 엽니다. 모두 무료이고, 지금도 판을 올리며 운영 중입니다. 게임마다 하는 법·특징·최근 업데이트를 정리한 소개 페이지가 있습니다.</p>
     <ul class="games">
       <li class="game">
-        <!-- S1(하루 온라인) — 로컬 시험 서버 4인 파티 레이드 녹화 · app.js CAPTURED s1 -->
+        <!-- S1(하루 온라인) — 실서버 손님 캐릭터 마을 걷기 녹화(12-10) · app.js CAPTURED s1 -->
         <figure class="device" data-slot="s1">
           <div class="dev dev-iphone"><div class="screen ph"><p>실기기 녹화<br>준비 중</p></div></div>
           <figcaption class="cap-row"><span class="chip src">녹화 준비 중</span></figcaption>
@@ -374,8 +374,8 @@
         <summary>펼쳐서 — 기능 · 설계 · 검증</summary>
         <div class="more">
           <p><span class="mh">기능</span>KPI · 캘린더(일정·할 일·예약 통합) · 메모 / 프로모션 — 게시판 엑셀을 읽어 자동 반영·되돌리기 / 상담 도구 — 스펙표·제휴카드·할인 계산·업무 도우미 / 실시간 채팅·첨부·웹 푸시(PWA) / 파일 변환·공동 시트 / 사용자·권한·알림 설정</p>
-          <p><span class="mh">녹취</span>관리자 녹취 편집기 — 옛 전화 녹음 형식도 브라우저에서 바로 열고, 자르고, 줄입니다. 편집하는 동안 녹취 파일은 그 PC 밖으로 나가지 않습니다. 받아쓰기를 요청할 때만 집 안 장비로 한 번 갔다가 지워집니다.</p>
-          <p><span class="mh">받아쓰기</span>받아쓰기 엔진을 새로 바꿨습니다. 집 안 장비에서 로컬로 돌고, 업무 용어 사전을 씁니다. 관리자가 틀린 낱말을 고치면, 고친 짝만 모아 다음 개선에 씁니다. 이때 고객을 알아볼 수 있는 정보는 가립니다.</p>
+          <p><span class="mh">녹취</span>관리자 녹취 편집기 — 옛 전화 녹음 형식도 브라우저에서 바로 열고, 자르고, 줄입니다.</p>
+          <p><span class="mh">받아쓰기</span>받아쓰기 엔진을 새로 바꿨고, 업무 용어 사전을 씁니다. 관리자가 틀린 낱말을 고치면, 고친 짝만 모아 다음 개선에 씁니다. 이때 고객을 알아볼 수 있는 정보는 가립니다.</p>
           <p><span class="mh">화자 구분</span>시험 중입니다. 상담사 쪽 말을 자동으로 표시합니다. 실제 통화 3건으로 시험했고, 2건(15분·20분)에서는 상담사 말 낱말의 97~98%를 맞게 표시했습니다. 나머지 1건은 확신이 없어 아예 표시하지 않았습니다. 표본이 아직 작습니다.</p>
           <p><span class="mh">반응</span>메뉴를 누르면 바로 화면을 보여 주고, 쉬는 틈에 다음 화면을 미리 받아 둡니다. 같은 탭 안에서만 메모리에 담아 두어 다른 로그인과 섞이지 않습니다.</p>
           <p><span class="mh">설계</span>Proxmox 전용 LXC — 앱과 DB 분리 / 주 DB → T8 N100 대기 DB 스트리밍 복제 + 매일 백업 / 행 단위 저장·낙관적 잠금(통째 덮어쓰기 제거) / 배경 작업은 한 곳에서만(Redis 잠금) / 새 컨테이너가 정상일 때만 바꾸는 무중단 배포</p>
@@ -542,7 +542,7 @@
             <p><span class="mh">기능</span>한·미 통합 검색·랭킹 / 가격 알림(웹 푸시) / 관심 종목·평가손익 자동 집계 / 공시 자동 요약 / 분기 실적 캘린더 / 홈 화면 설치(iOS·Android)</p>
             <p><span class="mh">데이터</span>미국 4단 예비 경로(FMP → SimFin → yfinance → TwelveData) / DART 공시 수집 / 가격 풀 한국 2,637 · 미국 503 종목 / Redis 실시간 알림(1초 미만) / 공시 요약은 집 안 로컬 모델 / cron 자동화·Flyway</p>
             <p><span class="mh">자가 채점</span>매일 낸 시그널을 1·5·20거래일 뒤 실제 등락과 대조해 스스로 채점합니다(누적 80만 건). 시장보다 부진하던 라벨 '성장 확인'을 '성장 반영'으로 바꾸는 식으로, 데이터로 판단 기준을 고칩니다.</p>
-            <p><span class="mh">안정화</span>12월에 화면 조작 점검표를 만들어 아이폰 두 크기와 데스크톱 WebKit에서 202개 항목을 실제로 눌러 봤습니다. 찾은 문제는 사흘에 걸쳐 고쳤습니다. 로그인이 풀리던 문제, 실패를 \'없음\'으로 보이던 카드, 말없이 안 되던 등록 같은 것들입니다. 수집기도 오류를 \'데이터 없음\'으로 삼키지 않고 실패로 드러내게 바꿨습니다.</p>
+            <p><span class="mh">안정화</span>12월에 화면 조작 점검표를 만들어 아이폰 두 크기와 데스크톱 WebKit에서 202개 항목을 실제로 눌러 봤습니다. 찾은 문제는 사흘에 걸쳐 고쳤습니다. 로그인이 풀리던 문제, 실패를 '없음'으로 보이던 카드, 말없이 안 되던 등록 같은 것들입니다. 수집기도 오류를 '데이터 없음'으로 삼키지 않고 실패로 드러내게 바꿨습니다.</p>
           </div>
         </details>
         <a class="go" href="https://cashpulse.haru-hub.com" target="_blank" rel="noopener">실제 운영 중 — cashpulse.haru-hub.com ↗</a>
@@ -605,7 +605,7 @@
         <li>AI 게이트웨이 — Claude와 무료 클라우드를 작업 등급에 따라 나눠 씀. 예산 상한 · 학습 안 하는 모드 · 로컬 비상 경로</li>
         <li>공용 AI 두뇌 — 포털 대화창과 TeamHub 비서가 같은 두뇌를 씀(웹 검색 · 날씨 · 업무 조회)</li>
         <li>자체 메일 서버 — 받는 메일 보관함 · 매일 백업 · 예비 서버에서 되살려 보는 검사</li>
-        <li>긴 통화 녹취 전사 → 조각 정리 → 요약</li>
+        <li>긴 음성·문서 조각 정리 → 요약</li>
         <li>알림·검색·오브젝트 저장소</li>
         <li>관리자 2차 인증·실패 반복 차단·매일 암호화 백업</li>
       </ul>
