@@ -19,12 +19,12 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://haru-hub.com/">
-<link rel="preload" href="assets/fonts/pretendard-page-subset.woff2?v=20261207b" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts/pretendardvariable-dynamic-subset.css?v=20261207b">
-<link rel="stylesheet" href="assets/style.css?v=20261207b">
+<link rel="stylesheet" href="assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
+<link rel="stylesheet" href="assets/style.css?v=20261210a">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<script src="assets/app.js?v=20261106s1" defer></script>
+<script src="assets/app.js?v=20261210a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -69,30 +69,30 @@
 
     <figure class="map-fig">
       <figcaption class="meta map-title">집 안 서버 · 지금</figcaption>
-      <svg class="map" id="map" viewBox="0 0 480 360" role="img" aria-labelledby="map-t map-d">
+      <svg class="map" id="map" viewBox="0 0 480 440" role="img" aria-labelledby="map-t map-d">
         <title id="map-t">집 안 서버 지도</title>
-        <desc id="map-d">집 안 서버 지도. Cloudflare에서 대문 두 곳(EQR6 위 LXC 104, T8 N100)을 거쳐 Proxmox 본체 EQR6의 LXC 8개로 이어지고, T8 N100은 CRM 대기 DB와 백업을, 맥북은 로컬 AI 비상 경로를 맡습니다.</desc>
+        <desc id="map-d">집 안 서버 지도. Cloudflare에서 대문 두 곳(EQR6 위 LXC 하나, T8 N100)을 거쳐 Proxmox 본체 EQR6로 이어집니다. EQR6 위에 LXC 11개가 돕니다. 게임 소스 저장소, 게임 서버, 메일 서버가 새로 들어왔습니다. T8 N100은 CRM 대기 DB와 백업, 메일 예비를 맡습니다. 맥북은 받아쓰기와 로컬 AI, GPU PC는 필요할 때만 켜는 받아쓰기 예비입니다.</desc>
         <g class="boxes">
           <rect class="depth" x="102" y="18" width="288" height="56" rx="10"/>
           <rect class="b2" x="96" y="12" width="288" height="56" rx="10"/>
-          <rect class="depth" x="22" y="126" width="300" height="210" rx="12"/>
-          <rect class="b1" x="16" y="120" width="300" height="210" rx="12"/>
-          <rect class="depth" x="338" y="126" width="132" height="96" rx="10"/>
-          <rect class="b1" x="332" y="120" width="132" height="96" rx="10"/>
-          <rect class="depth" x="338" y="240" width="132" height="90" rx="10"/>
-          <rect class="b1" x="332" y="234" width="132" height="90" rx="10"/>
-          <rect class="b2" x="28" y="150" width="136" height="40" rx="6"/>
-          <rect class="b2" x="168" y="150" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="194" width="136" height="40" rx="6"/>
-          <rect class="b2" x="168" y="194" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="238" width="136" height="40" rx="6"/>
-          <rect class="b2" x="168" y="238" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="282" width="136" height="40" rx="6"/>
-          <rect class="b2" x="168" y="282" width="136" height="40" rx="6"/>
+          <rect class="depth" x="22" y="126" width="300" height="302" rx="12"/>
+          <rect class="b1" x="16" y="120" width="300" height="302" rx="12"/>
+          <rect class="depth" x="338" y="126" width="132" height="110" rx="10"/>
+          <rect class="b1" x="332" y="120" width="132" height="110" rx="10"/>
+          <rect class="depth" x="338" y="254" width="132" height="86" rx="10"/>
+          <rect class="b1" x="332" y="248" width="132" height="86" rx="10"/>
+          <rect class="depth" x="338" y="356" width="132" height="72" rx="10"/>
+          <rect class="b1" x="332" y="350" width="132" height="72" rx="10"/>
+          <rect class="b2" x="28" y="150" width="136" height="40" rx="6"/><rect class="b2" x="168" y="150" width="136" height="40" rx="6"/>
+          <rect class="b2" x="28" y="194" width="136" height="40" rx="6"/><rect class="b2" x="168" y="194" width="136" height="40" rx="6"/>
+          <rect class="b2" x="28" y="238" width="136" height="40" rx="6"/><rect class="b2" x="168" y="238" width="136" height="40" rx="6"/>
+          <rect class="b2" x="28" y="282" width="136" height="40" rx="6"/><rect class="b2" x="168" y="282" width="136" height="40" rx="6"/>
+          <rect class="b2" x="28" y="326" width="136" height="40" rx="6"/><rect class="b2" x="168" y="326" width="136" height="40" rx="6"/>
+          <rect class="b2" x="28" y="370" width="136" height="40" rx="6"/>
         </g>
         <g class="wires">
           <path d="M146 68V150"/><path d="M372 68V120"/>
-          <path d="M304 214L332 190"/><path d="M304 258L332 279"/>
+          <path d="M304 214L332 190"/><path d="M304 258L332 291"/>
         </g>
         <g class="trace">
           <path pathLength="1" d="M146 68V150"/><path pathLength="1" d="M372 68V120"/>
@@ -100,30 +100,36 @@
         <g id="lamps"></g>
         <g class="lbl lbl-wide">
           <text x="110" y="33">바깥 · Cloudflare</text>
-          <text x="154" y="92">대문 A · EQR6 위 LXC 104</text>
+          <text x="154" y="92">대문 A · EQR6 위 LXC</text>
           <text x="364" y="116" text-anchor="end">대문 B · T8 N100</text>
           <text x="28" y="143">EQR6 본체</text>
-          <text x="38" y="166">104</text><text x="38" y="182">대문</text><text x="178" y="166">103</text><text x="178" y="182">통합 로그인</text>
-          <text x="38" y="210">105</text><text x="38" y="226">CRM 앱</text><text x="178" y="210">106</text><text x="178" y="226">CRM DB(주)</text>
-          <text x="38" y="254">101</text><text x="38" y="270">협업·리스·캐시펄스</text><text x="178" y="254">107</text><text x="178" y="270">AI 게이트웨이</text>
-          <text x="38" y="298">108</text><text x="38" y="314">TeamHub 2</text><text x="178" y="298">110</text><text x="178" y="314">집 자동화</text>
-          <text x="344" y="143">T8 N100</text><text x="344" y="168">CRM DB 대기</text><text x="344" y="188">백업 보관</text>
-          <text x="344" y="257">맥북</text><text x="344" y="282">로컬 AI</text><text x="344" y="302">비상 경로</text>
+          <text x="38" y="175">대문</text><text x="178" y="175">통합 로그인</text>
+          <text x="38" y="219">CRM 앱</text><text x="178" y="219">CRM DB(주)</text>
+          <text x="38" y="263">협업·리스·캐시펄스</text><text x="178" y="263">AI 게이트웨이</text>
+          <text x="38" y="307">TeamHub 2</text><text x="178" y="307">집 자동화</text>
+          <text x="38" y="351">게임 소스 저장소</text><text x="178" y="351">게임 서버</text>
+          <text x="38" y="395">메일 서버</text>
+          <text x="344" y="143">T8 N100</text><text x="344" y="166">CRM DB 대기</text><text x="344" y="186">백업 보관</text><text x="344" y="206">메일 예비</text>
+          <text x="344" y="271">맥북</text><text x="344" y="296">받아쓰기</text><text x="344" y="316">로컬 AI</text>
+          <text x="344" y="373">GPU PC</text><text x="344" y="395">필요할 때 켬</text><text x="344" y="413">받아쓰기 예비</text>
         </g>
         <g class="lbl lbl-narrow" aria-hidden="true">
           <text x="110" y="36">Cloudflare</text>
           <text x="154" y="96">대문 A</text>
           <text x="364" y="114" text-anchor="end">대문 B</text>
           <text x="28" y="145">EQR6 본체</text>
-          <text x="38" y="176">104 대문</text><text x="178" y="176">103 로그인</text>
-          <text x="38" y="220">105 CRM앱</text><text x="178" y="220">106 CRM DB</text>
-          <text x="38" y="264">101 협업 외</text><text x="178" y="264">107 AI</text>
-          <text x="38" y="308">108 협업2</text><text x="178" y="308">110 집</text>
-          <text x="344" y="146">T8 N100</text><text x="344" y="172">DB 대기</text><text x="344" y="196">백업</text>
-          <text x="344" y="260">맥북</text><text x="344" y="286">로컬 AI</text><text x="344" y="310">비상</text>
+          <text x="38" y="176">대문</text><text x="178" y="176">로그인</text>
+          <text x="38" y="220">CRM 앱</text><text x="178" y="220">CRM DB</text>
+          <text x="38" y="264">협업 외</text><text x="178" y="264">AI</text>
+          <text x="38" y="308">협업 2</text><text x="178" y="308">집</text>
+          <text x="38" y="352">게임 소스</text><text x="178" y="352">게임 서버</text>
+          <text x="38" y="396">메일</text>
+          <text x="344" y="146">T8 N100</text><text x="344" y="168">DB 대기</text><text x="344" y="189">백업</text><text x="344" y="210">메일 예비</text>
+          <text x="344" y="274">맥북</text><text x="344" y="298">받아쓰기</text><text x="344" y="320">로컬 AI</text>
+          <text x="344" y="376">GPU PC</text><text x="344" y="398">켤 때만</text><text x="344" y="416">예비</text>
         </g>
       </svg>
-      <p class="small map-note">등불 하나가 공개 주소 하나입니다. 바깥 감시기가 5분마다 확인한 결과로 켜집니다.</p>
+      <p class="small map-note">등불 하나가 공개 주소 하나입니다. 바깥 감시기가 1분마다 확인한 결과로 켜집니다.</p>
     </figure>
   </div>
 </section>
@@ -203,8 +209,8 @@
       <li class="now">
         <p class="when">Now</p>
         <div><h3>운영까지 혼자 책임지다</h3>
-        <p class="where">집 안 클라우드 · 상담 CRM 2.0 · 개인 서비스 4종 · 게임 3종</p>
-        <p>Proxmox 서버 한 대 위에 LXC 8개로 협업·인증·대문·CRM·AI 게이트웨이·집 자동화를 나눠 올리고, 대문은 물리적으로 다른 두 기계에 두어 한쪽이 꺼져도 열려 있게 했습니다. 서비스들은 통합 로그인·AI·알림·저장소를 공용 블록으로 나눠 쓰고, 상태판처럼 새로 만드는 독립 부품은 러스트로 짓습니다.</p></div>
+        <p class="where">집 안 클라우드 · 상담 CRM 2.0 · 개인 서비스 4종 · 주차장 앱 · 게임 3종</p>
+        <p>Proxmox 서버 한 대 위에 LXC 11개로 협업·인증·대문·CRM·AI 게이트웨이·메일·게임 서버·집 자동화를 나눠 올리고, 대문은 물리적으로 다른 두 기계에 두어 한쪽이 꺼져도 열려 있게 했습니다. 서비스들은 통합 로그인·AI·알림·저장소를 공용 블록으로 나눠 쓰고, 상태판처럼 새로 만드는 독립 부품은 러스트로 짓습니다.</p></div>
       </li>
     </ol>
   </div>
@@ -368,9 +374,11 @@
         <summary>펼쳐서 — 기능 · 설계 · 검증</summary>
         <div class="more">
           <p><span class="mh">기능</span>KPI · 캘린더(일정·할 일·예약 통합) · 메모 / 프로모션 — 게시판 엑셀을 읽어 자동 반영·되돌리기 / 상담 도구 — 스펙표·제휴카드·할인 계산·업무 도우미 / 실시간 채팅·첨부·웹 푸시(PWA) / 파일 변환·공동 시트 / 사용자·권한·알림 설정</p>
-          <p><span class="mh">녹취</span>관리자 녹취 편집기 — 옛 전화 녹음 형식도 브라우저에서 바로 열고, 자르고, 줄입니다. 편집하는 동안 녹취 파일은 그 PC 밖으로 나가지 않고, 받아쓰기를 요청할 때만 집 안 GPU로 한 번 갔다가 지워집니다.</p>
+          <p><span class="mh">녹취</span>관리자 녹취 편집기 — 옛 전화 녹음 형식도 브라우저에서 바로 열고, 자르고, 줄입니다. 편집하는 동안 녹취 파일은 그 PC 밖으로 나가지 않습니다. 받아쓰기를 요청할 때만 집 안 장비로 한 번 갔다가 지워집니다.</p>
+          <p><span class="mh">받아쓰기</span>받아쓰기 엔진을 새로 바꿨습니다. 집 안 장비에서 로컬로 돌고, 업무 용어 사전을 씁니다. 관리자가 틀린 낱말을 고치면, 고친 짝만 모아 다음 개선에 씁니다. 이때 고객을 알아볼 수 있는 정보는 가립니다.</p>
+          <p><span class="mh">화자 구분</span>시험 중입니다. 상담사 쪽 말을 자동으로 표시합니다. 실제 통화 3건으로 시험했고, 2건(15분·20분)에서는 상담사 말 낱말의 97~98%를 맞게 표시했습니다. 나머지 1건은 확신이 없어 아예 표시하지 않았습니다. 표본이 아직 작습니다.</p>
           <p><span class="mh">반응</span>메뉴를 누르면 바로 화면을 보여 주고, 쉬는 틈에 다음 화면을 미리 받아 둡니다. 같은 탭 안에서만 메모리에 담아 두어 다른 로그인과 섞이지 않습니다.</p>
-          <p><span class="mh">설계</span>Proxmox 전용 LXC — 앱(105)과 DB(106) 분리 / 주 DB → T8 N100 대기 DB 스트리밍 복제 + 매일 백업 / 행 단위 저장·낙관적 잠금(통째 덮어쓰기 제거) / 배경 작업은 한 곳에서만(Redis 잠금) / 새 컨테이너가 정상일 때만 바꾸는 무중단 배포</p>
+          <p><span class="mh">설계</span>Proxmox 전용 LXC — 앱과 DB 분리 / 주 DB → T8 N100 대기 DB 스트리밍 복제 + 매일 백업 / 행 단위 저장·낙관적 잠금(통째 덮어쓰기 제거) / 배경 작업은 한 곳에서만(Redis 잠금) / 새 컨테이너가 정상일 때만 바꾸는 무중단 배포</p>
           <p><span class="mh">이전</span>기능을 옮길 때마다 같은 입력 → 1.x와 같은 결과인지 자동 대조했습니다(일부러 틀린 코드를 넣어 대조가 잡아내는지도 확인). 1.x와 2.0을 실시간으로 잇는 다리를 두고 단계적으로 넘어갔습니다.</p>
           <p><span class="mh">검증</span>권한 전수 검사(전 항목 차단 확인) · 동시 50명 부하 시험 p95 6.7ms · 실패 0 · 의존성 고위험 취약점 0 · 보안 헤더·CSP 적용</p>
         </div>
@@ -394,26 +402,50 @@
   </div>
 </section>
 
+<!-- 6.6 현장 앱 · 하루 주차 (공개용: 현장 이름·요금 없음) -->
+<section id="parking" class="sec" aria-labelledby="parking-t">
+  <div class="wrap">
+    <p class="kicker">현장 앱 · 데스크톱</p>
+    <h2 id="parking-t">바꿀 수 없는 낡은 PC에서, <b>매일 쓰는 프로그램</b>.</h2>
+    <p class="sub">웹 서비스만 만들지 않습니다. 실제 주차장에서 매일 쓰는 데스크톱 프로그램도 만들어 운영합니다.</p>
+    <article class="card">
+      <ul class="chips" aria-label="기술"><li>Rust</li><li>Windows 7</li><li>SQLite</li><li>자동 업데이트</li><li>영수증 프린터</li></ul>
+      <h3>하루 주차 — 주차장 입출차·정산 데스크톱 앱</h3>
+      <p class="body">실제 주차장에서 매일 쓰는 입출차·정산 프로그램입니다. 바꿀 수 없는 낡은 Windows 7 PC가 기준입니다. 그래서 따로 깔 것 없이 실행 파일 하나로 만들었습니다. 새 판을 낼 때마다 가만히 있을 때의 부담을 잽니다 — CPU 약 0%, 메모리 약 165MB.</p>
+      <details>
+        <summary>펼쳐서 — 기능 · 운영 · 오류 보고</summary>
+        <div class="more">
+          <p><span class="mh">기능</span>입출차, 요금 계산, 할인, 영수증 인쇄. 마감 보고서는 엑셀·PDF로 직접 만듭니다.</p>
+          <p><span class="mh">운영</span>새 판은 자동으로 받습니다. 다만 현장 PC는 판을 묶어 두고, 시험 PC에서 먼저 확인한 뒤에 풉니다. 백업은 매일 PC 안에 하나, 암호화해서 서버에 하나.</p>
+          <p><span class="mh">오류 보고</span>같은 오류끼리 묶어 모아 두었다가 몇 시간마다 보냅니다. 차량 번호·금액·이름은 보내지 않습니다. 시험 PC부터 쓰고 있습니다.</p>
+        </div>
+      </details>
+      <p class="small">현장 이름과 요금은 공개하지 않습니다.</p>
+    </article>
+  </div>
+</section>
+
 <!-- 7. 집 안의 작은 클라우드 -->
 <section id="infra" class="sec" aria-labelledby="infra-t">
   <div class="wrap">
     <p class="kicker">인프라 · 집 안</p>
     <h2 id="infra-t">집 안의 작은 클라우드를 <b>혼자, 꺼지지 않게</b> 운영합니다.</h2>
     <p class="sub">위 서비스들은 빌린 서버가 아니라 집 안 기계에서 돕니다. 혼자 운영하려면 사람이 붙어 있지 않아도 버티는 규칙이 필요했습니다.</p>
-    <p class="meta asof">2026.11.06 기준 · 상태판 항목 수는 11.02</p>
+    <p class="meta asof">2026.12.10 기준</p>
     <dl class="stats stats4">
-      <div><dt>Proxmox 한 대 위</dt><dd>LXC 8개</dd></div>
+      <div><dt>Proxmox 한 대 위</dt><dd>LXC 11개</dd></div>
       <div><dt>물리적으로 다른 기계</dt><dd>대문 2곳</dd></div>
-      <div><dt>상태판이 보는 항목</dt><dd>115개</dd></div>
+      <div><dt>상태판이 보는 항목</dt><dd>138개</dd></div>
       <div><dt>공유기 포트 포워딩</dt><dd>7 → 0</dd></div>
     </dl>
     <ol class="rules">
       <li><h3>대문은 두 곳</h3><p>EQR6(Proxmox) 위 LXC 하나와 T8 N100, 물리적으로 다른 두 기계에 같은 입구를 세웠습니다. 한쪽을 끄는 실험에서 공개 주소 13개가 모두 열려 있었습니다.</p></li>
       <li><h3>집 주소를 밖에 내놓지 않기</h3><p>바깥 연결은 Cloudflare 터널로만 들어옵니다. 공유기 포트 포워딩을 7개에서 0개로 줄였습니다.</p></li>
       <li><h3>재부팅해도 손댈 것 없음</h3><p>로그인·서비스·터널이 순서대로 스스로 올라옵니다.</p></li>
-      <li><h3>백업은 다른 기계·다른 디스크로, 매일</h3><p>지우는 일정까지 정해 두었고, 게임 DB 백업은 실제로 복원해 보는 검사까지 합니다.</p></li>
-      <li><h3>AI는 무료 클라우드부터, 막히면 집으로</h3><p>AI 게이트웨이가 Groq·Gemini·GitHub 모델을 차례로 쓰고, 모두 막히면 맥북의 로컬 모델로 넘어갑니다. 게이트웨이는 EQR6의 전용 LXC로 옮겼고, 캐시펄스 공시 요약은 이제 집 안 로컬 모델이 맡습니다.</p></li>
-      <li><h3>지휘하는 PC에는 서비스를 두지 않기</h3><p>작업을 지시하는 PC(K12)는 지휘만 합니다. 거기서 돌던 서비스를 EQR6의 LXC와 T8 N100으로 옮겨, 서비스 컨테이너가 0개가 됐습니다.</p></li>
+      <li><h3>백업은 다른 기계·다른 디스크로, 매일</h3><p>지우는 일정까지 정해 두었고, 게임 DB와 메일은 백업을 실제로 되살려 보는 검사까지 합니다.</p></li>
+      <li><h3>메일도 집에서</h3><p>haru-hub.com 메일을 EQR6 위 전용 LXC에서 직접 돌립니다. 받는 메일은 Cloudflare를 거쳐 터널로만 들어옵니다. 공유기에 연 포트는 여전히 0개입니다. 집이 꺼져 있으면 메일은 클라우드 보관함에 쌓였다가, 집이 살아나면 들어옵니다. T8 N100의 예비 서버는 매일 새벽, 바깥과 끊은 채로 전날 백업을 되살려 계정 수와 메일 수가 맞는지 봅니다.</p></li>
+      <li><h3>AI는 일에 맞는 모델로, 막히면 집으로</h3><p>AI 게이트웨이가 일의 무게에 따라 Claude·Groq·Gemini를 나눠 씁니다. 모두 막히면 맥북의 로컬 모델로 넘어갑니다. 서비스마다 하루·한 달 예산에 상한을 걸었습니다. 바뀌지 않는 긴 지시문은 캐시에 두고 다시 씁니다.</p></li>
+      <li><h3>지휘하는 PC에는 서비스를 두지 않기</h3><p>작업을 지시하는 PC는 지휘만 합니다. 거기서 돌던 서비스를 EQR6의 LXC와 T8 N100으로 옮겨, 서비스 컨테이너가 0개가 됐습니다. 지휘하는 PC는 이제 두 대입니다. 한쪽 신호가 끊기면 집 안 장비가 다른 한 대를 깨웁니다.</p></li>
       <li><h3>고장은 폰이 먼저 안다</h3><p>아래 상태판 참고.</p></li>
     </ol>
 
@@ -424,6 +456,8 @@
           <li>새 LXC·컨테이너가 생기면 스스로 찾아 감시에 넣습니다. 백업 일정에 빠진 서버는 빨간색으로 알립니다.</li>
           <li>아이폰 홈 화면 앱(PWA)으로 쓰고, 문제가 생기면 푸시가 옵니다.</li>
           <li>앱 다시 켜기·PC 전원 같은 조치는 Face ID로 서명해야 실행되고, 실행기가 그 서명을 직접 검사합니다. 실행 기록은 앞 기록과 해시로 이어진 사슬이라 중간을 고치면 드러납니다.</li>
+          <li>중심은 집 밖 Cloudflare에 있습니다. 집 장비가 모두 꺼져도 마지막 요약과 알림은 밖에 남습니다.</li>
+          <li>12월에 보는 것을 더 늘렸습니다. 메일 보관함에 15분 넘게 머무는 메일, 한 번도 돌지 않은 예약 작업, 로그인한 사용자의 요청이 대문을 지나는지까지 봅니다.</li>
         </ul>
         <ul class="chips"><li>내부 전용 · 공개 주소 없음</li><li>내부 주소 가림</li></ul>
       </div>
@@ -443,7 +477,7 @@
         <li><p class="meta">1단계 · 붙이기</p><p>월패드 업체 앱의 통신을 분석해 Rust 서비스(haru-home)로 다시 짰습니다. EQR6의 전용 LXC에서 돌고, Homebridge를 거쳐 애플 홈 기기가 됩니다. 조명 9 · 환풍기 · 난방 5개 방.</p></li>
         <li><p class="meta">2단계 · 조건 걸기</p>
           <ul class="dash">
-            <li>차가 단지에 들어오고 평일 저녁 시간대면 → 불 켜기</li>
+            <li>차가 단지에 들어오고, 평일 해가 진 뒤면 → 불 켜기. 해 지는 시각은 날마다 새로 계산합니다.</li>
             <li>공휴일을 뺀 평일 아침 → 주방 불 켜기 (공휴일 표는 자동 생성)</li>
             <li>현관 호출이 오면 → 사진과 함께 폰 알림</li>
             <li>비상 경보(화재·비상 등)가 울리면 → 폰 알림, 해제도 알림</li>
@@ -451,7 +485,7 @@
       </ol>
       <p class="small home-safe">규칙은 Face ID로 확인한 뒤에만 저장됩니다. 가스는 자동화에서 뺐고, 비밀번호는 저장하지 않으며, 단지 공용망은 건드리지 않습니다.</p>
     </div>
-    <p class="closing">바깥 감시는 이 집과 상관없는 Cloudflare Worker가 5분마다 합니다.</p>
+    <p class="closing">바깥 감시는 이 집과 상관없는 Cloudflare Worker가 1분마다 합니다. 5분 내리 답이 없으면 장애로 봅니다.</p>
   </div>
 </section>
 
@@ -479,10 +513,10 @@
         <details>
           <summary>펼쳐서 — 기능 · 인프라 · 운영 · AI</summary>
           <div class="more">
-            <p><span class="mh">기능</span>프로젝트·칸반 / 게시판·드라이브(1GB 업로드) / 실시간 채팅(WebSocket) / 캘린더·개인 할 일 / AI 업무 비서 / 관리자·관제·알림(웹 푸시)</p>
+            <p><span class="mh">기능</span>프로젝트·칸반 / 게시판·드라이브(1GB 업로드) / 실시간 채팅(WebSocket) / 캘린더·개인 할 일 / 전자결재·연차 / AI 업무 비서 / 관리자·관제·알림(웹 푸시)</p>
             <p><span class="mh">인프라</span>Proxmox LXC + Docker / nginx 라우팅 / 블루-그린 무중단 배포 / GitHub Actions CI/CD</p>
             <p><span class="mh">운영</span>예전 Jenkins + 셸 스크립트의 불완전한 배포를, 시험이 실패하면 자동으로 막는 무중단 배포로 바꿨습니다.</p>
-            <p><span class="mh">AI</span>로컬 모델로 시작한 AI 비서를 플랫폼 AI 게이트웨이로 옮겼습니다. 게이트웨이는 11월에 전용 LXC(107)로 이사했고, 하니스 기법으로 검색·데이터·작업 모드를 붙였습니다. 매일 자동 회귀 평가로 품질을 봅니다.</p>
+            <p><span class="mh">AI</span>AI 비서 2.0 — 11월에 포털 대화창과 같은 두뇌로 옮겼습니다. 할 일·일정·이슈·게시판·드라이브를 그 사람 권한 안에서만 찾아 답합니다. 일을 대신할 때는 바로 하지 않고 확인 카드로 먼저 묻습니다. 같은 20문항 채점에서 옛 비서 4.6점 → 새 비서 7.5점(10점 만점). 지금도 매일 자동으로 채점하고, 점수가 떨어지면 알립니다.</p>
           </div>
         </details>
         <a class="go" href="https://haru-hub.com/teamhub" target="_blank" rel="noopener">실제 운영 중 — haru-hub.com/teamhub ↗</a>
@@ -508,6 +542,7 @@
             <p><span class="mh">기능</span>한·미 통합 검색·랭킹 / 가격 알림(웹 푸시) / 관심 종목·평가손익 자동 집계 / 공시 자동 요약 / 분기 실적 캘린더 / 홈 화면 설치(iOS·Android)</p>
             <p><span class="mh">데이터</span>미국 4단 예비 경로(FMP → SimFin → yfinance → TwelveData) / DART 공시 수집 / 가격 풀 한국 2,637 · 미국 503 종목 / Redis 실시간 알림(1초 미만) / 공시 요약은 집 안 로컬 모델 / cron 자동화·Flyway</p>
             <p><span class="mh">자가 채점</span>매일 낸 시그널을 1·5·20거래일 뒤 실제 등락과 대조해 스스로 채점합니다(누적 80만 건). 시장보다 부진하던 라벨 '성장 확인'을 '성장 반영'으로 바꾸는 식으로, 데이터로 판단 기준을 고칩니다.</p>
+            <p><span class="mh">안정화</span>12월에 화면 조작 점검표를 만들어 아이폰 두 크기와 데스크톱 WebKit에서 202개 항목을 실제로 눌러 봤습니다. 찾은 문제는 사흘에 걸쳐 고쳤습니다. 로그인이 풀리던 문제, 실패를 \'없음\'으로 보이던 카드, 말없이 안 되던 등록 같은 것들입니다. 수집기도 오류를 \'데이터 없음\'으로 삼키지 않고 실패로 드러내게 바꿨습니다.</p>
           </div>
         </details>
         <a class="go" href="https://cashpulse.haru-hub.com" target="_blank" rel="noopener">실제 운영 중 — cashpulse.haru-hub.com ↗</a>
@@ -566,8 +601,10 @@
       <h3>haru-hub 공용 블록 — 서비스를 조립하는 부품</h3>
       <p class="body">서비스마다 따로 만들던 로그인·AI·알림·저장소를 공용 블록으로 떼어 냈습니다. 계정 하나로 모든 서비스에 들어가고, 새 서비스는 블록을 붙여 올립니다.</p>
       <ul class="dash">
-        <li>통합 로그인 — 구글·네이버·카카오(카카오·네이버 연동은 직접 구현), 전용 LXC(103)로 분리해 장애 범위를 좁힘</li>
-        <li>AI 게이트웨이 — 무료 클라우드 여러 곳을 자동 전환, 작업별 등급·학습 안 하는 모드·로컬 비상 경로</li>
+        <li>통합 로그인 — 구글·네이버·카카오(카카오·네이버 연동은 직접 구현), 전용 LXC로 분리해 장애 범위를 좁힘</li>
+        <li>AI 게이트웨이 — Claude와 무료 클라우드를 작업 등급에 따라 나눠 씀. 예산 상한 · 학습 안 하는 모드 · 로컬 비상 경로</li>
+        <li>공용 AI 두뇌 — 포털 대화창과 TeamHub 비서가 같은 두뇌를 씀(웹 검색 · 날씨 · 업무 조회)</li>
+        <li>자체 메일 서버 — 받는 메일 보관함 · 매일 백업 · 예비 서버에서 되살려 보는 검사</li>
         <li>긴 통화 녹취 전사 → 조각 정리 → 요약</li>
         <li>알림·검색·오브젝트 저장소</li>
         <li>관리자 2차 인증·실패 반복 차단·매일 암호화 백업</li>
@@ -663,7 +700,7 @@
       <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/defense/">하루 디펜스</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
     </nav>
     <p>haru-hub · 실사용 데이터로 업무 자동화를 만들고, 운영까지 혼자 합니다.</p>
-    <p class="meta">마지막 갱신 2026.11.27 · 이 페이지는 빌드 도구 없는 정적 HTML입니다.</p>
+    <p class="meta">마지막 갱신 2026.12.10 · 이 페이지는 빌드 도구 없는 정적 HTML입니다.</p>
   </div>
 </footer>
 </body>

@@ -72,7 +72,7 @@ function setStrip(state, html, link) { // 상태가 바뀔 때만 교체 → ari
 
 function render() {
   if (!data) {
-    setStrip('fail', '바깥 감시기가 5분마다 공개 주소를 확인합니다', '기록 보기 ↗');
+    setStrip('fail', '바깥 감시기가 1분마다 공개 주소를 확인합니다', '기록 보기 ↗');
     svc.dataset.state = 'fail'; $('#svc-fail').hidden = false; return;
   }
   const min = Math.max(0, Math.round((Date.now() - data.at) / 6e4));
