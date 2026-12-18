@@ -20,7 +20,7 @@ for (const [id, [chip, frame]] of Object.entries(CAPTURED)) {
   const dev = $('.dev', f), scr = $('.screen', f);
   if (frame) dev.className = 'dev dev-' + frame;
   scr.className = 'screen';
-  scr.innerHTML = `<video data-src="assets/device/${id}.mp4?v=20261210c" data-poster="assets/device/${id}.webp?v=20261210c" muted playsinline loop preload="none" aria-label="${chip}"></video><button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>`;
+  scr.innerHTML = `<video data-src="/assets/device/${id}.mp4?v=20261210c" data-poster="/assets/device/${id}.webp?v=20261210c" muted playsinline loop preload="none" aria-label="${chip}"></video><button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>`;
   $('.cap-row', f).innerHTML = `<span class="chip src">${chip}</span><button class="vbtn" type="button" aria-pressed="false">정지</button>`;
 }
 
@@ -38,7 +38,7 @@ async function load() {
   if (MODE === 'fail') throw new Error('fail');
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 4000);
   try {
-    const r = await fetch(MODE ? 'assets/dev/status-sample.json' : API, { cache: 'no-store', mode: 'cors', credentials: 'omit', signal: ctl.signal });
+    const r = await fetch(MODE ? '/assets/dev/status-sample.json' : API, { cache: 'no-store', mode: 'cors', credentials: 'omit', signal: ctl.signal });
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
     if (MODE && d && d.targets) {

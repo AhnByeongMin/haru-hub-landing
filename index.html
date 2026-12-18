@@ -3,704 +3,145 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>안병민 · haru-hub — 불필요한 업무 과정을 제거하는 빌더</title>
-<meta name="description" content="콜센터 현업의 반복 보고를 클릭 한 번으로 줄이고, 그 시스템들이 도는 작은 클라우드를 집 안에 직접 지어 운영합니다. 일일 매출 보고 수시간 → 약 30초, 상담 CRM 2.0 무중단 이전.">
+<title>haru-hub — 브라우저에서 바로 하는 무료 게임 3종과 공략</title>
+<meta name="description" content="설치 없이 브라우저로 바로 하는 무료 게임 하루 온라인 · 하루 디펜스 · 하루 던전. 처음 하는 법, 도감, 장별 공략, 업데이트 소식과 개발 일지를 한곳에 모았습니다.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c1416">
 <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://haru-hub.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://haru-hub.com/">
-<meta property="og:title" content="안병민 · 불필요한 업무 과정을 제거하는 빌더">
-<meta property="og:description" content="일일 매출 보고 수시간 → 약 30초. 집 안의 작은 클라우드를 혼자, 꺼지지 않게 운영합니다.">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="haru-hub">
+<meta property="og:title" content="haru-hub — 브라우저에서 바로 하는 무료 게임 3종과 공략">
+<meta property="og:description" content="설치 없이 브라우저로 바로 하는 무료 게임 하루 온라인 · 하루 디펜스 · 하루 던전. 처음 하는 법, 도감, 공략, 업데이트 소식을 한곳에.">
 <meta property="og:image" content="https://haru-hub.com/assets/games/og-games.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="haru-hub">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://haru-hub.com/">
-<link rel="preload" href="assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
-<link rel="stylesheet" href="assets/style.css?v=20261210a">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<script src="assets/app.js?v=20261210d" defer></script>
+<link rel="preload" href="/assets/fonts/pretendard-page-subset.woff2?v=20261210a" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/pretendardvariable-dynamic-subset.css?v=20261210a">
+<link rel="stylesheet" href="/assets/style.css?v=20261210a">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
-
-<header class="bar" id="bar">
+<header class="bar scrolled">
   <div class="wrap bar-in">
-    <a class="logo" href="#top">haru-hub</a>
-    <nav class="bar-nav" aria-label="목차">
-      <a href="#games">게임</a>
-      <a href="#journey" class="n-journey">여정</a>
-      <a href="#impact">성과</a>
-      <a href="#infra" class="n-infra">인프라</a>
-      <a href="#services">서비스</a>
+    <a class="logo" href="/" aria-current="page">haru-hub</a>
+    <nav class="bar-nav" aria-label="사이트 메뉴">
+      <a href="/games/">게임</a>
+      <a href="/about/">소개</a>
+      <a href="/privacy/">개인정보</a>
     </nav>
-    <a class="btn-line" href="#contact">연락</a>
   </div>
 </header>
-
-<main id="main">
-
-<!-- 1. 첫 화면 + 2. 집 지도 -->
-<section id="top" class="hero" aria-labelledby="hero-title">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <p class="meta">안병민 · 설계부터 운영까지 혼자</p>
-      <h1 id="hero-title" class="display"><span class="nw"><span class="ul">불필요한</span> 업무 과정을</span> <span class="nw">제거하는 빌더.</span></h1>
-      <p class="lede">콜센터 현업에서 매일 반복되던 보고 업무를 클릭 한 번으로 줄였고, 그 시스템들이 도는 작은 클라우드를 집 안에 직접 지어 운영합니다.</p>
-      <dl class="proof">
-        <div><dt>일일 매출 보고</dt><dd>수시간 <span class="arr">→</span> <span class="nw">약 30초</span></dd></div>
-        <div><dt>상담 CRM 2.0</dt><dd>멈추지 않고 이전 · <span class="nw">p95 6.7ms</span></dd></div>
-      </dl>
-      <div class="cta">
-        <a class="btn" href="#impact">성과부터 보기</a>
-        <a class="tlink" href="#live">지금 돌아가는 서비스</a>
-      </div>
-      <div class="strip" id="strip" data-state="loading" title="평균은 바깥 감시기가 잰 왕복 시간이라 사용자 체감 속도와 다를 수 있습니다.">
-        <span class="dot" aria-hidden="true"></span>
-        <span class="strip-text" aria-live="polite">바깥 감시 기록을 읽는 중…</span>
-        <a class="strip-link" href="https://status.haru-hub.com/" target="_blank" rel="noopener">기록 ↗</a>
-      </div>
-    </div>
-
-    <figure class="map-fig">
-      <figcaption class="meta map-title">집 안 서버 · 지금</figcaption>
-      <svg class="map" id="map" viewBox="0 0 480 440" role="img" aria-labelledby="map-t map-d">
-        <title id="map-t">집 안 서버 지도</title>
-        <desc id="map-d">집 안 서버 지도. Cloudflare에서 대문 두 곳(EQR6 위 LXC 하나, T8 N100)을 거쳐 Proxmox 본체 EQR6로 이어집니다. EQR6 위에 LXC 11개가 돕니다. 게임 소스 저장소, 게임 서버, 메일 서버가 새로 들어왔습니다. T8 N100은 CRM 대기 DB와 백업, 메일 예비를 맡습니다. 맥북은 로컬 AI 비상 경로, GPU PC는 필요할 때만 켜는 그림 생성용입니다.</desc>
-        <g class="boxes">
-          <rect class="depth" x="102" y="18" width="288" height="56" rx="10"/>
-          <rect class="b2" x="96" y="12" width="288" height="56" rx="10"/>
-          <rect class="depth" x="22" y="126" width="300" height="302" rx="12"/>
-          <rect class="b1" x="16" y="120" width="300" height="302" rx="12"/>
-          <rect class="depth" x="338" y="126" width="132" height="110" rx="10"/>
-          <rect class="b1" x="332" y="120" width="132" height="110" rx="10"/>
-          <rect class="depth" x="338" y="254" width="132" height="86" rx="10"/>
-          <rect class="b1" x="332" y="248" width="132" height="86" rx="10"/>
-          <rect class="depth" x="338" y="356" width="132" height="72" rx="10"/>
-          <rect class="b1" x="332" y="350" width="132" height="72" rx="10"/>
-          <rect class="b2" x="28" y="150" width="136" height="40" rx="6"/><rect class="b2" x="168" y="150" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="194" width="136" height="40" rx="6"/><rect class="b2" x="168" y="194" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="238" width="136" height="40" rx="6"/><rect class="b2" x="168" y="238" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="282" width="136" height="40" rx="6"/><rect class="b2" x="168" y="282" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="326" width="136" height="40" rx="6"/><rect class="b2" x="168" y="326" width="136" height="40" rx="6"/>
-          <rect class="b2" x="28" y="370" width="136" height="40" rx="6"/>
-        </g>
-        <g class="wires">
-          <path d="M146 68V150"/><path d="M372 68V120"/>
-          <path d="M304 214L332 190"/><path d="M304 258L332 291"/>
-        </g>
-        <g class="trace">
-          <path pathLength="1" d="M146 68V150"/><path pathLength="1" d="M372 68V120"/>
-        </g>
-        <g id="lamps"></g>
-        <g class="lbl lbl-wide">
-          <text x="110" y="33">바깥 · Cloudflare</text>
-          <text x="154" y="92">대문 A · EQR6 위 LXC</text>
-          <text x="364" y="116" text-anchor="end">대문 B · T8 N100</text>
-          <text x="28" y="143">EQR6 본체</text>
-          <text x="38" y="175">대문</text><text x="178" y="175">통합 로그인</text>
-          <text x="38" y="219">CRM 앱</text><text x="178" y="219">CRM DB(주)</text>
-          <text x="38" y="263">협업·리스·캐시펄스</text><text x="178" y="263">AI 게이트웨이</text>
-          <text x="38" y="307">TeamHub 2</text><text x="178" y="307">집 자동화</text>
-          <text x="38" y="351">게임 소스 저장소</text><text x="178" y="351">게임 서버</text>
-          <text x="38" y="395">메일 서버</text>
-          <text x="344" y="143">T8 N100</text><text x="344" y="166">CRM DB 대기</text><text x="344" y="186">백업 보관</text><text x="344" y="206">메일 예비</text>
-          <text x="344" y="271">맥북</text><text x="344" y="296">로컬 AI</text><text x="344" y="316">비상 경로</text>
-          <text x="344" y="373">GPU PC</text><text x="344" y="395">필요할 때 켬</text><text x="344" y="413">그림 생성</text>
-        </g>
-        <g class="lbl lbl-narrow" aria-hidden="true">
-          <text x="110" y="36">Cloudflare</text>
-          <text x="154" y="96">대문 A</text>
-          <text x="364" y="114" text-anchor="end">대문 B</text>
-          <text x="28" y="145">EQR6 본체</text>
-          <text x="38" y="176">대문</text><text x="178" y="176">로그인</text>
-          <text x="38" y="220">CRM 앱</text><text x="178" y="220">CRM DB</text>
-          <text x="38" y="264">협업 외</text><text x="178" y="264">AI</text>
-          <text x="38" y="308">협업 2</text><text x="178" y="308">집</text>
-          <text x="38" y="352">게임 소스</text><text x="178" y="352">게임 서버</text>
-          <text x="38" y="396">메일</text>
-          <text x="344" y="146">T8 N100</text><text x="344" y="168">DB 대기</text><text x="344" y="189">백업</text><text x="344" y="210">메일 예비</text>
-          <text x="344" y="274">맥북</text><text x="344" y="298">로컬 AI</text><text x="344" y="320">비상</text>
-          <text x="344" y="376">GPU PC</text><text x="344" y="398">켤 때만</text><text x="344" y="416">그림</text>
-        </g>
-      </svg>
-      <p class="small map-note">등불 하나가 공개 주소 하나입니다. 바깥 감시기가 1분마다 확인한 결과로 켜집니다.</p>
-    </figure>
-  </div>
-</section>
-
-<!-- 2-1. 게임 (11-27 애드센스 대비 — 첫 화면 바로 아래로 올림) -->
-<section id="games" class="sec" aria-labelledby="games-t">
+<main id="main" class="page">
   <div class="wrap">
-    <p class="kicker">게임 · 바로 하기</p>
-    <h2 id="games-t">브라우저에서 바로 하는 <b>게임 3종</b>.</h2>
-    <p class="sub">설치 없이 폰이나 PC 브라우저로 엽니다. 모두 무료이고, 지금도 판을 올리며 운영 중입니다. 게임마다 하는 법·특징·최근 업데이트를 정리한 소개 페이지가 있습니다.</p>
-    <ul class="games">
-      <li class="game">
-        <!-- S1(하루 온라인) — 실서버 손님 캐릭터 마을 걷기 녹화(12-10) · app.js CAPTURED s1 -->
-        <figure class="device" data-slot="s1">
-          <div class="dev dev-iphone"><div class="screen ph"><p>실기기 녹화<br>준비 중</p></div></div>
-          <figcaption class="cap-row"><span class="chip src">녹화 준비 중</span></figcaption>
-        </figure>
-        <h3>하루 온라인</h3>
-        <ul class="chips game-tags"><li>모바일 MMORPG</li><li>브라우저 · 홈 화면 설치</li></ul>
-        <p>같은 마을에서 여럿이 걷고 사냥하는 아기자기한 실시간 MMO. 시즌 1~3 이야기와 2~4인 레이드, 요리 같은 생활 거리가 있고, 11월에는 몹을 길들여 데리고 다니는 새 직업 '길들이'가 열렸습니다.</p>
-        <p class="meta status-line">시즌 3 · 새 직업 길들이 · 실서버 3.5.6</p>
-        <p class="game-go"><a class="btn btn-sm" href="https://online.haru-hub.com" target="_blank" rel="noopener">바로 하기 ↗</a><a class="tlink" href="/games/online/">자세히</a></p>
-      </li>
-      <li class="game">
-        <figure class="device" data-slot="s2">
-          <div class="dev dev-android"><div class="screen">
-            <video data-src="assets/device/s2.mp4" data-poster="assets/device/s2.webp" muted playsinline loop preload="none" width="540" height="1200" aria-label="하루 디펜스를 안드로이드 크롬에서 웨이브 시작부터 결과까지 플레이하는 녹화"></video>
-            <button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-          </div></div>
-          <figcaption class="cap-row"><span class="chip src">안드로이드 에뮬레이터 · 크롬</span><button class="vbtn" type="button" aria-pressed="false">정지</button></figcaption>
-        </figure>
-        <h3>하루 디펜스</h3>
-        <ul class="chips game-tags"><li>타워 디펜스</li><li>브라우저 · 홈 화면 설치</li></ul>
-        <p>길목에 타워를 지어 성문을 지키는 디펜스 게임. 10장 120스테이지 캠페인에 원소 반응·기술·유물이 있고, 엔드리스·서바이버·하루 합성·하루 돌격 같은 모드를 따로 즐길 수 있습니다.</p>
-        <p class="game-go"><a class="btn btn-sm" href="https://defense.haru-hub.com" target="_blank" rel="noopener">바로 하기 ↗</a><a class="tlink" href="/games/defense/">자세히</a></p>
-      </li>
-      <li class="game">
-        <!-- S3(하루 던전 실기기) 자리. 녹화가 오면 app.js CAPTURED 에 s3 한 줄 -->
-        <figure class="device" data-slot="s3">
-          <div class="dev dev-iphone"><div class="screen ph"><p>실기기 녹화<br>준비 중</p></div></div>
-          <figcaption class="cap-row"><span class="chip src">녹화 준비 중</span></figcaption>
-        </figure>
-        <h3>하루 던전</h3>
-        <ul class="chips game-tags"><li>액션 RPG · 방치형 사냥</li><li>브라우저 · 홈 화면 설치</li></ul>
-        <p>2등신 도트 캐릭터 셋이 교대하며 싸우는 사냥 게임. 과금 없이 장비·스킬·원정 지도로 키우고, 하루 계정으로 로그인하면 저장 슬롯과 순위가 이어집니다.</p>
-        <p class="game-go"><a class="btn btn-sm" href="https://games.haru-hub.com/arpg/" target="_blank" rel="noopener">바로 하기 ↗</a><a class="tlink" href="/games/dungeon/">자세히</a></p>
-      </li>
+    <h1 class="page-title">브라우저에서 바로 하는 게임 세 가지</h1>
+    <p class="lede">haru-hub는 개인이 만들고 운영하는 작은 게임 모음입니다. 세 게임 모두 설치 없이 폰이나 PC 브라우저에서 주소만 열면 시작되고, 결제 없이 끝까지 할 수 있습니다. 이 사이트에는 게임마다 처음 하는 법, 도감, 공략, 업데이트 소식과 개발 일지를 게임 코드에 들어 있는 숫자 그대로 정리해 두었습니다.</p>
+
+    <ul class="glist">
+      <li><img src="/assets/games/defense-1.webp" width="540" height="1170" loading="lazy" decoding="async" alt="하루 디펜스 판 화면. 길을 따라 오는 적을 타워가 막고 있습니다.">
+        <div><h2><a href="/games/defense/">하루 디펜스</a></h2><ul class="chips game-tags"><li>타워 디펜스</li><li>10장 120스테이지</li></ul>
+        <p>길목에 타워를 지어 성문을 지키는 디펜스 게임입니다. 타워와 기술이 불·얼음·번개·독 같은 원소를 가지고 있어서, 상태가 걸린 적을 다른 원소로 맞히면 녹임·과부하·독폭발 같은 반응이 터집니다. 그래서 같은 판도 무엇을 어디에 짓느냐에 따라 풀이가 달라집니다.</p>
+        <p class="game-go"><a class="btn btn-sm" href="https://defense.haru-hub.com/" target="_blank" rel="noopener">바로 하기 ↗</a><a class="tlink" href="/games/defense/">게임 소개</a></p></div></li>
+      <li><img src="/assets/games/online-1.webp" width="540" height="1170" loading="lazy" decoding="async" alt="하루 온라인 마을 화면. 여러 캐릭터가 함께 걷고 있습니다.">
+        <div><h2><a href="/games/online/">하루 온라인</a></h2><ul class="chips game-tags"><li>실시간 MMORPG</li><li>시즌 3 진행 중</li></ul>
+        <p>같은 마을에서 여럿이 걷고 사냥하고 이야기하는 온라인 게임입니다. 시즌마다 이야기가 이어지고 마지막에는 2~4명이 함께 들어가는 레이드가 있으며, 요리·텃밭·낚시 같은 생활 거리도 있습니다. 시즌 1을 마치면 들판의 몹을 길벗으로 데리고 다니는 직업 길들이를 고를 수 있습니다.</p>
+        <p class="game-go"><a class="btn btn-sm" href="https://online.haru-hub.com/" target="_blank" rel="noopener">바로 하기 ↗</a><a class="tlink" href="/games/online/">게임 소개</a></p></div></li>
+      <li><img src="/assets/games/dungeon-1.webp" width="540" height="1170" loading="lazy" decoding="async" alt="하루 던전 전투 화면. 도트 캐릭터가 몬스터와 싸우고 있습니다.">
+        <div><h2><a href="/games/dungeon/">하루 던전</a></h2><ul class="chips game-tags"><li>액션 RPG · 방치형</li><li>과금 없음</li></ul>
+        <p>2등신 도트 캐릭터 셋이 교대하며 싸우는 사냥 게임입니다. 직업 다섯 가운데 셋을 골라 출전시키고, 누구를 앞에 세우고 언제 교대하느냐로 보스를 넘깁니다. 자리를 비운 동안에도 사냥이 이어지고, 원정 지도·탑·레이드·낚시 같은 거리가 있습니다.</p>
+        <p class="game-go"><a class="btn btn-sm" href="https://games.haru-hub.com/arpg/" target="_blank" rel="noopener">바로 하기 ↗</a><a class="tlink" href="/games/dungeon/">게임 소개</a></p></div></li>
     </ul>
-  </div>
-</section>
 
-<!-- 3. 여정 -->
-<section id="journey" class="sec" aria-labelledby="journey-t">
-  <div class="wrap">
-    <p class="kicker">여정</p>
-    <h2 id="journey-t">경험이 <b>철학</b>을 만들고, 철학이 <b>결과</b>를 만들었다.</h2>
-    <p class="sub">이력 나열이 아니라, 네 단계의 경험이 이어져 지금의 시스템이 됐습니다.</p>
-    <ol class="log">
-      <li>
-        <p class="when">2018.07</p>
-        <div><h3>스타트업에서 UX의 중요성을 체감하다</h3>
-        <p class="where">브링프라이스 · 호텔/항공 메타서치</p>
-        <p>사용자가 떠나는 순간을 눈으로 보며 "왜 UX가 중요한가"를 몸으로 배웠습니다. 이후 모든 설계의 출발점입니다.</p></div>
-      </li>
-      <li>
-        <p class="when">2022.04</p>
-        <div><h3>대규모 인증 시스템에서 안정성·보안을 배우다</h3>
-        <p class="where">넥스그리드 · LGU+ DAS 프로젝트</p>
-        <p>U+ID 인증 개발, 2차 인증(MFA) 구현, 모의해킹 대응. 실제 사용자가 있는 시스템의 무게를 경험했습니다.</p></div>
-      </li>
-      <li>
-        <p class="when">2024</p>
-        <div><h3>실제 업무 문제를 직접 해결하다</h3>
-        <p class="where">바디프랜드 콜센터 · CRM 자동화 · 상담 CRM</p>
-        <p>엑셀 수작업을 클릭 한 번으로. 수시간짜리 보고를 약 30초로 줄인 시스템을 설계·구축·운영했습니다.</p></div>
-      </li>
-      <li class="now">
-        <p class="when">Now</p>
-        <div><h3>운영까지 혼자 책임지다</h3>
-        <p class="where">집 안 클라우드 · 상담 CRM 2.0 · 개인 서비스 4종 · 주차장 앱 · 게임 3종</p>
-        <p>Proxmox 서버 한 대 위에 LXC 11개로 협업·인증·대문·CRM·AI 게이트웨이·메일·게임 서버·집 자동화를 나눠 올리고, 대문은 물리적으로 다른 두 기계에 두어 한쪽이 꺼져도 열려 있게 했습니다. 서비스들은 통합 로그인·AI·알림·저장소를 공용 블록으로 나눠 쓰고, 상태판처럼 새로 만드는 독립 부품은 러스트로 짓습니다.</p></div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- 4. 원칙 -->
-<section id="principles" class="sec" aria-labelledby="principles-t">
-  <div class="wrap">
-    <p class="kicker">원칙</p>
-    <h2 id="principles-t">불필요한 동작을 지우는 것이 <b>가장 큰 UX 개선</b>이다.</h2>
-    <p class="sub">스타트업에서 사용자 이탈을 지켜보며 생긴 기준입니다.</p>
-    <ul class="trio">
-      <li><p class="meta">Click Once</p><h3>한 번이면 끝나게</h3><p>복잡한 분석도 버튼 하나로.</p></li>
-      <li><p class="meta">Remove, not Add</p><h3>더하지 말고 지우기</h3><p>기능을 늘리기보다 불필요한 단계를 없앱니다.</p></li>
-      <li><p class="meta">Time Back to Human</p><h3>사람은 판단만</h3><p>반복은 시스템이, 사람은 판단에 집중합니다.</p></li>
-    </ul>
-    <p class="closing">이 페이지도 같은 원칙입니다. 핵심만 보이고, 필요하면 펼쳐서.</p>
-  </div>
-</section>
-
-<!-- 5. 성과 ① + 6. 성과 ② -->
-<section id="impact" class="sec" aria-labelledby="impact-t">
-  <div class="wrap">
-    <p class="kicker">성과 · 현업</p>
-    <h2 id="impact-t">실제 콜센터 업무를 바꾼 <b>두 시스템</b>.</h2>
-    <p class="sub">연습용이 아닙니다. 지금도 현장에서 매일 쓰입니다.</p>
-
-    <article class="card" aria-labelledby="crm1-t">
-      <p class="meta card-head">01 · 핵심 프로젝트</p>
-      <ul class="chips" aria-label="기술"><li>Python</li><li>Rust (PyO3)</li><li>FastAPI</li><li>Redis · arq</li><li>Playwright</li><li>Docker</li></ul>
-      <h3 id="crm1-t">CRM 분석 자동화 2.0 — 화면을 누르던 자동화에서, 요청을 직접 주고받는 작업 엔진으로</h3>
-      <p class="body">일반 웹 자동화가 통하지 않는 사내 CRM(넥사크로)을 사람 대신 눌러 주던 1.0에서 시작했습니다. 2.0은 화면이 보내는 조회 요청의 틀을 한 번 잡아 두고 날짜·쪽만 바꿔 응답을 직접 받고, 계산까지 서버가 끝내는 여러 사람이 함께 쓰는 웹 작업 엔진입니다. 11월 2일, 메뉴마다 1.0 결과와 칸 단위로 대조한 뒤 1.0을 정리하고 2.0만 운영합니다. 새 계산은 운영 복사본에서 돌려 다른 칸이 0개일 때만 넣습니다.</p>
-
-      <p class="tbl-title meta">대표 사례 · 연계 터치 확인 (사용 기록 10/22~11/6)</p>
-      <p class="lead-case">날짜 하루치마다 반나절 걸리던 연계 실적 확인 <span class="arr">→</span> <b>한 달치 4분</b>, 사람은 남은 1%만 확인.</p>
-      <p class="small">하루치마다 반나절이 걸려 하루만 밀려도 다음 날 일이 두 배가 됐고, 쌓일수록 따라잡기 어려웠습니다. 지금은 한 달치를 하루에 몰아서 해도 됩니다(실행 약 4분 + 남은 1% 확인). 밀리면 쌓이던 확인 업무가 몰아서 해도 되는 일이 됐습니다.</p>
-      <ul class="dash">
-        <li><b>이전</b> 전체 계약에서 우리 것이 아닌 계약과 외부 채널 상담사 건을 거르고, 남은 계약을 하나씩 열어 우리 팀이 먼저 터치했는지 확인했습니다. 영업일 하루치마다 한 명이 반나절 이상.</li>
-        <li><b>2.0</b> 거르기부터 터치 확인(고객번호·연락처 대조)까지 자동. 한 달치 1회 실행 약 4분(최근 62회 중앙값 4분 16초).</li>
-        <li><b>11/6 실측</b> 약 26영업일치 원본 약 2.4만 건 → 자동 거르기 뒤 약 7천 건 → 자동 확정 53건, 사람이 볼 '확인 필요' 236건(원본의 약 1%). 사람 기준 13인일 이상이 '실행 4분 + 남은 1% 확인'으로 줄었습니다.</li>
+    <section class="blk" aria-labelledby="start-t">
+      <h2 id="start-t">처음 오셨다면</h2>
+      <div class="prose">
+        <p>어느 게임이든 '처음 하는 법'부터 읽으면 첫 십 분이 편합니다. 한 판이 어떻게 흘러가는지, 무엇을 먼저 키우면 좋은지, 처음 막히기 쉬운 곳이 어디인지를 화면 순서대로 적었습니다.</p>
+        <p>짧게 즐기고 싶다면 하루 디펜스가 맞습니다. 판을 골라 한 판씩 끊어서 할 수 있고, 막히면 난이도를 쉬움으로 바꾸면 됩니다. 신고가 들어온 판에는 쉬움 돕기를 더해 왔습니다. 다른 사람과 함께 놀고 싶다면 하루 온라인을, 켜 두고 천천히 키우는 게임을 좋아한다면 하루 던전을 권합니다.</p>
+      </div>
+      <ul class="dlist">
+        <li><a href="/games/defense/guide/"><b>하루 디펜스 처음 하는 법</b><span>한 판의 흐름 · 골드 · 별 3개 조건 · 1장에서 열리는 것</span></a></li>
+        <li><a href="/games/online/guide/"><b>하루 온라인 처음 하는 법</b><span>손님과 하루 계정 · 평타 3타 · 낮과 밤 · 첫 퀘스트</span></a></li>
+        <li><a href="/games/dungeon/guide/"><b>하루 던전 처음 하는 법</b><span>출전 셋 고르기 · 도전과 사냥터 · 1~15스테이지</span></a></li>
       </ul>
+    </section>
 
-      <p class="tbl-title meta">업무별 걸리던 시간(사람 손) → 지금(2.0 자동 실행 · 10~11월 사용·실행 기록)</p>
-      <table class="tbl">
-        <caption class="sr">업무별 걸리던 시간과 지금 걸리는 시간</caption>
-        <thead><tr><th scope="col">업무</th><th scope="col" class="c-before">기존</th><th scope="col" class="c-now">지금</th><th scope="col" class="c-both">기존 → 지금</th><th scope="col">줄어든 정도</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">연계 터치 확인</th><td class="c-before">하루치마다 반나절 이상</td><td class="c-now">한 달치 약 4분 + 남은 1% 확인</td><td class="c-both">하루치마다 반나절 이상 → <b>한 달치 약 4분</b> + 남은 1% 확인</td><td class="gain">사람 몫 약 1%<i aria-hidden="true" style="--w:99%"></i></td></tr>
-          <tr><th scope="row">일일 매출 보고</th><td class="c-before">수시간</td><td class="c-now">약 30초</td><td class="c-both">수시간 → <b>약 30초</b></td><td class="gain">99% 넘게<i aria-hidden="true" style="--w:99.5%"></i></td></tr>
-          <tr><th scope="row">주간 매출 보고</th><td class="c-before">반나절</td><td class="c-now">약 50초</td><td class="c-both">반나절 → <b>약 50초</b></td><td class="gain">99% 넘게<i aria-hidden="true" style="--w:99.5%"></i></td></tr>
-          <tr><th scope="row">미배송 점검</th><td class="c-before">30분~1시간</td><td class="c-now">약 15초</td><td class="c-both">30분~1시간 → <b>약 15초</b></td><td class="gain">약 99%<i aria-hidden="true" style="--w:99%"></i></td></tr>
-          <tr><th scope="row">예약 체험 신규 조회</th><td class="c-before">30분~1시간</td><td class="c-now">약 20초</td><td class="c-both">30분~1시간 → <b>약 20초</b></td><td class="gain">약 99%<i aria-hidden="true" style="--w:99%"></i></td></tr>
-          <tr><th scope="row">상담원 실적</th><td class="c-before">30분~1시간</td><td class="c-now">약 15초</td><td class="c-both">30분~1시간 → <b>약 15초</b></td><td class="gain">약 99%<i aria-hidden="true" style="--w:99%"></i></td></tr>
-        </tbody>
-      </table>
-
-      <p class="tbl-title meta">같은 자동 실행, 1.0 → 2.0 (1.0 운영 기록 중앙값 → 2.0 실행 기록)</p>
-      <table class="tbl">
-        <caption class="sr">메뉴별 자동 실행 시간 1.0과 2.0 비교</caption>
-        <thead><tr><th scope="col">메뉴</th><th scope="col" class="c-both">1.0 → 2.0</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">일일 매출 보고</th><td class="c-both">122초 → <b>약 30초</b> (약 4배)</td></tr>
-          <tr><th scope="row">주간 매출 보고</th><td class="c-both">143초 → <b>49초</b> (약 3배)</td></tr>
-          <tr><th scope="row">미배송 점검</th><td class="c-both">100초 → <b>15초</b> (약 6.7배)</td></tr>
-          <tr><th scope="row">예약·체험 점검</th><td class="c-both">145초 → <b>18초</b> (약 8배)</td></tr>
-          <tr><th scope="row">상담사별 분석</th><td class="c-both">70초 → <b>26초</b> (약 2.7배)</td></tr>
-        </tbody>
-      </table>
-
-      <figure class="media">
-        <div class="screen-frame r1200x750">
-          <video data-src="assets/automation/v2/flow.mp4?v=20261210" data-poster="assets/automation/v2/poster.webp?v=20261210" muted playsinline loop preload="none" width="1200" height="750" aria-label="2.0 일일 매출 — 실행 현황에서 결과를 열고 누적·일일·메일 보고 탭, 통계 대시보드, 프로모션 현황판까지 넘겨 보는 화면 녹화"></video>
-          <button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-        </div>
-        <figcaption><span class="small">2.0 일일 매출 — 실행 현황에서 결과 열기 → 누적·일일·메일 보고 탭 → 통계 대시보드 → 프로모션 현황판. 화면 넘김만 1.4배 빠르게.</span><span class="cap-row"><span class="chip">화면 녹화 · 1.4배</span><button class="vbtn" type="button" aria-pressed="false">정지</button></span></figcaption>
-      </figure>
-
-      <div class="gallery" data-gallery>
-        <div class="chips pick" role="group" aria-label="화면 고르기">
-          <button type="button" aria-pressed="true" data-img="assets/automation/v2/01-run.webp?v=20261210" data-alt="2.0 실행 화면 — 기간을 고르고 실행">실행</button>
-          <button type="button" aria-pressed="false" data-img="assets/automation/v2/02-mail.webp?v=20261210" data-alt="2.0 메일 보고 — 상담사 개인 실적 순위표">메일 보고</button>
-          <button type="button" aria-pressed="false" data-img="assets/automation/v2/03-result.webp?v=20261210" data-alt="2.0 결과 화면 — 달성률 카드와 실적 표">결과</button>
-          <button type="button" aria-pressed="false" data-img="assets/automation/v2/04-stats.webp?v=20261210" data-alt="2.0 통계 대시보드 — 전환율과 월별 막대">통계 대시보드</button>
-          <button type="button" aria-pressed="false" data-img="assets/automation/v2/05-promo.webp?v=20261210" data-alt="2.0 프로모션 현황판 — 매일·주간 순위">프로모션 현황판</button>
-          <button type="button" aria-pressed="false" data-img="assets/automation/v2/06-manage.webp?v=20261210" data-alt="2.0 관리 — 상담사·팀">관리</button>
-        </div>
-        <div class="screen-frame r1200x750"><img src="assets/automation/v2/01-run.webp?v=20261210" alt="2.0 실행 화면 — 기간을 고르고 실행" loading="lazy" decoding="async" width="1200" height="750"></div>
+    <section class="blk" aria-labelledby="docs-t">
+      <h2 id="docs-t">공략 · 도감</h2>
+      <div class="prose">
+        <p>도감과 공략의 숫자는 기억이나 짐작이 아니라 게임 코드에 들어 있는 값을 옮겨 적은 것입니다. 판이 바뀌어 숫자가 달라지면 페이지도 함께 고칩니다. 플레이어가 많이 막힌 판은 실제 기록을 보고 해법을 따로 적었습니다.</p>
       </div>
-      <p class="mask"><span class="chip chip-lamp">가짜 데이터 시연 서버</span> 실제 운영 데이터 없이 시연용 서버에서 찍었습니다. 상담사·금액·건수는 가짜 값이고, 회사·시스템·제품 이름은 바꾸거나 흐리게 가렸습니다.</p>
+      <h3>하루 디펜스</h3>
+      <ul class="dlist">
+        <li><a href="/games/defense/towers/"><b>타워 도감</b><span>13종 능력치 · 레벨 4 갈래 26 · 고르는 법</span></a></li>
+        <li><a href="/games/defense/reactions/"><b>원소 반응 · 배치 시너지</b><span>반응 14종 · 시너지 22가지</span></a></li>
+        <li><a href="/games/defense/chapters/"><b>장별 공략</b><span>10장 120판 · 막히는 판 해법</span></a></li>
+        <li><a href="/games/defense/rules/"><b>판 규칙 18가지</b><span>규칙마다 다른 별 조건과 푸는 법</span></a></li>
+      </ul>
+      <h3>하루 온라인</h3>
+      <ul class="dlist">
+        <li><a href="/games/online/jobs/"><b>직업 다섯 · 갈래</b><span>2차 갈래 10 · 3차 궁극기</span></a></li>
+        <li><a href="/games/online/world/"><b>지역 · 사냥터</b><span>지도 51곳과 권장 레벨</span></a></li>
+        <li><a href="/games/online/party/"><b>파티 · 레이드</b><span>4인 파티 · 시즌 레이드 셋의 패턴</span></a></li>
+        <li><a href="/games/online/life/"><b>제작 · 생활</b><span>강화 확률 · 요리 · 텃밭 · 낚시 · 거래소</span></a></li>
+      </ul>
+      <h3>하루 던전</h3>
+      <ul class="dlist">
+        <li><a href="/games/dungeon/classes/"><b>직업 다섯 · 교대</b><span>능력치 · 교대 시너지 11 · 궁극기</span></a></li>
+        <li><a href="/games/dungeon/stages/"><b>지역 · 원정 공략</b><span>약점 속성 · 원정 지도와 보물</span></a></li>
+        <li><a href="/games/dungeon/gear/"><b>장비 · 강화 · 합성</b><span>등급 · 강화 확률 · 뽑기 천장</span></a></li>
+        <li><a href="/games/dungeon/growth/"><b>성장 · 환생</b><span>오프라인 보상 · 영혼석 · 환생 나무</span></a></li>
+      </ul>
+    </section>
 
-      <details>
-        <summary>펼쳐서 — 2.0 구조 · 새 기능 · 신뢰 · 1.0</summary>
-        <div class="more">
-          <p><span class="mh">구조</span>작업마다 브라우저를 새로 띄우던 방식에서, 계정마다 브라우저 하나를 여러 작업이 나눠 쓰는 탭 엔진 + 작업 대기열(Redis · arq)로. 로그인은 계정당 한 번. 무거운 작업과 가벼운 작업이 겹쳐도 가벼운 쪽이 먼저 자리를 받습니다.</p>
-          <ul>
-            <li>버튼 하나로 끝까지 — 진행 로그가 한 형식(무엇 · 기간 · 건수 · 초)으로 실시간, 끝나면 표·엑셀이 바로</li>
-            <li>같은 조건을 10분 안에 누가 돌렸으면 기다림 없이 그 결과를 받음</li>
-            <li>통계 대시보드 — 아침·저녁 예약 갱신, 기간을 골라 다시 계산</li>
-            <li>프로모션 현황판 — 규칙을 화면에서 조립, 진행 중 순위 · 주간 한눈에 · 공지 캡처 · 수식 포함 엑셀</li>
-            <li>추출의 터치 분류 — 최근 상담 이력을 대조해 이미 연락한 고객을 다시 돌리지 않게</li>
-            <li>내 메뉴 퀵모음 — 별표로 고르고 끌어서 순서, 최근 30일 많이 쓴 5개는 자동</li>
-            <li>주간 보고는 'N주차'로 고르기 — 회사 주차·공휴일 반영</li>
-            <li>일보 누적 장부에 자동으로 이어 붙이기 — 서식·수식까지 복사, 같은 날은 덮어씀</li>
-            <li>사은품 누락 자동 검수 · 실적 캡처 4종 한 번에</li>
-            <li>장애 대비 계산기 엑셀 — 전산이 멈춰도 내보내기 파일을 붙여 넣으면 수식만으로 같은 표(웹과 60개 표 대조, 같음)</li>
-            <li>어디서나 웹으로 · 관리자는 지문·얼굴(패스키)과 2단계 인증</li>
-          </ul>
-          <p><span class="mh">신뢰</span>바꿀 때마다 예전 방식과 결과를 칸 단위 · DB 내용 지문까지 대조한 뒤에만 반영합니다. 실패 자동 분류, 받은 조각부터 이어받기. 원본 응답 형식이 바뀌어도(압축·다른 형식) 스스로 가려 읽습니다. 연락처는 해시로만 저장하고 고객 값은 로그·알림에 남기지 않습니다.</p>
-          <p><span class="mh">보안</span>캐시 암호화 · 1회용 로그인 토큰 · 엑셀 수식 주입 차단 · 응답 크기 상한.</p>
-          <p><span class="mh">속도</span>전산 쪽 속을 바꾼 결과 (커밋·운영 측정 로그 · 일보 한 달치는 사용자 실측)</p>
-          <table class="tbl">
-            <caption class="sr">내부를 바꾼 뒤 걸리는 시간 비교</caption>
-            <thead><tr><th scope="col">작업</th><th scope="col" class="c-both">전 → 후</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">일보 누적 장부 저장</th><td class="c-both">10초 → <b>0.35초</b></td></tr>
-              <tr><th scope="row">장기 고객 집계 14.6만 줄</th><td class="c-both">64.0초 → <b>23.8초</b> (결과 같음)</td></tr>
-              <tr><th scope="row">연락처 해시 (Rust 모듈)</th><td class="c-both">1.56초 → <b>0.32초</b> (대조 차이 0)</td></tr>
-              <tr><th scope="row">일보 한 달치</th><td class="c-both">약 40초 → <b>31초</b></td></tr>
-            </tbody>
-          </table>
-          <p class="small">그 밖에 번호 세기 2.4초 → 0.31초(Rust, 대조 차이 0), 응답 해석 Rust 확장 5.9배. 원본 서버가 버티는 한계(동시 6개 · 약 12MB/s)를 재서 그 안에서만 당깁니다. 테스트 1,036개 통과.</p>
-          <p><span class="mh">1.0</span>넥사크로는 일반 DOM 셀렉터가 통하지 않아, 구조를 거꾸로 읽어 그리드·콤보 단위로 누르는 방법을 직접 정립했습니다(데스크톱 PyQt6 → 팀 공용 웹 FastAPI). 2.0의 요청 틀은 이때 쌓은 이해에서 나왔습니다.</p>
-          <p><span class="mh">접근</span>실제 운영 중인 사내 도구라 폐쇄망 + Tailscale로만 씁니다.</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="card" id="crm2" aria-labelledby="crm2-t">
-      <p class="meta card-head">02 · 다시 짓기</p>
-      <ul class="chips" aria-label="기술"><li>Spring Boot 3.5</li><li>Next.js 16</li><li>PostgreSQL 복제</li><li>Redis</li><li>무중단 배포</li><li>PWA</li></ul>
-      <h3 id="crm2-t">상담 CRM 2.0 — 운영 중인 시스템을 멈추지 않고 다시 짓다</h3>
-      <p class="body">직접 만들어 운영하던 상담 CRM(1.x)을 여러 사람이 동시에 써도 데이터가 틀어지지 않는 구조로 처음부터 다시 설계했습니다. 운영을 멈추지 않은 채 옮긴 뒤 1.x를 껐습니다. 데이터와 동작은 그대로, 구조와 화면은 새로. 옮긴 뒤에도 상담 도구와 관리자 녹취 편집기를 붙이며 키우고 있습니다.</p>
-      <dl class="stats">
-        <div><dt>동시 부하 시험</dt><dd>50명</dd></div>
-        <div><dt>응답 p95</dt><dd>6.7ms</dd></div>
-        <div><dt>실패</dt><dd>0건</dd></div>
-      </dl>
-
-      <figure class="media">
-        <div class="screen-frame r1200x772">
-          <video data-src="assets/crm2/flow.mp4?v=20261210" data-poster="assets/crm2/board-new.webp?v=20261210" muted playsinline loop preload="none" width="1200" height="772" aria-label="게시판 엑셀을 올려 새로 생김·바뀜·끝남을 확인하고 반영하는 화면 녹화"></video>
-          <button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-        </div>
-        <figcaption><span class="small">게시판 엑셀을 그대로 올리면 새로 생김·바뀜·끝남만 골라 보여 주고, 확인 후 반영합니다. 잘못 올렸으면 되돌리기.</span><span class="cap-row"><button class="vbtn" type="button" aria-pressed="false">정지</button></span></figcaption>
-      </figure>
-
-      <div class="gallery" data-gallery>
-        <div class="chips pick" role="group" aria-label="화면 고르기">
-          <button type="button" aria-pressed="true" data-img="assets/crm2/home.webp?v=20261210" data-alt="관리자 홈 — 오늘 운영판">관리자 홈</button>
-          <button type="button" aria-pressed="false" data-img="assets/crm2/board-new.webp?v=20261210" data-alt="엑셀 반영 미리보기 — 새로 생김">엑셀 미리보기 · 새로 생김</button>
-          <button type="button" aria-pressed="false" data-img="assets/crm2/board-changed.webp?v=20261210" data-alt="엑셀 반영 미리보기 — 바뀜">엑셀 미리보기 · 바뀜</button>
-          <button type="button" aria-pressed="false" data-img="assets/crm2/promotions.webp?v=20261210" data-alt="프로모션 목록">프로모션</button>
-          <button type="button" aria-pressed="false" data-img="assets/crm2/calendar.webp?v=20261210" data-alt="캘린더 — 일정·할 일·공휴일">캘린더</button>
-          <button type="button" aria-pressed="false" data-img="assets/crm2/chat.webp?v=20261210" data-alt="실시간 채팅">채팅</button>
-        </div>
-        <div class="screen-frame r1200x771"><img src="assets/crm2/home.webp?v=20261210" alt="관리자 홈 — 오늘 운영판" loading="lazy" decoding="async" width="1200" height="771"></div>
-      </div>
-      <p class="mask"><span class="chip chip-lamp">데모 환경</span> 실제 2.0 코드를 빈 DB로 띄우고 가상 인물·가상 제품만 넣어 촬영했습니다. 회사명은 가렸습니다.</p>
-
-      <details>
-        <summary>펼쳐서 — 기능 · 설계 · 검증</summary>
-        <div class="more">
-          <p><span class="mh">기능</span>KPI · 캘린더(일정·할 일·예약 통합) · 메모 / 프로모션 — 게시판 엑셀을 읽어 자동 반영·되돌리기 / 상담 도구 — 스펙표·제휴카드·할인 계산·업무 도우미 / 실시간 채팅·첨부·웹 푸시(PWA) / 파일 변환·공동 시트 / 사용자·권한·알림 설정</p>
-          <p><span class="mh">녹취</span>관리자 녹취 편집기 — 옛 전화 녹음 형식도 브라우저에서 바로 열고, 자르고, 줄입니다.</p>
-          <p><span class="mh">받아쓰기</span>받아쓰기 엔진을 새로 바꿨고, 업무 용어 사전을 씁니다. 관리자가 틀린 낱말을 고치면, 고친 짝만 모아 다음 개선에 씁니다. 이때 고객을 알아볼 수 있는 정보는 가립니다.</p>
-          <p><span class="mh">화자 구분</span>시험 중입니다. 상담사 쪽 말을 자동으로 표시합니다. 실제 통화 3건으로 시험했고, 2건(15분·20분)에서는 상담사 말 낱말의 97~98%를 맞게 표시했습니다. 나머지 1건은 확신이 없어 아예 표시하지 않았습니다. 표본이 아직 작습니다.</p>
-          <p><span class="mh">반응</span>메뉴를 누르면 바로 화면을 보여 주고, 쉬는 틈에 다음 화면을 미리 받아 둡니다. 같은 탭 안에서만 메모리에 담아 두어 다른 로그인과 섞이지 않습니다.</p>
-          <p><span class="mh">설계</span>Proxmox 전용 LXC — 앱과 DB 분리 / 주 DB → T8 N100 대기 DB 스트리밍 복제 + 매일 백업 / 행 단위 저장·낙관적 잠금(통째 덮어쓰기 제거) / 배경 작업은 한 곳에서만(Redis 잠금) / 새 컨테이너가 정상일 때만 바꾸는 무중단 배포</p>
-          <p><span class="mh">이전</span>기능을 옮길 때마다 같은 입력 → 1.x와 같은 결과인지 자동 대조했습니다(일부러 틀린 코드를 넣어 대조가 잡아내는지도 확인). 1.x와 2.0을 실시간으로 잇는 다리를 두고 단계적으로 넘어갔습니다.</p>
-          <p><span class="mh">검증</span>권한 전수 검사(전 항목 차단 확인) · 동시 50명 부하 시험 p95 6.7ms · 실패 0 · 의존성 고위험 취약점 0 · 보안 헤더·CSP 적용</p>
-        </div>
-      </details>
-    </article>
-  </div>
-</section>
-
-<!-- 6.5 사례 · Vendor System QA (공개용: 회사명·벤더명·내부 화면명 없음) -->
-<section id="vendor-qa" class="sec" aria-labelledby="vendor-qa-t">
-  <div class="wrap">
-    <p class="kicker">사례 · 검증</p>
-    <h2 id="vendor-qa-t">Vendor System QA — <b>현장에서 찾고, 데이터로 증명한다</b>.</h2>
-    <p class="sub">외주 SI 벤더가 만든 렌탈 기간계 전산(RMS) 위에서 콜센터를 운영하며, "정상입니다"라는 답변을 계산과 재현으로 다시 확인해 왔습니다.</p>
-    <ul class="trio cases">
-      <li><p class="meta">01 · 청구</p><h3>표기 버그가 아니라 청구 로직 결함</h3><p>"초기 3개월 정액, 이후 정상 렌탈료" 프로모션의 금액이 잘못 표기됐고, 벤더 답변은 "청구는 정상, 화면 표기만 오류"였습니다. 회차별 청구 금액을 계산해 답변의 모순을 제시했고, 지적 8분 뒤 "신규 구조라 추가 개발 필요"로 답변이 바뀌었습니다. 미구현 기능임을 확인해 오청구를 막았습니다.</p></li>
-      <li><p class="meta">02 · 성능</p><h3>네트워크 탓만이 아니라, 보내는 방식의 문제</h3><p>화면 하나가 서버 호출 14건을 동시에 보내고, 응답은 압축·분할 없이 XML 통째로 옵니다. 두 가지가 겹쳐 100Mbps 공용 회선을 채웁니다 — 병렬 6~10개에서 병목, 30MB 응답 약 23초. 회선 이론값(약 2.4초)보다 훨씬 길어 회선과 서버 처리 양쪽을 원인으로 봤습니다. gzip 압축·SSV 전환·분할 전송을 제안했고, 공식 화면에서 재현한 자료와 함께 외부 담당에게 전달했습니다.</p></li>
-      <li><p class="meta">03 · 요구</p><h3>코드 대신 지표를 요구하다</h3><p>지연 건은 "지금은 정상"으로 건별 종결됐고, 코드 검증은 보안을 이유로 막혔습니다. 코드 대신 슬로우 쿼리·실행 계획·배치 스케줄·응답시간 제출을 요구하는 공식 개선 요청 체계를 만들었습니다. 건별 대응이 팀 명의의 품질 개선 요구로 바뀌었습니다.</p></li>
-    </ul>
-    <p class="closing">결함을 찾는 데서 끝내지 않고, 같은 전산 위에서 부하를 일으키지 않는 자동화를 직접 만들어 운영합니다.</p>
-  </div>
-</section>
-
-<!-- 6.6 현장 앱 · 하루 주차 (공개용: 현장 이름·요금 없음) -->
-<section id="parking" class="sec" aria-labelledby="parking-t">
-  <div class="wrap">
-    <p class="kicker">현장 앱 · 데스크톱</p>
-    <h2 id="parking-t">바꿀 수 없는 낡은 PC에서, <b>매일 쓰는 프로그램</b>.</h2>
-    <p class="sub">웹 서비스만 만들지 않습니다. 실제 주차장에서 매일 쓰는 데스크톱 프로그램도 만들어 운영합니다.</p>
-    <article class="card">
-      <ul class="chips" aria-label="기술"><li>Rust</li><li>Windows 7</li><li>SQLite</li><li>자동 업데이트</li><li>영수증 프린터</li></ul>
-      <h3>하루 주차 — 주차장 입출차·정산 데스크톱 앱</h3>
-      <p class="body">실제 주차장에서 매일 쓰는 입출차·정산 프로그램입니다. 바꿀 수 없는 낡은 Windows 7 PC가 기준입니다. 그래서 따로 깔 것 없이 실행 파일 하나로 만들었습니다. 새 판을 낼 때마다 가만히 있을 때의 부담을 잽니다 — CPU 약 0%, 메모리 약 165MB.</p>
-      <details>
-        <summary>펼쳐서 — 기능 · 운영 · 오류 보고</summary>
-        <div class="more">
-          <p><span class="mh">기능</span>입출차, 요금 계산, 할인, 영수증 인쇄. 마감 보고서는 엑셀·PDF로 직접 만듭니다.</p>
-          <p><span class="mh">운영</span>새 판은 자동으로 받습니다. 다만 현장 PC는 판을 묶어 두고, 시험 PC에서 먼저 확인한 뒤에 풉니다. 백업은 매일 PC 안에 하나, 암호화해서 서버에 하나.</p>
-          <p><span class="mh">오류 보고</span>같은 오류끼리 묶어 모아 두었다가 몇 시간마다 보냅니다. 차량 번호·금액·이름은 보내지 않습니다. 시험 PC부터 쓰고 있습니다.</p>
-        </div>
-      </details>
-      <p class="small">현장 이름과 요금은 공개하지 않습니다.</p>
-    </article>
-  </div>
-</section>
-
-<!-- 7. 집 안의 작은 클라우드 -->
-<section id="infra" class="sec" aria-labelledby="infra-t">
-  <div class="wrap">
-    <p class="kicker">인프라 · 집 안</p>
-    <h2 id="infra-t">집 안의 작은 클라우드를 <b>혼자, 꺼지지 않게</b> 운영합니다.</h2>
-    <p class="sub">위 서비스들은 빌린 서버가 아니라 집 안 기계에서 돕니다. 혼자 운영하려면 사람이 붙어 있지 않아도 버티는 규칙이 필요했습니다.</p>
-    <p class="meta asof">2026.12.10 기준</p>
-    <dl class="stats stats4">
-      <div><dt>Proxmox 한 대 위</dt><dd>LXC 11개</dd></div>
-      <div><dt>물리적으로 다른 기계</dt><dd>대문 2곳</dd></div>
-      <div><dt>상태판이 보는 항목</dt><dd>138개</dd></div>
-      <div><dt>공유기 포트 포워딩</dt><dd>7 → 0</dd></div>
-    </dl>
-    <ol class="rules">
-      <li><h3>대문은 두 곳</h3><p>EQR6(Proxmox) 위 LXC 하나와 T8 N100, 물리적으로 다른 두 기계에 같은 입구를 세웠습니다. 한쪽을 끄는 실험에서 공개 주소 13개가 모두 열려 있었습니다.</p></li>
-      <li><h3>집 주소를 밖에 내놓지 않기</h3><p>바깥 연결은 Cloudflare 터널로만 들어옵니다. 공유기 포트 포워딩을 7개에서 0개로 줄였습니다.</p></li>
-      <li><h3>재부팅해도 손댈 것 없음</h3><p>로그인·서비스·터널이 순서대로 스스로 올라옵니다.</p></li>
-      <li><h3>백업은 다른 기계·다른 디스크로, 매일</h3><p>지우는 일정까지 정해 두었고, 게임 DB와 메일은 백업을 실제로 되살려 보는 검사까지 합니다.</p></li>
-      <li><h3>메일도 집에서</h3><p>haru-hub.com 메일을 EQR6 위 전용 LXC에서 직접 돌립니다. 받는 메일은 Cloudflare를 거쳐 터널로만 들어옵니다. 공유기에 연 포트는 여전히 0개입니다. 집이 꺼져 있으면 메일은 클라우드 보관함에 쌓였다가, 집이 살아나면 들어옵니다. T8 N100의 예비 서버는 매일 새벽, 바깥과 끊은 채로 전날 백업을 되살려 계정 수와 메일 수가 맞는지 봅니다.</p></li>
-      <li><h3>AI는 일에 맞는 모델로, 막히면 집으로</h3><p>AI 게이트웨이가 일의 무게에 따라 Claude·Groq·Gemini를 나눠 씁니다. 모두 막히면 맥북의 로컬 모델로 넘어갑니다. 서비스마다 하루·한 달 예산에 상한을 걸었습니다. 바뀌지 않는 긴 지시문은 캐시에 두고 다시 씁니다.</p></li>
-      <li><h3>지휘하는 PC에는 서비스를 두지 않기</h3><p>작업을 지시하는 PC는 지휘만 합니다. 거기서 돌던 서비스를 EQR6의 LXC와 T8 N100으로 옮겨, 서비스 컨테이너가 0개가 됐습니다. 지휘하는 PC는 이제 두 대입니다. 한쪽 신호가 끊기면 집 안 장비가 다른 한 대를 깨웁니다.</p></li>
-      <li><h3>고장은 폰이 먼저 안다</h3><p>아래 상태판 참고.</p></li>
-    </ol>
-
-    <div class="card split">
-      <div class="split-text">
-        <h3>하루 상태판 <span class="h-sub">— 러스트로 만든 내부 전용 운영 화면</span></h3>
-        <ul class="dash">
-          <li>새 LXC·컨테이너가 생기면 스스로 찾아 감시에 넣습니다. 백업 일정에 빠진 서버는 빨간색으로 알립니다.</li>
-          <li>아이폰 홈 화면 앱(PWA)으로 쓰고, 문제가 생기면 푸시가 옵니다.</li>
-          <li>앱 다시 켜기·PC 전원 같은 조치는 Face ID로 서명해야 실행되고, 실행기가 그 서명을 직접 검사합니다. 실행 기록은 앞 기록과 해시로 이어진 사슬이라 중간을 고치면 드러납니다.</li>
-          <li>중심은 집 밖 Cloudflare에 있습니다. 집 장비가 모두 꺼져도 마지막 요약과 알림은 밖에 남습니다.</li>
-          <li>12월에 보는 것을 더 늘렸습니다. 메일 보관함에 15분 넘게 머무는 메일, 한 번도 돌지 않은 예약 작업, 로그인한 사용자의 요청이 대문을 지나는지까지 봅니다.</li>
-        </ul>
-        <ul class="chips"><li>내부 전용 · 공개 주소 없음</li><li>내부 주소 가림</li></ul>
-      </div>
-      <!-- S4(상태판 실기기 녹화) 자리. 녹화가 오면 assets/app.js 의 CAPTURED 에 s4 한 줄 추가 (docs/CAPTURE-TODO.md) -->
-      <figure class="device" data-slot="s4">
-        <div class="dev dev-iphone"><div class="screen ph"><p>실기기 녹화<br>준비 중</p></div></div>
-        <figcaption class="cap-row"><span class="chip src">녹화 준비 중</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="card home">
-      <p class="meta card-head">집 · 홈 IoT</p>
-      <ul class="chips" aria-label="기술"><li>Rust</li><li>Homebridge</li><li>애플 홈</li><li>내부 전용</li></ul>
-      <h3>집도 자동화 <span class="h-sub">— 지원 안 되는 것을 붙이고, 얻은 데이터로 조건을 걸다</span></h3>
-      <p class="body">애플 홈을 지원하지 않는 월패드에 Homebridge를 붙여 애플 홈에 넣고, 그동안 쓸 수 없던 데이터(입차·현관 호출·경보·공휴일)로 조건부 자동화까지 만들었습니다.</p>
-      <ol class="home-steps">
-        <li><p class="meta">1단계 · 붙이기</p><p>월패드 업체 앱의 통신을 분석해 Rust 서비스(haru-home)로 다시 짰습니다. EQR6의 전용 LXC에서 돌고, Homebridge를 거쳐 애플 홈 기기가 됩니다. 조명 9 · 환풍기 · 난방 5개 방.</p></li>
-        <li><p class="meta">2단계 · 조건 걸기</p>
-          <ul class="dash">
-            <li>차가 단지에 들어오고, 평일 해가 진 뒤면 → 불 켜기. 해 지는 시각은 날마다 새로 계산합니다.</li>
-            <li>공휴일을 뺀 평일 아침 → 주방 불 켜기 (공휴일 표는 자동 생성)</li>
-            <li>현관 호출이 오면 → 사진과 함께 폰 알림</li>
-            <li>비상 경보(화재·비상 등)가 울리면 → 폰 알림, 해제도 알림</li>
-          </ul></li>
+    <section class="blk" aria-labelledby="up-t">
+      <h2 id="up-t">최근 업데이트</h2>
+      <ol class="log">
+        <li><span class="when">2026.11.14 ~ 17</span><div><h3>하루 온라인 3.5.5 ~ 3.5.6 · 새 직업 길들이</h3><p>시즌 1을 마친 계정부터 들판의 몹을 길들여 길벗으로 데리고 다니는 직업 길들이가 열렸습니다. 지금은 구름 위 눈꽃 마을과 태엽 탑으로 이어지는 시즌 3이 진행 중이고, 최고 레벨은 65입니다.</p></div></li>
+        <li><span class="when">2026.11.14 ~ 16</span><div><h3>하루 디펜스 0.13 · 기록을 서버 장부로</h3><p>다시 하기 표, 3배속 남은 시간, 동전 같은 기록을 서버 장부 기준으로 맞췄습니다. 기기를 바꾸거나 연결 코드로 다른 기기를 붙여도 숫자가 어긋나지 않습니다.</p></div></li>
+        <li><span class="when">2026.11.07</span><div><h3>하루 디펜스 0.12.2 ~ 0.12.5 · 플레이어 신고 반영</h3><p>쉬움 5장이 너무 어렵다는 신고를 받고 시작 골드를 60% 늘리고 적 체력을 30% 줄였습니다. 그래도 막히던 판에는 불화살 탑 하나를 미리 지어 둡니다.</p></div></li>
+        <li><span class="when">2026.10.22</span><div><h3>하루 던전 v186 ~ v187 · 궁극기 자동</h3><p>자동 사냥 중에는 궁극기 게이지가 차고 적이 가까우면 알아서 씁니다. 361스테이지부터 많이 약하던 갈래 넷의 피해도 올렸습니다.</p></div></li>
       </ol>
-      <p class="small home-safe">규칙은 Face ID로 확인한 뒤에만 저장됩니다. 가스는 자동화에서 뺐고, 비밀번호는 저장하지 않으며, 단지 공용망은 건드리지 않습니다.</p>
-    </div>
-    <p class="closing">바깥 감시는 이 집과 상관없는 Cloudflare Worker가 1분마다 합니다. 5분 내리 답이 없으면 장애로 봅니다.</p>
-  </div>
-</section>
+      <p class="note">게임마다 모든 판의 기록은 <a href="/games/defense/updates/">하루 디펜스</a> · <a href="/games/online/updates/">하루 온라인</a> · <a href="/games/dungeon/updates/">하루 던전</a> 업데이트 소식에 있습니다.</p>
+    </section>
 
-<!-- 8. 만든 서비스 -->
-<section id="services" class="sec" aria-labelledby="services-t">
-  <div class="wrap">
-    <p class="kicker">서비스 · 개인</p>
-    <h2 id="services-t">인프라부터 직접 지은 <b>개인 서비스 4종</b>과 공용 블록.</h2>
-    <p class="sub">협업·재무·임대·초대장. 서로 다른 일을 같은 플랫폼 위에서 운영합니다.</p>
-    <p class="how"><span class="mh">어떻게 혼자</span>통합 로그인·AI 게이트웨이·알림·저장소를 공용 블록으로 떼어 냈고, 새 서비스는 블록을 조립해 올립니다. 매번 처음부터 짜지 않아서 한 사람이 여러 서비스를 동시에 운영할 수 있습니다.</p>
-
-    <div class="tabs" role="tablist" aria-label="서비스">
-      <button type="button" role="tab" id="tab-teamhub" aria-controls="p-teamhub" aria-selected="true">TeamHub</button>
-      <button type="button" role="tab" id="tab-cashpulse" aria-controls="p-cashpulse" aria-selected="false" tabindex="-1">CashPulse</button>
-      <button type="button" role="tab" id="tab-lease" aria-controls="p-lease" aria-selected="false" tabindex="-1">haru-lease</button>
-      <button type="button" role="tab" id="tab-invite" aria-controls="p-invite" aria-selected="false" tabindex="-1">haru-invite</button>
-      <button type="button" role="tab" id="tab-blocks" aria-controls="p-blocks" aria-selected="false" tabindex="-1">공용 블록</button>
-    </div>
-
-    <div class="card split" role="tabpanel" id="p-teamhub" aria-labelledby="tab-teamhub">
-      <div class="split-text">
-        <ul class="chips" aria-label="기술"><li>Next.js</li><li>Spring Boot</li><li>AI 게이트웨이</li><li>Proxmox</li><li>Docker</li><li>GitHub Actions</li></ul>
-        <h3>TeamHub — 통합 협업 플랫폼</h3>
-        <p class="body">프로젝트·칸반·채팅·드라이브·AI 비서·관제까지 혼자 만든 협업 플랫폼. 화면부터 API·DB·배포·인프라·장애 대응까지 직접 맡습니다.</p>
-        <details>
-          <summary>펼쳐서 — 기능 · 인프라 · 운영 · AI</summary>
-          <div class="more">
-            <p><span class="mh">기능</span>프로젝트·칸반 / 게시판·드라이브(1GB 업로드) / 실시간 채팅(WebSocket) / 캘린더·개인 할 일 / 전자결재·연차 / AI 업무 비서 / 관리자·관제·알림(웹 푸시)</p>
-            <p><span class="mh">인프라</span>Proxmox LXC + Docker / nginx 라우팅 / 블루-그린 무중단 배포 / GitHub Actions CI/CD</p>
-            <p><span class="mh">운영</span>예전 Jenkins + 셸 스크립트의 불완전한 배포를, 시험이 실패하면 자동으로 막는 무중단 배포로 바꿨습니다.</p>
-            <p><span class="mh">AI</span>AI 비서 2.0 — 11월에 포털 대화창과 같은 두뇌로 옮겼습니다. 할 일·일정·이슈·게시판·드라이브를 그 사람 권한 안에서만 찾아 답합니다. 일을 대신할 때는 바로 하지 않고 확인 카드로 먼저 묻습니다. 같은 20문항 채점에서 옛 비서 4.6점 → 새 비서 7.5점(10점 만점). 지금도 매일 자동으로 채점하고, 점수가 떨어지면 알립니다.</p>
-          </div>
-        </details>
-        <a class="go" href="https://haru-hub.com/teamhub" target="_blank" rel="noopener">실제 운영 중 — haru-hub.com/teamhub ↗</a>
-      </div>
-      <!-- S9(맥북 사파리) 자리. 지금은 예전 브라우저 캡처. 녹화가 오면 app.js CAPTURED 에 s9 한 줄 (노트북 틀로 바뀜) -->
-      <figure class="device" data-slot="s9">
-        <div class="dev dev-iphone"><div class="screen">
-          <video data-src="assets/media/teamhub-flow.mp4" data-poster="assets/screenshots/teamhub-1-kanban.webp" muted playsinline loop preload="none" width="390" height="844" aria-label="TeamHub 칸반·이슈 이력·채팅·관제 화면을 차례로 보여 주는 녹화"></video>
-          <button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-        </div></div>
-        <figcaption class="cap-row"><span class="chip src">브라우저 화면 캡처 · 데모 데이터</span><button class="vbtn" type="button" aria-pressed="false">정지</button></figcaption>
-      </figure>
-    </div>
-
-    <div class="card split" role="tabpanel" id="p-cashpulse" aria-labelledby="tab-cashpulse" hidden>
-      <div class="split-text">
-        <ul class="chips" aria-label="기술"><li>PWA</li><li>Next.js 16</li><li>Spring Boot</li><li>Python 수집기</li><li>웹 푸시</li><li>MySQL</li></ul>
-        <h3>CashPulse — 재무 흐름 관제 PWA</h3>
-        <p class="body">한국·미국 상장 종목을 한곳에서. "오늘 무엇을 봐야 하는지 가장 빠르게"를 목표로, 거래량 이상·재무 이상·공시 요약을 한 화면에 모은 모바일 우선 앱입니다.</p>
-        <details>
-          <summary>펼쳐서 — 기능 · 데이터 · 자가 채점</summary>
-          <div class="more">
-            <p><span class="mh">기능</span>한·미 통합 검색·랭킹 / 가격 알림(웹 푸시) / 관심 종목·평가손익 자동 집계 / 공시 자동 요약 / 분기 실적 캘린더 / 홈 화면 설치(iOS·Android)</p>
-            <p><span class="mh">데이터</span>미국 4단 예비 경로(FMP → SimFin → yfinance → TwelveData) / DART 공시 수집 / 가격 풀 한국 2,637 · 미국 503 종목 / Redis 실시간 알림(1초 미만) / 공시 요약은 집 안 로컬 모델 / cron 자동화·Flyway</p>
-            <p><span class="mh">자가 채점</span>매일 낸 시그널을 1·5·20거래일 뒤 실제 등락과 대조해 스스로 채점합니다(누적 80만 건). 시장보다 부진하던 라벨 '성장 확인'을 '성장 반영'으로 바꾸는 식으로, 데이터로 판단 기준을 고칩니다.</p>
-            <p><span class="mh">안정화</span>12월에 화면 조작 점검표를 만들어 아이폰 두 크기와 데스크톱 WebKit에서 202개 항목을 실제로 눌러 봤습니다. 찾은 문제는 사흘에 걸쳐 고쳤습니다. 로그인이 풀리던 문제, 실패를 '없음'으로 보이던 카드, 말없이 안 되던 등록 같은 것들입니다. 수집기도 오류를 '데이터 없음'으로 삼키지 않고 실패로 드러내게 바꿨습니다.</p>
-          </div>
-        </details>
-        <a class="go" href="https://cashpulse.haru-hub.com" target="_blank" rel="noopener">실제 운영 중 — cashpulse.haru-hub.com ↗</a>
-      </div>
-      <!-- S5(CashPulse 실기기) 자리. 지금은 예전 브라우저 캡처. 녹화가 오면 app.js CAPTURED 에 s5 한 줄 -->
-      <figure class="device" data-slot="s5">
-        <div class="dev dev-iphone"><div class="screen">
-          <video data-src="assets/media/cashpulse-flow.mp4" data-poster="assets/screenshots/cashpulse-3-watchlist.webp" muted playsinline loop preload="none" width="390" height="844" aria-label="CashPulse 평가손익·차트·강점과 시그널 화면을 차례로 보여 주는 녹화"></video>
-          <button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-        </div></div>
-        <figcaption class="cap-row"><span class="chip src">브라우저 화면 캡처 · 데모 데이터</span><button class="vbtn" type="button" aria-pressed="false">정지</button></figcaption>
-      </figure>
-    </div>
-
-    <div class="card split" role="tabpanel" id="p-lease" aria-labelledby="tab-lease" hidden>
-      <div class="split-text">
-        <ul class="chips" aria-label="기술"><li>Next.js 15</li><li>Spring Boot</li><li>PWA</li><li>웹 푸시</li><li>OAuth</li><li>MinIO</li></ul>
-        <h3>haru-lease — 임대 관리 SaaS</h3>
-        <p class="body">매물·계약·임차인·공지를 한곳에서 다루는 모바일 우선 앱. 계약 변경 이력·임차인 초대·공개 홍보 링크까지 실제 임대 운영에 맞췄습니다.</p>
-        <details>
-          <summary>펼쳐서 — 기능 · 보안</summary>
-          <div class="more">
-            <p><span class="mh">기능</span>매물(사진·옵션·전월세·주소 검색) / 계약(전월세 전환·특약·납부·상태 사진) / 임차인 초대(OAuth)·임차인 전용 화면 / 공개 홍보 링크·문서 버전 / 공지 + 푸시 / 임대 캘린더</p>
-            <p><span class="mh">보안</span>역할 위계(최고 관리자·임대인·임차인) / 소유자 단위 데이터 격리 — 모든 API가 소유자를 확인 / 네이버·카카오 OAuth + 자체 JWT / 비공개 저장소(MinIO, 서버를 거쳐서만 전달) / 공개 홍보 페이지는 매입가·상세 주소를 일부러 뺌</p>
-            <p><span class="mh">현황</span>실제 운영 중. 외부 임대인 1명 온보딩 단계.</p>
-          </div>
-        </details>
-        <a class="go" href="https://lease.haru-hub.com" target="_blank" rel="noopener">실제 운영 중 — lease.haru-hub.com ↗</a>
-      </div>
-      <!-- S8(haru-lease 실기기) 자리. 지금은 예전 브라우저 캡처. 녹화가 오면 app.js CAPTURED 에 s8 한 줄 -->
-      <figure class="device" data-slot="s8">
-        <div class="dev dev-iphone"><div class="screen">
-          <video data-src="assets/media/lease-flow.mp4" data-poster="assets/screenshots/lease-2-detail.webp" muted playsinline loop preload="none" width="390" height="844" aria-label="haru-lease 매물 목록과 계약 변경 이력 화면을 보여 주는 녹화"></video>
-          <button class="vplay" type="button" aria-label="영상 재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-        </div></div>
-        <figcaption class="cap-row"><span class="chip src">브라우저 화면 캡처 · 데모 데이터</span><button class="vbtn" type="button" aria-pressed="false">정지</button></figcaption>
-      </figure>
-    </div>
-
-    <div class="card" role="tabpanel" id="p-invite" aria-labelledby="tab-invite" hidden>
-      <ul class="chips" aria-label="기술"><li>Cloudflare Workers</li><li>Hono</li><li>D1</li><li>R2</li></ul>
-      <h3>haru-invite — 모바일 초대장 SaaS</h3>
-      <p class="body">청첩장·100일·돌잔치 초대장을 템플릿 하나 고르고 링크 하나로. 관리자가 링크를 만들어 보내면 받는 사람이 편집 링크로 직접 채웁니다.</p>
-      <details>
-        <summary>펼쳐서 — 기능 · 구조 · 왜</summary>
-        <div class="more">
-          <p><span class="mh">기능</span>템플릿 3종 / 사진 갤러리·방명록·참석 여부 / 참석자 엑셀 / 지도·길찾기·계좌·연락처 / 받는 사람이 고치는 편집 링크</p>
-          <p><span class="mh">구조</span>서버 없이 Cloudflare Workers / D1 + R2 / 지울 때 사진까지 한 번에 정리 / 중복 응답 방지</p>
-          <p><span class="mh">왜</span>친구 결혼 선물로 만든 청첩장 하나에서 시작해, 종류만 바꾸면 되는 구조로 넓혔습니다. 집 서버가 아니라 서버리스로 — 문제에 맞는 실행 환경을 고릅니다.</p>
-        </div>
-      </details>
-      <a class="go" href="https://invite.haru-hub.com" target="_blank" rel="noopener">실제 운영 중 — invite.haru-hub.com ↗</a>
-    </div>
-
-    <div class="card" role="tabpanel" id="p-blocks" aria-labelledby="tab-blocks" hidden>
-      <h3>haru-hub 공용 블록 — 서비스를 조립하는 부품</h3>
-      <p class="body">서비스마다 따로 만들던 로그인·AI·알림·저장소를 공용 블록으로 떼어 냈습니다. 계정 하나로 모든 서비스에 들어가고, 새 서비스는 블록을 붙여 올립니다.</p>
-      <ul class="dash">
-        <li>통합 로그인 — 구글·네이버·카카오(카카오·네이버 연동은 직접 구현), 전용 LXC로 분리해 장애 범위를 좁힘</li>
-        <li>AI 게이트웨이 — Claude와 무료 클라우드를 작업 등급에 따라 나눠 씀. 예산 상한 · 학습 안 하는 모드 · 로컬 비상 경로</li>
-        <li>공용 AI 두뇌 — 포털 대화창과 TeamHub 비서가 같은 두뇌를 씀(웹 검색 · 날씨 · 업무 조회)</li>
-        <li>자체 메일 서버 — 받는 메일 보관함 · 매일 백업 · 예비 서버에서 되살려 보는 검사</li>
-        <li>긴 음성·문서 조각 정리 → 요약</li>
-        <li>알림·검색·오브젝트 저장소</li>
-        <li>관리자 2차 인증·실패 반복 차단·매일 암호화 백업</li>
+    <section class="blk" aria-labelledby="dev-t">
+      <h2 id="dev-t">개발 일지</h2>
+      <div class="prose"><p>혼자 세 게임을 만들면서 내린 결정과 그 까닭을 적은 글입니다. 난이도를 감으로 정하지 않고 봇으로 수만 판을 돌려 맞춘 방법, 그 방법이 놓친 것, 플레이 기록을 보고 고친 것들을 숨기지 않고 썼습니다.</p></div>
+      <ul class="dlist">
+        <li><a href="/games/defense/devlog/"><b>봇으로 120판 맞추기, 3배속을 공정하게</b><span>하루 디펜스 개발 일지</span></a></li>
+        <li><a href="/games/online/devlog/"><b>하루에 챕터 하나, '서 있기 금지' 원칙</b><span>하루 온라인 개발 일지</span></a></li>
+        <li><a href="/games/dungeon/devlog/"><b>봇으로 추천 전투력 맞추기, 기록으로 초반 다듬기</b><span>하루 던전 개발 일지</span></a></li>
       </ul>
-      <p class="body"><span class="mh">보안</span>서비스마다 권한 전수 검사·의존성 취약점 검사·부하 시험을 같은 방식으로 돌리고, 결과가 깨끗할 때만 배포합니다. 비밀 값은 코드와 따로 보관합니다.</p>
-      <p class="small">예전 포털(hub.haru-hub.com)의 서비스 목록은 이 페이지 아래 "지금 돌아가는 서비스"가 이어받았습니다.</p>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- 10. 경력 -->
-<section id="career" class="sec" aria-labelledby="career-t">
-  <div class="wrap">
-    <p class="kicker">경력</p>
-    <h2 id="career-t" class="sr">경력</h2>
-    <div class="jobs">
-      <article class="job">
-        <h3>바디프랜드 <span class="chip">현직</span></h3>
-        <p class="where">프랜드미디어 소속 · 콜센터 관리자 / 시스템 개선·자동화 <span class="meta">2024 — 현재</span></p>
-        <ul class="dash">
-          <li>콜센터 관리자로 일하며 매일 마주치는 시스템 허점·운영 불편을 동료 모두를 위해 정리하고 고쳤습니다.</li>
-          <li><b>외부 업무 시스템 품질 검증 · 성능 분석</b> — 외주 SI 벤더가 운영하는 렌탈 기간계 전산(RMS)의 청구 로직·화면 멈춤·대량 조회 지연을 계산과 측정으로 진단해 개선 요구로 연결했습니다. <a class="tlink" href="#vendor-qa">위 사례</a></li>
-          <li><b>업무 프로세스 · 시스템 예외 분석</b> — 렌탈 반환 접수와 확정 단계 사이의 미납금 처리 정책 불일치를 찾았습니다. 접수 취소 → 재접수가 반복되는 흐름을 짚고, 시스템 처리 조건과 실제 현업 프로세스를 대조해 개선 필요사항을 정리했습니다.</li>
-          <li>신제품 등록 때 약관이 자동 연결되지 않는 누락을 법적 위험으로 짚어 의견을 냈고, 제품군별 약관 자동 적재 구조 개선과 기존 누락분 전수 조사·보정으로 이어졌습니다.
-            <blockquote>"약관은 법적인 분쟁 요소가 있을 수 있어 혹시 추가 누락은 없는지 전수조사 및 일괄등록, 제품 등록 시 필수약관 자동적재 등의 보완이 필요해 보입니다."</blockquote></li>
-          <li>반복되던 신용조회 실패를 이관 데이터의 식별키 결함으로 규명해 재발급 구조를 제안했고, 반복 오류를 '증상 / 보정 작업 / 처리 방향' 틀로 표준화했습니다(매출 영향 건은 회계 승인 명시).</li>
-          <li><b>CRM 업무 자동화 · 생산성</b> — RMS 반복 조회·다운로드와 CRM 데이터 분석 자동화 도구를 만들었습니다. 2.0 실측으로 일보 한 달치 약 31초, 연계 터치 확인은 한 달치 약 4분 + 남은 1% 확인. 기존 업무 시스템은 그대로 두고 자동화 계층을 얹어 반복 작업을 없앴습니다.</li>
-          <li>팀이 매일 쓰는 상담 CRM을 직접 설계·운영하고, 동시 사용에 맞게 2.0으로 다시 지어 운영 중단 없이 옮겼습니다.</li>
-        </ul>
-      </article>
-      <article class="job">
-        <h3>넥스그리드</h3>
-        <p class="where">LGU+ DAS 프로젝트 · 백엔드 개발 <span class="meta">2022.04 — 2024.01</span></p>
-        <ul class="dash">
-          <li>LGU+ U+ID 인증 시스템 개발·개선 — 비밀번호 변경 주기 알림, 2차 인증(MFA)</li>
-          <li>로그인 보안 강화(모의해킹 대응) · 로그인 UX 개선</li>
-          <li>관리자 시스템 — 권한 인증·사용자 이력 관리</li>
-          <li>LGU+ Ucube 차세대 API 전환</li>
-        </ul>
-      </article>
-      <article class="job">
-        <h3>브링프라이스 <span class="chip">스타트업</span></h3>
-        <p class="where">호텔/항공 메타서치 · 백엔드 개발 <span class="meta">2018.07 — 2019.01</span></p>
-        <ul class="dash">
-          <li>여러 OTA API 연동 — Expedia·Agoda·Booking.com</li>
-          <li>가격 비교 로직 · Skyscanner 기반 항공권 최저가 검색</li>
-          <li>위메프 여행 호텔 검색 개발 참여</li>
-        </ul>
-        <p class="small">회사 사업 종료로 퇴사</p>
-      </article>
-    </div>
-  </div>
-</section>
+    <section class="blk" aria-labelledby="faq-t">
+      <h2 id="faq-t">자주 묻는 것</h2>
+      <details><summary>돈이 드나요?</summary><p>아니요. 세 게임 모두 무료이고 지금은 게임 안에 결제가 없습니다. 이 사이트와 게임 일부에는 앞으로 Google 광고가 실릴 수 있고, 광고와 쿠키에 관한 내용은 <a href="/privacy/">개인정보 처리방침</a>에 적어 두었습니다.</p></details>
+      <details><summary>설치해야 하나요?</summary><p>설치하지 않아도 됩니다. 주소를 열면 바로 시작합니다. 자주 한다면 브라우저 메뉴의 '홈 화면에 추가'로 앱처럼 전체 화면으로 열 수 있습니다.</p></details>
+      <details><summary>계정이 있어야 하나요?</summary><p>처음에는 없어도 됩니다. 하루 디펜스는 무작위 번호로 기록을 남기고, 하루 온라인은 손님으로 들어가 볼 수 있습니다. 기기를 바꿔도 이어 하고 싶다면 하루 계정(카카오·네이버·구글 로그인)을 쓰면 되고, 게임은 계정 고유번호만 받습니다.</p></details>
+      <details><summary>어떤 기기에서 되나요?</summary><p>폰 세로 화면을 먼저 생각하고 만들었고, PC 브라우저에서도 됩니다.</p></details>
+      <details><summary>불편한 점은 어디에 알리나요?</summary><p><a href="mailto:hi@haru-hub.com">hi@haru-hub.com</a>으로 알려 주세요. 신고를 받고 고친 내용은 각 게임의 업데이트 소식에 적어 왔습니다.</p></details>
+    </section>
 
-<!-- 11. 지금 돌아가는 서비스 -->
-<section id="live" class="sec" aria-labelledby="live-t">
-  <div class="wrap">
-    <p class="kicker">바로 열기</p>
-    <h2 id="live-t">지금 돌아가는 서비스</h2>
-    <p class="sub">눌러서 바로 열 수 있습니다. 상태 표시는 바깥 감시기의 마지막 확인 결과입니다. 응답 시간은 바깥 감시기가 잰 왕복 시간이라 실제 체감 속도와 다를 수 있습니다.</p>
-    <ul class="svc" id="svc" data-state="loading">
-      <li data-target="teamhub"><a href="https://haru-hub.com/teamhub" target="_blank" rel="noopener"><b>TeamHub</b><span>협업 플랫폼 · 로그인 필요</span><span class="url">haru-hub.com/teamhub ↗</span></a><span class="st">확인 중…</span></li>
-      <li data-target="cashpulse"><a href="https://cashpulse.haru-hub.com" target="_blank" rel="noopener"><b>CashPulse</b><span>재무 흐름 관제 PWA</span><span class="url">cashpulse.haru-hub.com ↗</span></a><span class="st">확인 중…</span></li>
-      <li data-target="lease"><a href="https://lease.haru-hub.com" target="_blank" rel="noopener"><b>haru-lease</b><span>임대 관리 · 로그인 필요</span><span class="url">lease.haru-hub.com ↗</span></a><span class="st">확인 중…</span></li>
-      <li><a href="https://invite.haru-hub.com" target="_blank" rel="noopener"><b>haru-invite</b><span>모바일 초대장</span><span class="url">invite.haru-hub.com ↗</span></a><span class="st off">Cloudflare 직접 배포 · 감시 대상 아님</span></li>
-      <li><a href="https://online.haru-hub.com" target="_blank" rel="noopener"><b>하루 온라인</b><span>모바일 MMO</span><span class="url">online.haru-hub.com ↗</span></a><span class="st off">바깥 감시 대상 아님</span></li>
-      <li><a href="https://defense.haru-hub.com" target="_blank" rel="noopener"><b>하루 디펜스</b><span>디펜스 게임</span><span class="url">defense.haru-hub.com ↗</span></a><span class="st off">Cloudflare 직접 배포 · 감시 대상 아님</span></li>
-      <li><a href="https://games.haru-hub.com/arpg" target="_blank" rel="noopener"><b>하루 던전</b><span>액션 RPG</span><span class="url">games.haru-hub.com/arpg ↗</span></a><span class="st off">Cloudflare 직접 배포 · 감시 대상 아님</span></li>
-      <li data-target="auth"><div class="nolink"><b>통합 로그인</b><span>모든 서비스의 계정</span></div><span class="st">확인 중…</span></li>
-      <li data-target="fmcrm"><div class="nolink"><b>상담 CRM 2.0</b><span>사내 전용 · 주소 비공개</span></div><span class="st">확인 중…</span></li>
-    </ul>
-    <p class="svc-fail small" id="svc-fail" hidden>상태 기록을 못 읽었습니다</p>
-    <a class="go" href="https://status.haru-hub.com/" target="_blank" rel="noopener">바깥 감시 기록 전체 보기 ↗</a>
+    <section class="blk" aria-labelledby="who-t">
+      <h2 id="who-t">만든 사람</h2>
+      <div class="prose">
+        <p>haru-hub의 게임은 안병민이 개인으로 만들고 운영합니다. 백엔드 개발을 거쳐 지금은 콜센터 현업에서 반복 업무를 자동화하는 일을 하며, 세 게임을 직접 만들어 판을 올립니다. 운영 방식과 광고·개인정보에 관한 내용은 <a href="/about/">소개</a>와 <a href="/privacy/">개인정보 처리방침</a>에, 일과 경력은 <a href="/portfolio/">포트폴리오</a>에 따로 정리했습니다.</p>
+      </div>
+    </section>
   </div>
-</section>
-
-<!-- 12. 연락 -->
-<section id="contact" class="sec" aria-labelledby="contact-t">
-  <div class="wrap">
-    <p class="kicker">연락</p>
-    <h2 id="contact-t">채용·협업·프로젝트 문의 환영합니다.</h2>
-    <p class="sub">가장 빠른 길은 이메일입니다. 보통 하루 안에 답합니다.</p>
-    <a class="btn btn-big" href="mailto:hi@haru-hub.com">hi@haru-hub.com</a>
-    <p class="gh"><a class="tlink" href="https://github.com/AhnByeongMin" target="_blank" rel="noopener">GitHub @AhnByeongMin ↗</a> <span class="small">서비스 소스는 비공개, 요청하면 보여 드립니다.</span></p>
-  </div>
-</section>
-
 </main>
-
 <footer class="foot">
   <div class="wrap">
     <nav class="foot-nav" aria-label="사이트 메뉴">
-      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/defense/">하루 디펜스</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/privacy/">개인정보 처리방침</a>
+      <a href="/games/">게임</a><a href="/games/online/">하루 온라인</a><a href="/games/defense/">하루 디펜스</a><a href="/games/dungeon/">하루 던전</a><a href="/about/">소개</a><a href="/portfolio/">포트폴리오</a><a href="/privacy/">개인정보 처리방침</a>
     </nav>
-    <p>haru-hub · 실사용 데이터로 업무 자동화를 만들고, 운영까지 혼자 합니다.</p>
-    <p class="meta">마지막 갱신 2026.12.10 · 이 페이지는 빌드 도구 없는 정적 HTML입니다.</p>
+    <p>haru-hub · 개인이 만들고 운영하는 게임 모음 · <a href="mailto:hi@haru-hub.com">hi@haru-hub.com</a></p>
+    <p class="meta">마지막 갱신 2026.12.18 · 이 페이지는 빌드 도구 없는 정적 HTML입니다.</p>
   </div>
 </footer>
 </body>
